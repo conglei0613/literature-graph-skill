@@ -1,0 +1,782 @@
+{
+  "corpus_id": "lnp-mrna-demo-v1",
+  "paragraphs": [
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0001",
+      "section": "1. Introduction",
+      "text": "Infectious diseases remain a leading cause of death worldwide, and the past two decades have produced a succession of pathogens with pandemic potential, from severe acute respiratory syndrome coronavirus 1 (SARS-CoV-1) in 2002–2003 to pandemic influenza A (H1N1) in 2009, Middle East respiratory syndrome coronavirus (MERS-CoV), Ebola virus, Zika virus in 2015–2016 and SARS-CoV-2 from 2019 onwards [1]. Conventional platforms (live-attenuated, inactivated, protein subunit and viral vector vaccines) typically require five to fifteen years from pathogen identification to licensure, a timescale incompatible with pandemic response [2]. The COVID-19 pandemic showed that mRNA formulated in lipid nanoparticles (LNPs) could compress that timeline to under twelve months: the first candidate entered phase 1 in March 2020 and emergency use authorisation followed in December 2020 [3,4]."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0002",
+      "section": "1. Introduction",
+      "text": "The concept is older than the pandemic. Cationic-liposome-mediated RNA transfection and direct intramuscular injection of naked mRNA were shown to drive protein expression in vivo in 1989–1990 [5,6], and mRNA encoding model viral and tumour antigens elicited cytotoxic T lymphocyte and antibody responses soon afterwards [7,8]. Clinical translation nevertheless stalled for two decades, because unmodified mRNA was unstable and potently immunostimulatory, so that antigen expression was low and variable [9]. Two advances resolved this. Incorporation of naturally occurring modified nucleosides, particularly pseudouridine and N1-methylpseudouridine (m1Ψ), suppressed innate sensing while increasing translation [10], and chromatographic or enzymatic removal of double-stranded RNA (dsRNA) by-products of in vitro transcription removed a second, potent trigger of innate activation [11,12]. In parallel, ionisable lipids designed for small interfering RNA (siRNA) therapeutics were re-engineered for the much larger mRNA cargo [13,14,15], and the resulting toolkit produced BNT162b2 and mRNA-1273 within a year of the SARS-CoV-2 sequence being released [16,17]."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0003",
+      "section": "1. Introduction",
+      "text": "The platform has since diversified across both payload formats and clinical indications. In November 2023, the self-amplifying mRNA (saRNA) vaccine KOSTAIVE (ARCT-154) was approved in Japan for COVID-19 (followed by European Union marketing authorisation), establishing clinical proof of concept for replicating RNA vectors [18]. mRESVIA (mRNA-1345), encoding a prefusion-stabilised respiratory syncytial virus (RSV) F glycoprotein, was approved in May 2024 as the first mRNA vaccine licensed for a disease other than COVID-19 [19], and in August 2026 the US Food and Drug Administration (FDA) approved mFlusiva (mRNA-1010) for seasonal influenza in adults following positive phase 3 efficacy trials [20,21]. Phase 3 programmes now cover pandemic avian influenza (H5N1), combined influenza–COVID-19 vaccination and norovirus, while the pivotal phase 3 CMVictory trial of the hexavalent cytomegalovirus (CMV) candidate mRNA-1647 recently completed readout, and phase 1 and 2 programmes target HIV, Epstein–Barr virus, herpes simplex virus, varicella-zoster virus, Nipah virus, chikungunya and Lyme disease [22]. Beyond infectious diseases, the personalised neoantigen mRNA vaccine intismeran autogene (mRNA-4157) combined with pembrolizumab met its primary phase 3 recurrence-free survival endpoint in resected high-risk melanoma in 2026, further validating the platform’s capacity to elicit durable human T cell immunity [23]. The literature has followed: PubMed-indexed records on mRNA vaccines and LNPs rose from essentially none before 2015 to 389 in 2025 (Figure 1). Table 1 summarises the products licensed or authorised to date, together with the efficacy estimates that supported each approval."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0004",
+      "section": "1. Introduction",
+      "text": "This review is organised around a single argument. In 2020, the open question was whether mRNA could be delivered at all; by 2026, it is whether delivery can be made predictable. Three interfaces govern that predictability, and they are currently engineered by different communities using different readouts. The lipid–RNA interface is the most mature: apparent pKa, lipid molar ratio and mixing conditions map onto particle size, encapsulation and internal structure with reasonable reliability. The particle–cell interface is empirical: endosomal escape efficiency is measured retrospectively, if at all, and tropism is directed by library screening rather than by design. The particle–immune interface is the least developed: the same innate activation that supplies intrinsic adjuvanticity drives reactogenicity, and no metric yet predicts where a given formulation will sit on that continuum. Section 2, Section 3 and Section 4 summarise what is known about each interface, Section 5, Section 6 and Section 7 review the clinical record and the constraints that surround it, Section 8 sets out the measurements that would make the platform designable, and Section 9 concludes the paper. Figure 2 places the developments described above in a four-era timeline."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0005",
+      "section": "2. Designing the mRNA Payload / 2.1. Sequence Architecture",
+      "text": "A vaccine mRNA has five engineered elements: a 5′ cap, a 5′ untranslated region (UTR), the open reading frame, a 3′ UTR and a poly(A) tail [28]. Each is now optimised largely independently. The cap recruits eukaryotic initiation factor 4E and protects the 5′ end from exonucleolytic decay; co-transcriptional capping with cap-1 analogues gives high capping efficiency and avoids the uncapped species that RIG-I recognises as foreign [29]. UTRs set translation efficiency and half-life, and synthetic UTRs selected from cellular libraries outperform the globin-derived sequences used in the first clinical candidates, partly by reducing secondary structure near the initiation codon [29]. Codon choice is a further lever: codon optimality (the match between codon usage and the cellular tRNA pool) rather than GC content per se determines mRNA half-life, and synonymous recoding can change expression several-fold without altering the protein [30,31]."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0006",
+      "section": "2. Designing the mRNA Payload / 2.1. Sequence Architecture",
+      "text": "Because these elements interact, combinatorial optimisation of 5′ UTR, coding sequence and 3′ UTR together yields larger gains than sequential optimisation of each, and the design space is now large enough that computational search outperforms intuition [32]. Machine learning has turned this into a generative problem: models trained on random-sequence libraries propose mRNA sequences with improved translational capacity and stability and can be conditioned on cell type or manufacturing constraints [33]. The practical significance is speed. When an antigen must be swapped within weeks, an algorithm that predicts a high-expressing construct from sequence alone removes a round of empirical screening, which is why sequence design has become the part of the platform that iterates fastest."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0007",
+      "section": "2. Designing the mRNA Payload / 2.1. Sequence Architecture",
+      "text": "The poly(A) tail is the least discussed element and the one most easily degraded during manufacture. Its length and homogeneity set both stability and translation, and a short or heterogeneous tail shortens functional half-life in a way that standard integrity assays do not report. Segmented and structured tails are now used to control that decay, and the same logic, namely that secondary structure near the termini governs functional lifetime, has been extended to the coding region, where synonymous recoding can be used deliberately to tune mRNA structure rather than codon usage [31,32]."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0008",
+      "section": "2. Designing the mRNA Payload / 2.2. Nucleoside Modification and Purity",
+      "text": "Unmodified in vitro-transcribed mRNA activates TLR3, TLR7 and TLR8 and the cytosolic sensors RIG-I and MDA5, triggering type I interferon that shuts down translation and can abort expression [9]. Substituting pseudouridine, and more effectively m1Ψ, suppresses this activation while increasing ribosome density and protein output [10,34]. Both licensed COVID-19 vaccines use m1Ψ, and the modification is now a default rather than a choice. Residual dsRNA is the second contaminant of consequence: it is a potent innate agonist at trace levels, and its removal by high-performance liquid chromatography, cellulose purification or RNase III digestion measurably improves expression and tolerability, which is why quantitative measurement of residual dsRNA in the mRNA drug substance is mandated as a critical release attribute and a primary predictor of innate reactogenicity rather than a mere process detail [11,12]."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0009",
+      "section": "2. Designing the mRNA Payload / 2.2. Nucleoside Modification and Purity",
+      "text": "The counter-example is instructive. CureVac’s unmodified mRNA vaccine CVnCoV achieved 48% efficacy against COVID-19 in a phase 2b/3 trial, widely attributed to the lower expression and higher innate activation of unmodified mRNA, although dose, antigen and formulation differed as well. The lesson is not that modification is obligatory but that payload chemistry sets the innate set-point, and that the set-point cannot be chosen independently of the formulation. This is the first point at which the three interfaces become coupled, and it recurs throughout this review: a change made to improve one property almost always moves the other two."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0010",
+      "section": "2. Designing the mRNA Payload / 2.3. Alternative Formats",
+      "text": "Two formats trade payload complexity for dose or durability. Self-amplifying RNA (saRNA) retains the alphavirus non-structural replicase genes, so that a small input is amplified intracellularly; in head-to-head animal studies, it gave protection equivalent to conventional mRNA at doses one to two orders of magnitude lower [35,36], and it has now achieved regulatory licensure with the approval of KOSTAIVE (ARCT-154, zapomeran) against COVID-19 in Japan and the European Union, where a 5 µg saRNA dose elicited higher and more durable neutralising antibody responses than a 30 µg dose of the conventional mRNA vaccine BNT162b2 alongside additional candidates in clinical testing [18,37,38]. The trade-offs are a much larger RNA (typically 9–10 kb, compared with 2–4 kb for conventional mRNA), which constrains encapsulation and manufacturing yield, and replicon-derived dsRNA intermediates that engage innate sensors and can limit expression. Trans-amplifying designs split the replicon across two molecules to reduce the size of each component, at the cost of a more complex formulation."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0011",
+      "section": "2. Designing the mRNA Payload / 2.3. Alternative Formats",
+      "text": "Circular RNA closes covalently on itself, resisting exonucleases and permitting cap-independent translation from an internal ribosome entry site [39]. LNP-encapsulated circRNA vaccines encoding SARS-CoV-2 spike elicited durable neutralising antibody responses and protected non-human primates, with better thermostability than linear mRNA [40]. Manufacturing and purification remain the obstacles, and clinical data are still limited, but the format illustrates a general principle: format choice moves the difficulty rather than removing it. saRNA reduces the dose and raises the RNA size; circRNA improves stability and raises the purification burden; neither changes the fact that the particle must still be manufactured, stabilised and delivered."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0012",
+      "section": "2. Designing the mRNA Payload / 2.4. Immunogen Design",
+      "text": "Before sequence optimisation or LNP formulation can begin, the foundational design decision is selecting which pathogen protein—and in which conformational state—to encode onto the mRNA payload. The sub-year development of the first COVID-19 mRNA vaccines was only possible because nearly two decades of pre-pandemic research on SARS-CoV-1 and MERS-CoV had already established which viral protein generated protective neutralising antibodies [1,41,42]. Specifically, prior coronavirus vaccinology demonstrated that the surface spike (S) glycoprotein, and particularly its receptor-binding domain (RBD) and N-terminal domain, is the principal target of potent neutralising antibodies, whereas immunisation with internal structural proteins such as nucleocapsid (N) failed to confer neutralising protection and risked vaccine-associated enhanced respiratory disease [1,41]. Equally critical was structural engineering of the encoded antigen: studies on RSV F, MERS-CoV S and SARS-CoV-1 S proved that class I viral fusion proteins spontaneously transition from a metastable prefusion trimer to a stable postfusion conformation that displays non-neutralising decoy epitopes [19,41]. The COVID-19 vaccines were therefore as much a triumph of structural antigen selection as of RNA chemistry. The SARS-CoV-2 spike was locked in its prefusion conformation by two consecutive proline substitutions (S-2P) in the central helix, a strategy directly adapted from MERS-CoV and RSV F [41,42]. Prefusion stabilisation preserves the receptor-binding domain and quaternary apex epitopes in the geometry that elicits the most potent neutralising antibodies, and it was adopted in both licensed COVID-19 mRNA vaccines and in mRESVIA, which encodes the DS-Cav1-stabilised RSV F [19]. Where prior antigen biology is less settled, vaccine development is correspondingly slower: for complex herpesviruses such as CMV, protection requires simultaneous targeting of multiple entry pathways—combining the gB fusogen with the pentameric gH/gL/UL128/UL130/UL131 epithelial-entry complex—which requires co-formulating six distinct mRNA species in a single LNP [27]. Breadth is the next objective. A 20-haemagglutinin mRNA cocktail protected against matched and mismatched influenza strains, chimeric spike immunogens elicited pan-sarbecovirus protection in mice, and germline-targeting immunogens are being advanced as mRNA to induce HIV broadly neutralising antibody precursors [43,44]. In each case, the choice and structural engineering of the immunogen, at least as much as the delivery system, is the rate-limiting design problem, which is why the field increasingly treats mRNA as a rapid manufacturing format for antigens that structural and viral immunologists have already solved."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0013",
+      "section": "3. The Lipid Nanoparticle / 3.1. Composition and Internal Structure",
+      "text": "LNPs contain four lipid species: an ionisable lipid, a zwitterionic phospholipid (usually DSPC), cholesterol and a PEG-lipid [45]. The ionisable lipid is the functional core: it complexes the anionic mRNA during formulation, drives endosomal escape after uptake, and is the principal determinant of potency and tolerability [13,46]. DSPC provides bilayer integrity, cholesterol modulates membrane fluidity and stability, and the PEG-lipid sets particle size and shields the surface, with its desorption rate influencing pharmacokinetics [47]. Clinical formulations converge on similar molar ratios, with 46–50% ionisable lipid, 9–10% phospholipid, 38–43% cholesterol and 1.5–2.5% PEG-lipid (Table 2). The convergence is not accidental: the ratio is set by the need for a charge-neutral core at physiological pH and a PEG density low enough to permit cell association."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0014",
+      "section": "3. The Lipid Nanoparticle / 3.1. Composition and Internal Structure",
+      "text": "The internal architecture is not that of a simple liposome. Cryo-electron microscopy and small-angle X-ray scattering show an electron-dense core of mRNA–ionisable lipid complexes with inverted micellar and lamellar features, surrounded by a lipid envelope decorated with PEG (Figure 3a) [17,48,49]. The balance between a solid core and a more hydrated lamellar interior depends on the drug-to-lipid ratio, pH and mixing, and correlates with transfection potency, a relationship that is reproducible enough to be used as a formulation readout [50]. Recent work has made the structure quantitative, resolving pH-dependent reorganisation of the core during formulation and during endosomal acidification, and linking biophysical parameters to expression [51,52]. Approved particles are 60–100 nm with encapsulation above 90% [16]."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0015",
+      "section": "3. The Lipid Nanoparticle / 3.1. Composition and Internal Structure",
+      "text": "The convergence of composition across companies is itself informative. Ratios that differ by a few per cent behave similarly, whereas the identity of the ionisable lipid changes potency by an order of magnitude, which suggests that the molar ratio is a permissive parameter and the lipid is the determinant one. Formulation development has accordingly shifted from ratio optimisation to lipid discovery, and the screening burden has moved with it."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0016",
+      "section": "3. The Lipid Nanoparticle / 3.2. Ionisable Lipid Chemistry",
+      "text": "The design rule that made the field possible is a pKa window. An ionisable lipid must be neutral at pH 7.4, to avoid nonspecific membrane damage and rapid clearance, and protonated in the endosomal lumen, where it destabilises the bilayer. Titration of a series of amino lipids showed that an apparent pKa between about 6.2 and 6.5 maximises hepatic delivery [14], and the licensed lipids sit in a slightly wider window of 6.1–6.7 (Figure 3b and Table 2). The rule is robust but incomplete: pKa predicts the charge state, not the efficiency with which a given lipid disrupts a given membrane, and lipids with matched pKa can differ by an order of magnitude in potency [46]. The gap between the two is the clearest example of a design rule that is quantitative at the first step and empirical at the second."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0017",
+      "section": "3. The Lipid Nanoparticle / 3.2. Ionisable Lipid Chemistry",
+      "text": "It is worth being explicit about what a design rule for this interface would look like, because the field uses the phrase loosely. A rule would take lipid structure and formulation parameters as inputs, predict an apparent pKa and a core morphology, and from those predict encapsulation, size and the fraction of mRNA released in a target cell. Only the first two steps are currently quantitative. The third is where pKa is substituted for mechanism, and where a lipid that titrates correctly but disrupts membranes poorly is predicted to work and does not."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0018",
+      "section": "3. The Lipid Nanoparticle / 3.2. Ionisable Lipid Chemistry",
+      "text": "Two structural levers explain much of that residual variation. The first is tail architecture: branched, unsaturated and ester-containing tails tune the cone shape of the molecule and its metabolism, and ester linkers introduce hydrolytic clearance that reduces cumulative exposure and toxicity [53]. The second is head-group chemistry. A systematic comparison showed that amine head groups are themselves sensed, binding TLR4 and CD1d and driving innate responses independently of the RNA cargo [54]. This is a direct link between the lipid–RNA and particle–immune interfaces, and it means that changing the lipid to improve delivery also changes the immunological set-point. Recent series exploit both levers (degradable cyclic amino alcohols that combine potency with rapid clearance, and glutarimide-derived lipids designed for an improved safety and immunogenicity balance [55,56]), while computational screening explores the space more efficiently than rational design [57,58]. The limitation is the objective function: potency in a mouse remains a poor proxy for the human trade-off between titre and reactogenicity."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0019",
+      "section": "3. The Lipid Nanoparticle / 3.3. Manufacture and Quality Attributes",
+      "text": "Manufacturing is a sequence of well-defined unit operations: plasmid template preparation, in vitro transcription, purification including dsRNA removal, LNP formation by rapid mixing of an ethanolic lipid stream with an acidic aqueous mRNA stream, tangential-flow filtration and sterile fill-finish [59]. The mixing step is the critical one. Herringbone micromixers and impingement-jet mixers produce uniform particles by controlling the time scale of nucleation and growth, and parallelised devices allowed the scale-up that made billions of doses possible [60] (Figure 3c). Critical quality attributes (CQAs)—including particle size, polydispersity, encapsulation efficiency, residual dsRNA and ethanol, and lipid identity—are now measured in-process as well as at release [59]. Importantly, batch release and regulatory quality control are now far more comprehensive and legally codified than early pandemic descriptions suggest. The European Pharmacopoeia (Ph. Eur.) Commission has adopted three legally binding general texts governing the quality control of mRNA vaccines in the European Union: mRNA vaccines for human use (general text 5.36), mRNA active substances for the production of mRNA vaccines (5.39), and linear DNA templates used as starting materials (5.40) [61]. These mandatory standards extend well beyond particle size, RNA loading and apparent pKa, requiring rigorous release testing across the DNA template (template purity and linearisation completeness), the mRNA drug substance (sequence identity, 5′ capping efficiency, poly(A) tail length and homogeneity, transcript integrity, residual DNA template, residual enzymatic proteins, and quantitative determination of strongly immunogenic dsRNA impurities), and the formulated LNP drug product (individual lipid identity, content and molar ratio, free versus encapsulated mRNA, particle size distribution, surface charge/zeta potential, pH, osmolality, bacterial endotoxins, sterility, and an in vitro cell-based functional bioactivity/expression assay) [61]. Furthermore, a crucial parameter often omitted from conventional CQA lists is the formation of lipid oxidation products (such as peroxides, reactive aldehydes and tertiary amine N-oxides) in raw or formulated lipids [62]. These oxidative degradants not only act as potent pro-inflammatory triggers that irreversibly heighten clinical reactogenicity without altering apparent pKa or hydrodynamic diameter, but also react covalently with mRNA nucleobases to generate mRNA–lipid adducts that stall ribosomal translation [62]. Monitoring lipid oxidation species and covalent RNA–lipid adducts via reversed-phase high-performance liquid chromatography coupled with mass spectrometry (RP-HPLC/LC-MS) is therefore essential as a mandatory CQA for both batch release and stability monitoring."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0020",
+      "section": "3. The Lipid Nanoparticle / 3.3. Manufacture and Quality Attributes",
+      "text": "Stability remains the least glamorous constraint and one of the most consequential. Liquid formulations require frozen storage, which shaped the geography of the COVID-19 rollout. Lyophilisation, rigid-core lipid compositions and improved excipients have since produced formulations stable at 2–8 °C, and saRNA or circRNA formats offer further gains [63,64,65]. The remaining gap is not scientific but economic: a thermostable formulation adds cost per dose, and that cost is borne where cold chains are weakest, which is the subject of Section 7."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0021",
+      "section": "3. The Lipid Nanoparticle / 3.4. Trafficking and the Escape Ceiling",
+      "text": "After intramuscular injection, LNPs enter cells by several routes (clathrin-mediated endocytosis, macropinocytosis and, for some formulations, scavenger-receptor uptake) and are then sorted from early to late endosomes [66]. For systemically administered particles, apolipoprotein E adsorption redirects them to hepatocytes through the LDL receptor, which explains the liver tropism of the siRNA-generation lipids and much of their potency [15]. Endosomal escape is the rate-limiting step. Quantitative imaging of siRNA delivery put escape at 1–2% of the internalised dose, and for mRNA the accepted range is 1–4% [66,67]."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0022",
+      "section": "3. The Lipid Nanoparticle / 3.4. Trafficking and the Escape Ceiling",
+      "text": "That number is quoted so often that its provenance is rarely examined. It derives from a small number of cell types and formulations, measured at fixed time points, and it does not predict expression in vivo. The absence of a quantitative, cell-resolved map of escape is the largest single measurement gap in the field and the reason the particle–cell interface remains empirical. Two strategies compensate. One changes the destination: selective organ targeting adds a fifth lipid that shifts the protein corona and redirects particles to the lungs or spleen, and ionisable phospholipids achieve organ-selective delivery without a targeting ligand [68]. The other adds a ligand, using antibody or peptide display to reach cell types that are otherwise inaccessible [69]. Both work; neither proceeds from a predictive model of where a particle will go, which is why targeting remains a screening problem rather than a design problem."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0023",
+      "section": "3. The Lipid Nanoparticle / 3.4. Trafficking and the Escape Ceiling",
+      "text": "Two complementary experimental approaches could close the measurement gap. The first uses real-time in situ sensors of endosomal membrane disruption—such as Galectin-8/9-based Förster resonance energy transfer (FRET), fluorescent puncta recruitment or split-luciferase complementation sensors—combined with high-resolution cryo-electron tomography (cryo-ET) and volumetric live-cell imaging, allowing endosomal rupture and tubule-mediated escape to be quantified per cell in real time rather than inferred retrospectively from bulk protein expression [70,71]. The second is orthogonal labelling of the mRNA itself and tracking it through subcellular fractionation, which separates particles that never entered a cell from particles that entered and failed to escape [71]. Neither is yet routine in formulation screening, and neither has been applied systematically across diverse lipid series; that is why the same 1–4% estimate is quoted for formulations that differ by orders of magnitude in potency."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0024",
+      "section": "4. Immune Mechanism / 4.1. Innate Sensing as Intrinsic Adjuvanticity",
+      "text": "An LNP–mRNA vaccine is its own adjuvant. The RNA engages RIG-I, MDA5, PKR and endosomal TLR3, TLR7 and TLR8; the ionisable lipid engages the NLRP3 inflammasome and, through its head group, TLR4 and CD1d; and the combination produces type I interferon together with IL-1, IL-6 and other inflammatory mediators [54,72,73]. The consequence is a paradox that has shaped the field. Type I interferon restricts translation of the delivered mRNA and can abort expression, yet the same signal is required for dendritic-cell maturation, costimulation and the germinal-centre response that produces durable antibody [74]. Adjuvanticity and reactogenicity are therefore not properties of two different components; they are the same property read at different magnitudes (Figure 4d,e)."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0025",
+      "section": "4. Immune Mechanism / 4.1. Innate Sensing as Intrinsic Adjuvanticity",
+      "text": "A second contribution comes from the lipid, and it is easy to overlook because it is not encoded anywhere in the sequence. LNPs containing no RNA still adjuvant a co-administered protein antigen, and ionisable lipids carrying known adjuvant head groups raise the response to encapsidated mRNA above that obtained with the equivalent conventional formulation [74,75]. Part of what is described as the intrinsic adjuvanticity of mRNA vaccines therefore resides in the particle rather than in the payload, which has an immediate consequence: the innate set-point is a property of the formulated product and cannot be inferred from the nucleoside chemistry alone. The two signals also converge intracellularly, since RNA sensing proceeds through RIG-I and MDA5 to MAVS and through endosomal TLRs to MyD88, while the ionisable lipid activates the NLRP3 inflammasome and, for some head groups, TLR4 and CD1d [54,72]. Convergence on a common cytokine output is why altering one component rarely alters one readout."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0026",
+      "section": "4. Immune Mechanism / 4.1. Innate Sensing as Intrinsic Adjuvanticity",
+      "text": "This is why dose-finding for mRNA vaccines is not a conventional exercise. Increasing the dose raises titre through innate activation and raises reactogenicity through the same pathway, and the therapeutic window is narrow. Two engineering responses follow: remove the innate trigger from the payload and add it back deliberately, through adjuvanted lipids or TLR agonists conjugated into the particle [75], or accept the intrinsic signal and tune its magnitude through lipid chemistry and purification [76]. Neither has yet produced a metric that predicts, for a new formulation, where the optimum will lie."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0027",
+      "section": "4. Immune Mechanism / 4.1. Innate Sensing as Intrinsic Adjuvanticity",
+      "text": "The dose dependence makes the paradox quantitative. At low doses, interferon induction is transient and acts mainly as an adjuvant signal; at high doses, it becomes a translational brake, so that the same formulation can be dose-limiting for reasons unrelated to its delivery efficiency. This is one reason why potency rankings obtained at a single dose in mice transfer poorly to primates and to humans: the ranking is a property of the dose as much as of the particle."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0028",
+      "section": "4. Immune Mechanism / 4.1. Innate Sensing as Intrinsic Adjuvanticity",
+      "text": "Species differences make the set-point harder to measure than to describe. Murine TLR8 is not functional, whereas the human receptor responds to RNA degradation products, so the same particle presents a different innate profile in the two species; interferon signalling also differs in amplitude and in the balance of subtypes. Formulations ranked by reactogenicity in mice therefore do not always rank in the same order in primates, and the discrepancy is usually attributed to dose rather than to receptor biology. A set-point metric would have to be defined in a system that reproduces the human receptor repertoire, or calibrated against human data, and no such metric is currently in use [72,76]."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0029",
+      "section": "4. Immune Mechanism / 4.2. Germinal Centres and Durability",
+      "text": "The reason two doses of mRNA vaccine induce high titres is that LNPs deliver antigen to germinal centres unusually efficiently. LNP–mRNA drives sustained antigen presentation, strong T follicular helper (Tfh) cell induction and robust germinal-centre B cell responses in mice and macaques, and germinal centres remain detectable in humans for months after immunisation [77,78]. The output (long-lived plasma cells, memory B cells and affinity-matured antibody) determines both peak titre and the slope of decay [79]."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0030",
+      "section": "4. Immune Mechanism / 4.2. Germinal Centres and Durability",
+      "text": "Antigen availability and anatomical routing, rather than adjuvant strength alone, set the size and duration of that response. Crucially, a substantial fraction of intramuscularly injected LNPs do not remain at the injection site to transfect skeletal myocytes; instead, intact 60–100 nm particles rapidly enter afferent lymphatic vessels and drain directly into the subcapsular sinus (SCS) of the regional lymph node (Figure 4a,c) [77,80]. There, draining LNPs are avidly captured by CD169+ SCS macrophages and lymph-node-resident dendritic cells lining the sinus floor, which translate the mRNA payload and relay intact antigen across the sinus floor to cognate B cells and follicular dendritic cells (FDCs) within B cell follicles, while migratory dendritic cells arriving from the muscle sustain antigen input over subsequent days [77,78,80]. Because particulate antigen and persistent mRNA translation supply FDCs continuously for days to weeks, the germinal-centre reaction is sustained rather than transient [77,78]. The same property explains why dose sparing is possible at all, and why the interval between doses matters more for mRNA vaccines than for most adjuvanted proteins. It also defines the measurement problem, because the output of a germinal centre is a function of its duration, and duration cannot be observed in humans without lymph-node fine-needle aspiration. Durability is consequently predicted from serum titres at six months rather than from the lymphoid process that produces them [79]."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0031",
+      "section": "4. Immune Mechanism / 4.2. Germinal Centres and Durability",
+      "text": "Durability is nonetheless finite. As observed in the context of SARS-CoV-2 vaccination, neutralising titres fall several-fold within six months, and protection against infection wanes faster than protection against severe disease [81,82]. Two mechanisms complicate updating for rapidly evolving respiratory viruses such as SARS-CoV-2. Antigenic drift erodes neutralisation, as the Omicron lineage demonstrated, and the pace of that drift has not slowed [83,84]. Immune imprinting biases responses towards previously seen epitopes, so that boosters with updated antigens elicit a partly mismatched repertoire [85]. Imprinting is not unique to mRNA vaccines, but it is more visible here, because the platform can update antigen so quickly that the immunological lag, rather than the manufacturing lag, becomes limiting."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0032",
+      "section": "4. Immune Mechanism / 4.3. T Cells and Correlates of Protection",
+      "text": "mRNA vaccines induce Th1-biased CD4+ T cells and functional CD8+ T cells, with antigen-specific cells detectable years after vaccination [86,87]. Mechanistically, robust CD8+ T cell priming relies on two complementary pathways that bridge exogenous LNP uptake to cytosolic MHC-I loading (Figure 4b) [80,88]. First, when LNPs are internalised by dendritic cells via clathrin-mediated endocytosis or macropinocytosis, protonation of the ionisable lipid in acidifying endosomes (pH 5.0–6.0) destabilises the endosomal membrane and releases mRNA into the cytosol; endogenous ribosomal translation then generates cytosolic protein that is degraded by the proteasome, transported into the endoplasmic reticulum via the transporter associated with antigen processing (TAP), and loaded onto MHC-I molecules [88]. Second, specialised cross-presenting dendritic cell subsets—specifically conventional type 1 dendritic cells (cDC1s, defined by XCR1 and CLEC9A expression) alongside migratory cDC2s—acquire either intact LNPs or antigen secreted and released from transfected myocytes and transfer exogenous protein from endolysosomal compartments into the cytosol for proteasomal MHC-I cross-presentation [80,88]. The physicochemical properties of the LNP directly govern how efficiently these dendritic cell subsets are engaged: particles below 80–100 nm with neutral-to-slightly negative surface charge drain efficiently through afferent lymphatics to reach lymph-node-resident XCR1+ cDC1s, whereas larger or more cationic particles are retained at the injection site and rely on migratory cDC2s; meanwhile, the cone-forming geometry and endosomal membrane-disruption capacity of the ionisable lipid dictate the fraction of internalised mRNA and protein that escapes into the cytosol before lysosomal degradation [80,88]. T cells are less affected by antigenic drift than neutralising antibodies, which is one reason severe-disease protection is more durable than infection protection. For humoral immunity in the context of SARS-CoV-2 vaccines, the relationship between titre and protection is now quantified well enough to support immunobridging: neutralising titre against the SARS-CoV-2 spike is highly predictive of protection from symptomatic infection, and this relationship has been used to interpret variant-specific and booster data [82,89]. The remaining gap is mucosal immunity. Intramuscular vaccination primes systemic lymphoid organs without imprinting mucosal homing receptors (such as α4β7 integrin or CCR9/CCR10) and consequently produces little respiratory secretory IgA (sIgA) or airway tissue-resident memory T cell response, which limits effects on viral acquisition and transmission, while direct mucosal delivery closes only part of that gap in preclinical models [90,91]. Two fundamental barriers explain why intranasal or inhaled LNP delivery remains difficult to translate [90,91,92]. The first is biophysical: the respiratory epithelium is coated by a viscoelastic mucus blanket composed of densely glycosylated, negatively charged mucin fibres undergoing continuous mucociliary clearance; conventional LNPs are sterically and electrostatically trapped within this mucin mesh and cleared before they can penetrate to underlying epithelial cells and nasal-associated lymphoid tissue (NALT) dendritic cells [90,92]. Overcoming mucin trapping requires re-engineering the LNP corona (for example, using dense low-molecular-weight PEG, zwitterionic polymers or degradable polymeric carriers) while resisting shear-induced destabilisation during aerosolisation [91,92]. The second barrier is toxicological: cationic and ionisable lipids can provoke acute airway and pulmonary inflammation upon inhalation, and intranasally instilled nanoparticles deposited near the olfactory epithelium can undergo retrograde axonal or perineural transport along the olfactory nerve across the cribriform plate into the olfactory bulb, creating a significant risk of olfactory bulb inflammation, microglial activation and central nervous system neurotoxicity [90,92]. Rigorous exclusion of olfactory-bulb biodistribution and neuroinflammation is therefore a mandatory prerequisite for clinical intranasal LNP formulations."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0033",
+      "section": "4. Immune Mechanism / 4.3. T Cells and Correlates of Protection",
+      "text": "Correlates of protection are, however, assay-specific in a way that is often glossed over. The titre–protection relationship established for COVID-19 links one neutralisation assay to one clinical endpoint, and it transfers across vaccines because assay and endpoint were held constant, not because neutralisation captures the whole mechanism [82,89]. Where either changes, the threshold does not transfer: protection against RSV lower-respiratory-tract disease is a different endpoint from symptomatic infection, and protection against congenital CMV infection has no established immunological threshold at all. For pathogens for which antibodies are necessary but insufficient, Fc-mediated effector functions and T cell responses will have to enter the correlate, and neither are measured in a standardised way across trials."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0034",
+      "section": "4. Immune Mechanism / 4.4. Imprinting and the Limits of Antigen Updating",
+      "text": "Updating the antigen is the platform’s advertised advantage, and immunology is where that advantage is weakest. As demonstrated in the context of SARS-CoV-2 vaccination and repeated variant boosters, repeated exposure to related SARS-CoV-2 spike antigens drives the response towards epitopes that were immunodominant at first exposure, so that a booster carrying a matched updated sequence still recruits a partly mismatched repertoire; the same mechanism has shaped the convergent evolution of SARS-CoV-2 escape variants [83,85]. The effect is not unique to mRNA vaccines, but the platform makes it visible, because the constraint moves from manufacturing to immunology: a sequence can be designed in weeks and produced in months, whereas the B cell repertoire that will respond to it was fixed years earlier."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0035",
+      "section": "4. Immune Mechanism / 4.4. Imprinting and the Limits of Antigen Updating",
+      "text": "Two design strategies are being tested against this. The first changes the immunogen rather than the strain, using germline-targeting immunogens and mosaic or computationally designed trimers to engage naive B cells that current antigens do not reach [43,93,94]. The second changes the schedule, spacing exposures so that earlier germinal centres have resolved before the next antigen arrives. Both require something the field has not yet integrated into routine clinical trial design: a quantitative measurement of the pre-vaccination repertoire and of the epitope bias it imposes, taken before the formulation is chosen rather than after the trial has read out. High-throughput phage immunoprecipitation sequencing (PhIP-Seq) and pan-viral serological profiling platforms such as VirScan—which display proteome-wide peptide tiles across the human viral exposome on bacteriophages to map individual antibody repertoires at epitope resolution—offer a direct technological solution to this bottleneck [95,96,97]. Incorporating exposome-wide PhIP-Seq profiling prior to immunisation could quantify baseline cross-reactive antibody footprints and historical imprinting hierarchies across cohorts, enabling rational selection of epitope-resurfaced immunogens and adjuvant set-points tailored to pre-existing immunity [96,97]."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0036",
+      "section": "5. Clinical Translation / 5.1. COVID-19",
+      "text": "The two pivotal trials set the benchmark: 95% efficacy for BNT162b2 and 94.1% for mRNA-1273 against symptomatic COVID-19 [3,4], with high real-world effectiveness in mass-vaccination settings. Protection was lower against Omicron but remained substantial against severe disease, and boosting restored neutralisation against matched variants [26,83], while the subsequent licensure of the saRNA vaccine KOSTAIVE (ARCT-154) in Japan and Europe demonstrated that replicating RNA formats can extend the duration of neutralising antibody persistence at lower RNA doses [18]. The programme also established population-level safety at a scale no other vaccine platform has matched, and it exposed the two signals (reactogenicity and rare myocarditis) that now define the tolerability agenda."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0037",
+      "section": "5. Clinical Translation / 5.1. COVID-19",
+      "text": "The practical legacy is less about efficacy than about logistics. Annual antigen updates are now routine, the interval between sequence release and formulated product has fallen to weeks, and the regulatory pathways for strain changes are established. Those are platform properties, and they are the reason influenza and CMV programmes could be designed before the COVID-19 programmes had finished reporting."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0038",
+      "section": "5. Clinical Translation / 5.1. COVID-19",
+      "text": "A second legacy is regulatory. Once a platform has an approved product, antigen changes can be filed as variations supported by immunogenicity bridging rather than by new efficacy trials, and that pathway, more than the vaccine itself, makes rapid strain updating economically viable. The influenza programme is the first to depend on it, and the CMV programme will test whether bridging also holds for a multivalent antigen."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0039",
+      "section": "5. Clinical Translation / 5.2. Respiratory Syncytial Virus",
+      "text": "mRNA-1345 encodes a prefusion-stabilised RSV F and showed 82.4% efficacy against RSV lower-respiratory-tract disease with two or more symptoms in adults aged 60 years and older [19]. Approval in May 2024 made it the first mRNA vaccine licensed for a non-COVID indication and, more importantly, the first test of the platform against a pathogen for which effective adjuvanted protein vaccines already existed. Immunogenicity of revaccination at 12 months has since been reported, addressing the practical question of annual or biennial schedules [98]. The commercial picture is more contested than the clinical one, because the platform must now compete on durability and cost rather than on speed."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0040",
+      "section": "5. Clinical Translation / 5.3. Influenza and Combination Vaccines",
+      "text": "Influenza is the most informative test case, because the comparator is a well-established, moderately effective vaccine. Phase 3 trials of mRNA-1010 met their immunogenicity endpoints against influenza A and B strains, eliciting humoral responses that differ qualitatively from those induced by adjuvanted or standard-dose inactivated vaccines, and following confirmation of clinical efficacy in adults [20,99,100], the US FDA approved mFlusiva (mRNA-1010) in August 2026 as the first licensed mRNA seasonal influenza vaccine [21]. The strategic appeal is manufacturing: a strain update is a sequence change rather than a reassortment and egg-adaptation cycle, which removes a rate-limiting step in the annual campaign."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0041",
+      "section": "5. Clinical Translation / 5.3. Influenza and Combination Vaccines",
+      "text": "Combination formulations extend the same logic. Vaccines delivering influenza and SARS-CoV-2 antigens in one injection (such as mRNA-1083) have completed phase 1/2 and phase 3 immunogenicity testing, demonstrating non-inferior or superior humoral responses with acceptable reactogenicity at the doses tested [101,102]. If clinical effectiveness holds, the annual respiratory vaccine could become a single multicomponent product, which would simplify both procurement and delivery."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0042",
+      "section": "5. Clinical Translation / 5.4. Cytomegalovirus",
+      "text": "CMV is the hardest target in the current portfolio, because protection requires neutralising antibodies against both the gB fusion protein and the pentameric gH/gL/UL128/UL130/UL131 complex, together with cellular immunity. mRNA-1647 encodes six mRNAs (five forming the pentameric complex and one encoding gB) to cover both arms, and its phase 2 immunogenicity exceeded that of the historic gB/MF59 subunit vaccine, eliciting broader epithelial and fibroblast neutralisation and higher antibody-dependent cellular cytotoxicity [27]. However, topline results from the pivotal phase 3 CMVictory trial (NCT05085366) in seronegative women of childbearing age, reported in late 2025, showed that mRNA-1647 did not meet its primary efficacy endpoint for preventing primary CMV infection (achieving only 6–23% vaccine efficacy across case definitions), leading to discontinuation of the congenital CMV development programme, while phase 2 evaluation continues in haematopoietic stem-cell transplant recipients to suppress viral reactivation. This phase 3 readout is arguably the most instructive immunological data point for the platform since 2020: it demonstrates that generating high systemic neutralising titres against known entry complexes is not by itself sufficient to achieve sterilising mucosal immunity against a latent, immune-evasive herpesvirus, reinforcing the need to pair rational antigen selection with mucosal and Fc-effector correlates of protection."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0043",
+      "section": "5. Clinical Translation / 5.5. HIV and Other Targets",
+      "text": "HIV requires induction of broadly neutralising antibodies, which no vaccine has achieved. The germline-targeting approach instead aims to prime rare B cell precursors, and mRNA–LNP delivery of designed trimers and nanoparticles now elicits precursor responses in preclinical models, non-human primates and phase 1 human trials [44,93,94]. Beyond HIV, the preclinical and early clinical portfolio spans Zika, Ebola, Nipah, chikungunya, Lassa, dengue, malaria and norovirus, and mRNA-encoded monoclonal antibodies provide an alternative route to passive protection [25,103,104]. In parallel, the therapeutic oncology milestone achieved in August 2026 by the personalised neoantigen vaccine intismeran autogene (mRNA-4157/V940, encoding up to 34 patient-specific neoantigens) plus pembrolizumab—which significantly improved recurrence-free and distant metastasis-free survival in a phase 3 trial of resected high-risk melanoma [23]—provides critical cross-validation for infectious-disease targets that depend on potent, durable CD8+ and CD4+ T cell immunity. Table 3 summarises the clinical stage of the current pipeline."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0044",
+      "section": "6. Safety and Tolerability",
+      "text": "The safety database for LNP–mRNA vaccines exceeds that of any previous vaccine platform. Local and systemic reactogenicity is more frequent than after protein or vectored vaccines, is dependent on both dose and dose number, and is consistent with the innate mechanism described above [3,4,73]. It is transient and self-limiting, but it is the main driver of hesitancy in repeated-use settings and the main constraint on dose escalation."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0045",
+      "section": "6. Safety and Tolerability",
+      "text": "Myocarditis and pericarditis are the signal that matters clinically. Cases cluster in adolescent and young adult males within days of the second dose, at reported rates of roughly 1–10 per 100,000 vaccinated individuals overall and considerably higher in males aged 12–29 years [105,106]. Population-based analyses confirm the association while showing that the absolute risk is low and that SARS-CoV-2 infection carries a substantially higher risk of the same events [107,108]. The mechanism is unresolved; proposed contributors include molecular mimicry with cardiac antigens, LNP-driven innate inflammation and sex-hormone-dependent immune regulation. Anaphylaxis is rarer still, of the order of 2.5–5 per million doses, and is attributed mainly to the PEG-lipid rather than to the mRNA [109,110]."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0046",
+      "section": "6. Safety and Tolerability",
+      "text": "Three implications follow. First, the myocarditis signal argues for dose and schedule optimisation rather than platform abandonment, and for formulation changes that lower the innate set-point without lowering the germinal-centre response, which is precisely the trade-off the particle–immune interface governs. Second, by late 2026, anti-PEG immunity is no longer viewed merely as a latent concern but is widely recognised across the field as one of the primary limiting factors of the LNP platform for repeated boosting and multi-vaccine regimens [110,111,112]. Clinical studies have demonstrated that mRNA–LNP vaccination (particularly with mRNA-1273) markedly boosts pre-existing and de novo anti-PEG IgM and IgG titres in humans [111]. Upon subsequent administrations, circulating anti-PEG IgM antibodies bind to the PEGylated nanoparticle surface and trigger the accelerated blood clearance (ABC) phenomenon: complement fixation via the classical and lectin pathways deposits C3b/iC3b opsonins onto the LNP corona, driving rapid phagocytic sequestration by hepatic Kupffer cells and splenic macrophages while simultaneously generating anaphylatoxins (C3a and C5a) that can provoke complement-activation-related pseudoallergy (CARPA) and systemic reactogenicity [110,111,112]. Third, pregnancy and immunocompromised populations have been studied enough to support clinical use [113,114] but not enough to define optimal booster schedules. Post-authorisation surveillance remains the only mechanism capable of detecting events below 1 in 100,000, and it should be designed as part of the platform rather than appended to it."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0047",
+      "section": "6. Safety and Tolerability",
+      "text": "Overcoming anti-PEG immunity and the ABC phenomenon has consequently motivated an intensive search for stealth polymer alternatives to PEG-lipids, including polysarcosine (pSar, a non-immunogenic polypeptoid based on endogenous sarcosine), hydrophilic poly(2-oxazoline)s (POx, such as poly(2-ethyl-2-oxazoline) and poly(2-methyl-2-oxazoline)), and zwitterionic or hyperbranched polyglycerol coronas [112,115]. For example, pSar-functionalised LNPs match or exceed the mRNA transfection potency of DMG-PEG2000 formulations while abolishing anti-PEG antibody binding, reducing complement activation and lessening proinflammatory cytokine release upon repeat dosing [115]. Crucially, replacing the hydrophilic corona layer is not a simple one-for-one excipient swap: the chemical identity, chain length, molar density and lipid-anchor desorption kinetics of the stealth polymer directly govern steric hydration, plasma protein adsorption (including apolipoprotein E versus complement and immunoglobulin opsonisation) and receptor-mediated endocytosis, thereby shifting in vivo organ and cellular tropism between muscle, draining lymph nodes, the liver and the spleen [47,112,115]. Designing PEG-free LNPs therefore requires co-optimising the corona polymer alongside the ionisable lipid across all three interfaces."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0048",
+      "section": "6. Safety and Tolerability",
+      "text": "Two structural changes in preclinical and clinical safety evaluation would accelerate that co-optimisation. First, clinical trials should report solicited local and systemic reactogenicity on a standardised numerical scale alongside the exact mRNA dose, lipid-to-RNA ratio and anti-PEG antibody status, so that the innate set-point becomes a quantitatively comparable property across products rather than an isolated trial observation. Second, the field urgently requires a validated preclinical animal model that faithfully reproduces the human adolescent male myocarditis signal; without one, competing mechanistic hypotheses cannot be falsified prior to large clinical trials, and every novel lipid or corona modification carries an unquantified cardiac risk."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0049",
+      "section": "7. Manufacturing, Access and Preparedness",
+      "text": "The manufacturing achievement of 2020–2021 is easy to understate. BNT162b2 alone exceeded 4 billion doses within two years, achieved through process intensification, parallelised micromixing and rapid construction of new facilities [59,60]. The platform’s advantage is that a new antigen requires a sequence change rather than a new cell line, so the same facility can switch product in weeks rather than months [116]. That property is why LNP–mRNA is the central enabling technology of the 100 Days Mission, which aims to deliver a vaccine within 100 days of pathogen identification [117]."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0050",
+      "section": "7. Manufacturing, Access and Preparedness",
+      "text": "Access did not follow scale. Early in the pandemic, more than 80% of doses went to high-income countries, and ultra-cold logistics compounded the disparity [64]. Regional manufacturing, most visibly through the WHO mRNA technology transfer hub in South Africa, is the structural response, and its success depends less on technology transfer than on sustained demand, regulatory capacity and workforce [118]. Thermostable and lyophilised formulations, prefilled devices and simplified release testing are necessary complements [63]. Without them, the platform’s speed benefits the countries that need it least, and the next pandemic would reproduce the same asymmetry."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0051",
+      "section": "7. Manufacturing, Access and Preparedness",
+      "text": "Manufacturing economics are directly coupled to formulation design rather than being a downstream commercial detail. At pandemic scale, the cost of goods per dose for an LNP–mRNA vaccine is driven primarily by raw materials for in vitro transcription (particularly synthetic cap analogues and modified nucleoside triphosphates), GMP synthesis of the ionisable and stealth lipids, and sterile fill-finish and cold-chain distribution. Because the required mass of both mRNA drug substance and lipid excipients scales linearly with the human clinical dose, formulation advances that lower the effective dose without triggering dose-limiting reactogenicity—or that allow storage at 2–8 °C in multi-dose vials—reduce manufacturing cost per dose and expand global production capacity in direct proportion. However, academic formulation screening almost exclusively optimises peak antibody titre in mice rather than minimum effective human dose, thermostability or synthetic simplicity of the lipid, creating a persistent disconnect between laboratory discovery and equitable global access."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0052",
+      "section": "8. The Measurement Gap: From Correlation to Prediction / 8.1. Why Release Specifications Cannot Predict Immunogenicity",
+      "text": "Every licensed LNP–mRNA vaccine is released against a regulatory specification: mRNA integrity above a defined threshold, encapsulation efficiency typically above 90%, a Z-average diameter between 60 and 100 nm, a polydispersity index below 0.2, an apparent pKa in the 6.1–6.7 window, and a defined lipid molar ratio. As codified in the European Pharmacopoeia general texts on mRNA vaccines (5.36, 5.39 and 5.40) [61], mandatory release specifications now also encompass 5′ capping efficiency, poly(A) tail length, quantitative residual dsRNA in the drug substance, lipid-related oxidative impurities and mRNA–lipid covalent adducts measured by LC-MS [62], and in vitro cell-based antigen expression of the formulated drug product. These attributes are necessary conditions for batch-to-batch consistency and safety, and two of them—residual dsRNA in the drug substance and in vitro cell-based bioactivity of the LNP–mRNA drug product—provide direct functional value: dsRNA content sets the baseline innate activation floor [11,12], while cell-based transfection potency in defined target cells serves as a valuable surrogate endpoint for functional batch comparability and for relative ranking of closely related LNP compositions [61]. Even so, release specifications alone are not ab initio in vivo design rules. Two formulations that meet every physicochemical specification can still differ by an order of magnitude in the primate dose required for the same adaptive immune response, as the lipid series that produced the current clinical ionisable lipids demonstrated: apparent pKa and particle size were held nearly constant, while potency in non-human primates moved tenfold [14,46]. Standard release specifications constrain what the product is, not how it traffics across tissues in vivo."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0053",
+      "section": "8. The Measurement Gap: From Correlation to Prediction / 8.1. Why Release Specifications Cannot Predict Immunogenicity",
+      "text": "The gap is therefore not a failure of analytics but a mismatch of objectives. Release testing asks whether a batch is what the label says it is. A design rule asks what a formulation will do in a primate at a given dose. The first question can be answered on the batch; the second requires a model linking structure to intracellular fate to immune output, and no such model exists at the accuracy a design decision requires. Table 4 states the requirement in the form in which it would have to be met: for each interface, the property to be predicted, the metric that defines it, the assay that supplies the metric, the current status of that assay, and the threshold the prediction would have to reach."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0054",
+      "section": "8. The Measurement Gap: From Correlation to Prediction / 8.2. Three Interfaces, One Measurement Stack",
+      "text": "The table is ordered by maturity, and the difference between the blocks is instructive. In the first block, every row is already quantified; what is missing is the mapping from one row to the next, so that a lipid structure and a mixing protocol predict a core morphology and, through it, a stability profile. That mapping is the predictive model of the lipid–RNA interface, and the biophysical tools to build it exist [51,52]. In the second block, the assays exist but are not comparable across studies: while in vitro cell-based expression provides a useful relative surrogate within a homologous series, endosomal escape is typically reported as a bulk fraction for a single immortalised cell line at a fixed time point, and that fraction is then compared across formulations whose in vivo potency differs by two orders of magnitude [66,67,70,71]. In the third block, there is no standardised assay at all, which is why the same mRNA dose can be well tolerated in one product and dose-limiting in another."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0055",
+      "section": "8. The Measurement Gap: From Correlation to Prediction / 8.2. Three Interfaces, One Measurement Stack",
+      "text": "The right-hand column is what turns a characterisation into a design rule, and it is the part of the table most likely to be contested. A threshold such as “predicted within threefold from lipid structure” is a claim about the accuracy that a formulation decision requires, not a statistical target; if a model predicts potency to within tenfold, the screen it was meant to replace is still cheaper. The same logic applies to the third interface, where the required output is deliberately stated as a single dose-normalised scalar. Regulators, purchasers and clinicians compare products rather than mechanisms, and a metric that is not scalar cannot enter that comparison. Whether such a scalar can exist is an open question, but the candidate biology is specific: residual dsRNA sensing, lipid head-group sensing through TLR4 and CD1d, the IL-1 axis, and complement activation by the PEG corona each produce a dose-proportional systemic signal that could be calibrated against human reactogenicity data [54,73,75,110,111]. Figure 5 groups the six engineering responses that these rows imply, and each of them is a candidate intervention on a single row rather than a change of platform."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0056",
+      "section": "8. The Measurement Gap: From Correlation to Prediction / 8.2. Three Interfaces, One Measurement Stack",
+      "text": "Three rows are absent from Table 4 because no candidate metric exists even in principle. The first is batch comparability across manufacturing changes: process transfers and scale changes alter the particle in ways that release specifications do not fully capture, and the clinical consequences are usually discovered in bridging studies rather than predicted [59,60]. The second is the contribution of the device and the injection itself, which sets the local innate environment and is not a property of the formulation. The third is the relationship between the antigen-specific response and the background inflammatory and pre-vaccination repertoire state of the vaccinee, which is large enough to dominate titre variability in older adults and in previously exposed populations [86,87,96]."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0057",
+      "section": "8. The Measurement Gap: From Correlation to Prediction / 8.3. Reference Materials, Reporting Standards and Benchmark Sets",
+      "text": "A design rule is only as good as the data it is fitted to, and the data in this field are not commensurable. Lipid structures are reported under different nomenclatures; apparent pKa is measured by TNS titration at different lipid concentrations and ionic strengths; mixing is described by flow-rate ratios that do not translate between devices; and dose is expressed variously as total mRNA, encapsulated mRNA or total lipids. A model trained on this literature learns the reporting conventions of its sources as much as the underlying biology [57,58]. The minimum requirement is a reporting checklist covering lipid identity and purity, molar ratios, the pKa method, mixing parameters and device, the encapsulation assay, dose basis and species, and the full set of immunological readouts with their assay platforms."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0058",
+      "section": "8. The Measurement Gap: From Correlation to Prediction / 8.3. Reference Materials, Reporting Standards and Benchmark Sets",
+      "text": "Beyond reporting, the field needs a benchmark: a small set of formulations characterised by several laboratories with the same assays, in the way that reference materials standardised the measurement of antibody therapeutics. Such a set would do two things that no single laboratory can. It would separate inter-laboratory variance from formulation variance, which is currently inseparable in the published record, and it would supply the negative data that machine-learning approaches lack: published lipid libraries are biased towards compounds that worked, so a model trained on them learns where the cliff is not. Consortia and funders, rather than individual groups, are the plausible owners of such a resource, and the precedent from structural biology—deposition as a condition of publication—is the mechanism most likely to make it used."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0059",
+      "section": "8. The Measurement Gap: From Correlation to Prediction / 8.4. How the Agenda Could Be Tested",
+      "text": "A programme of this kind is falsifiable in a specific way, and the test is worth stating before the work is done. Assemble a blinded set of formulations, predict from structure and formulation parameters alone their potency in non-human primates, their organ-resolved expression and their reactogenicity at a fixed dose, and commit to the predictions in advance. Agreement within threefold on potency, and the correct ordering of reactogenicity across ten formulations, would establish that the interfaces are coupled tightly enough to design against. Systematic failure would locate the interface at which the coupling is missing, which is the more useful outcome of the two. That no such formulation exists today, and that candidates are still compared by ranking rather than by calculation, is the evidence for the claim advanced here."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0060",
+      "section": "9. Conclusions",
+      "text": "Four developments would change the trajectory. The first is a predictive model of the lipid–RNA interface: a quantitative relationship linking lipid structure, apparent pKa and mixing conditions to internal nanostructure, and nanostructure to stability and potency. The biophysical toolkit to build it now exists, and machine-learning-guided lipid design is beginning to supply structure–activity data at the required scale [52,58]."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0061",
+      "section": "9. Conclusions",
+      "text": "The second is a quantitative, cell-resolved map of endosomal escape and tropism in vivo, enabled by cryo-ET, Galectin-8/9 FRET sensors and standardised cell-based potency assays [70,71]. Without it, targeting remains a screening exercise and the 1–4% escape figure will continue to be quoted without being improved [66,69]. The third is an innate set-point metric: a measurable property of a formulation (integrating residual dsRNA, lipid oxidation impurities and head-group sensing of TLR4 and CD1d alongside anti-PEG corona reactivity) that predicts reactogenicity in humans at a given dose [54,62,75,112]. The fourth is a mucosal formulation engineered to penetrate the respiratory mucin barrier without olfactory-bulb neurotoxicity and tolerable enough for repeated use; without it, the platform will continue to protect primarily against severe disease rather than against mucosal infection [90,92]."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0062",
+      "section": "9. Conclusions",
+      "text": "None of these is a breakthrough of the kind that nucleoside modification represented, and that is the point. LNP–mRNA vaccines have proved that a synthetic, sequence-defined vaccine can be manufactured at global scale and can protect against a novel pathogen within a year. What remains is to convert an empirically optimised system into a designable one, so that the next formulation, and the next pathogen, do not each require a screening campaign. The clinical pipeline (now encompassing more than twenty indications, licensed vaccines across COVID-19 including the saRNA vaccine KOSTAIVE, RSV with mRESVIA, and seasonal influenza with mFlusiva, instructive phase 3 findings in CMV, and phase 3 clinical validation in melanoma) provides both the motivation and the material for that transition."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0063",
+      "section": "Acknowledgments",
+      "text": "The authors acknowledge the institutional support of Ruijin Hospital, Shanghai Jiao Tong University School of Medicine, and of the participating institutions."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0064",
+      "section": "Abbreviations",
+      "text": "ABC, accelerated blood clearance; AUC, area under the curve; cDC1, conventional type 1 dendritic cell; CMV, cytomegalovirus; cryo-EM, cryo-electron microscopy; cryo-ET, cryo-electron tomography; DLS, dynamic light scattering; dsRNA, double-stranded RNA; ED50, median effective dose; FDC, follicular dendritic cell; FRET, Förster resonance energy transfer; IP-RP, ion-pair reversed-phase; ISG, interferon-stimulated gene; LC-MS, liquid chromatography–mass spectrometry; LNP, lipid nanoparticle; m1Ψ, N1-methylpseudouridine; MHC, major histocompatibility complex; mRNA, messenger RNA; PDI, polydispersity index; PEG, polyethylene glycol; Ph. Eur., European Pharmacopoeia; PhIP-Seq, phage immunoprecipitation sequencing; pKa, negative logarithm of the acid dissociation constant; POx, poly(2-oxazoline); pSar, polysarcosine; SAXS, small-angle X-ray scattering; saRNA, self-amplifying RNA; SCS, subcapsular sinus; siRNA, small interfering RNA; SORT, selective organ targeting; Tfh, T follicular helper; TLR, Toll-like receptor; TNS, 2-(p-toluidino)naphthalene-6-sulfonate; UTR, untranslated region."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0065",
+      "section": "Author Contributions",
+      "text": "Y.Z.: Writing—original draft, and formal analysis; H.C.: formal analysis and writing—review and editing; S.Z.: visualisation; L.H. and C.X.: methodology and formal analysis; B.H.: conceptualisation; X.L.: writing—review and editing, writing—original draft, methodology, and conceptualisation. All authors have read and agreed to the published version of the manuscript."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0066",
+      "section": "Data Availability Statement",
+      "text": "No new data were created or analyzed in this study. Data sharing is not applicable to this article."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0067",
+      "section": "Conflicts of Interest",
+      "text": "Yunwang Zhao and Hongxian Cheng are employees of Gansu Tianrun Shangjian Medical Technology Co., Ltd.; Shiyi Zhou is an employee of Shanghai Weilai Biotechnology Co., Ltd.; Chenlin Xiu and Baihai Huang are employees of CSPC Megalith Biopharmaceutical Co., Ltd. These companies have interests in mRNA vaccine development. Lei He (Shanghai Jiao Tong University) and Xiongxiong Lu (Ruijin Hospital, Shanghai Jiao Tong University School of Medicine) declare no competing interests. The funder had no role in the design of the study, in the interpretation of the literature, or in the decision to publish the results."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0068",
+      "section": "Funding Statement",
+      "text": "This work was supported in part by the National Natural Science Foundation of China (81560346)."
+    },
+    {
+      "source_id": "PMC13808064",
+      "doi": "10.3390/vaccines14110998",
+      "paragraph_id": "p0069",
+      "section": "Associated Data / Data Availability Statement",
+      "text": "No new data were created or analyzed in this study. Data sharing is not applicable to this article."
+    },
+    {
+      "source_id": "PMC13755665",
+      "doi": "10.1002/adma.75174",
+      "paragraph_id": "p0001",
+      "section": "Introduction",
+      "text": "Lipid nanoparticles (LNPs) are increasingly the leading platform for in vivo delivery of nucleic acid cargo [1]. Clinical successes include the regulatory approval of Onpattro in 2018 (the first RNAi therapeutic) [2] and the approval of the LNP mRNA COVID‐19 vaccines in 2020 [3, 4]. There are now over 400 LNP mRNA therapeutics in development, with over 100 having reached the clinic [1, 5]. Basic research efforts are now focused on extending the utility of LNP RNA systems to transfect extrahepatic tissues and on increasing the overall transfection potency of these systems."
+    },
+    {
+      "source_id": "PMC13755665",
+      "doi": "10.1002/adma.75174",
+      "paragraph_id": "p0002",
+      "section": "Introduction",
+      "text": "There is confusion in the field as to when LNP RNA particles are actually formed during the formulation process. Some assume that the particles form at pH 4 when the lipids in ethanol (EtOH) are mixed with nucleic acid cargos dissolved in a pH 4 aqueous buffer. However, this is not the case. At pH 4, the ionizable lipids are protonated (positively charged) and able to adopt a bilayer structure in an aqueous environment. Given that bilayer lipids dissolved in EtOH form very small vesicles when dispersed in an aqueous medium [6], the ionizable lipids, in combination with the “helper” lipids (e.g., distearoylphosphatidylcholine (DSPC) and cholesterol), form small positively charged bilayer structures [7]. At pH 4, a proportion of these combine with the negatively charged nucleic acid cargo to form complexes. Subsequently, as the preparation is dialyzed against PBS to eliminate EtOH and raise the pH to physiological values, the ionizable lipids adopt the neutral form, leading to the small vesicles fusing with each other and with the nucleic acid‐containing complexes [7]. The fusion process ends when the concentration of PEG‐lipid on the exterior monolayer inhibits further fusion."
+    },
+    {
+      "source_id": "PMC13755665",
+      "doi": "10.1002/adma.75174",
+      "paragraph_id": "p0003",
+      "section": "Introduction",
+      "text": "The process outlined above potentially leads to a heterogeneous LNP mixture. LNP RNA systems with varying RNA payloads and lipid compositions can be formed, as well as empty LNP systems. Techniques that encourage formation of more homogeneous LNP RNA systems are required. In this regard, early studies on LNP‐nucleic acid systems showed that lipid components are able to flip‐flop rapidly across bilayers and exchange rapidly between LNP in the presence of 25%–40% EtOH (v/v) [8]. Further, more recent studies have shown that fusion can be induced early in the formulation process by formulating in pH 4 buffers with high ionic strengths [9], resulting in improved transfection properties. Here we explore whether more homogeneous and more potent LNP RNA systems can be achieved by using a two‐step dialysis process. The first dialysis is aimed at inducing fusion and also improving homogeneity by using a reasonably high ionic strength, pH 4 dialysis medium containing high levels of EtOH. The second dialysis is against PBS to remove EtOH and raise the pH. We show that the resulting LNP mRNA systems exhibit a higher mRNA copy number per LNP, a reduced proportion of empty LNP, and enhanced transfection potency both in vitro and in vivo."
+    },
+    {
+      "source_id": "PMC13755665",
+      "doi": "10.1002/adma.75174",
+      "paragraph_id": "p0004",
+      "section": "Results / Identification of Optimized Dialysis Procedures",
+      "text": "LNP consisting of norMC3/DSPC/cholesterol/PEG‐DMG (50/10/38.5/1.5 mol%, respectively; the “Onpattro‐like” lipid composition) formulated using a T‐junction mixer in a 25 mM NaOAc pH 4 medium and containing mRNA encoding firefly luciferase (FLuc) (N/P = 6) were taken as the starting material. The next step in the formulation process is typically dialysis against PBS to raise the pH and remove EtOH. As noted, raising the pH converts the ionizable lipid to the neutral form, destabilizing the vesicles formed at pH 4 and inducing fusion [7, 10]. Here we use the first dialysis to induce fusion at pH 4 rather than raising the pH. Previous work has shown that pH 4 media with high ionic strength NaOAc can induce fusion between LNPs with the Onpattro‐like composition [9, 10]. We chose a pH 4 buffer containing 163 mM NaOAc as a suitable medium, as it induced essentially complete fusion of LNP systems consisting of norMC3/DSPC/Cholesterol/PEG‐DMG (50/10/38.5/1.5 mol%, respectively) within 6 h (see Figure S1)."
+    },
+    {
+      "source_id": "PMC13755665",
+      "doi": "10.1002/adma.75174",
+      "paragraph_id": "p0005",
+      "section": "Results / Identification of Optimized Dialysis Procedures",
+      "text": "Two types of formulations were generated for further studies using the protocol summarized in Figure 1A. The first (control) formulation (cLNP mRNA) used the standard one‐step dialysis protocol against PBS following T‐tube mixing with 25 mM NaOAc at pH 4. The second two‐step formulation involving dialysis in the presence of EtOH (eLNP mRNA) was generated by first formulating in the presence of 25 mM NaOAc at pH 4 and then dialyzing against a pH 4, 163 mM NaOAc buffer containing EtOH (0%–35% (v/v)), followed by a second dialysis against PBS. The eLNP mRNA formulation gave rise to somewhat larger systems than the cLNP mRNA as detected by dynamic light scattering (DLS; Figure 1B), increasing from a diameter of ∼50 nm for the cLNP to ∼75 nm for the eLNP formulations dialyzed in the presence of 25% (v/v) EtOH. It may be noted that all formulations resulted in PDI values below 0.1 (Figure 1C) with high encapsulation efficiencies (Figure 1D). Higher EtOH contents (35%) gave rise to reduced N/P values (Figure 1E), indicating loss of lipids (Figure S2), and resulted in larger particle sizes (Figure 1B,F and Figure S3). The eLNP mRNA systems dialyzed against 25% (v/v) EtOH were used in subsequent work."
+    },
+    {
+      "source_id": "PMC13755665",
+      "doi": "10.1002/adma.75174",
+      "paragraph_id": "p0006",
+      "section": "Results / Identification of Optimized Dialysis Procedures",
+      "text": "It should be noted that this fusion process does not depend on encapsulated cargo, as empty LNP formulations that were subjected to the two‐step buffer exchange process exhibited similar results (Figure S4). To further demonstrate LNP‐LNP fusion in the two‐step buffer exchange process is induced by the pH 4 163 mM NaOAc + EtOH buffer, the particle size at pH 4 of empty LNP (Figure S5) and LNP mRNA formulations (Figure S6) also increased as the EtOH content was raised. All formulations except for particles dialyzed against 35% (v/v) EtOH displayed a predominately oil core morphology following dialysis against PBS (Figure 1F; Figures S7 and S8)."
+    },
+    {
+      "source_id": "PMC13755665",
+      "doi": "10.1002/adma.75174",
+      "paragraph_id": "p0007",
+      "section": "Results / LNP mRNA Systems Formulated Through the Two‐Step Buffer Exchange Process Result in More Copies of mRNA per LNP",
+      "text": "The objective of this study was to improve the homogeneity of LNP mRNA systems by introducing the EtOH‐induced equilibration step at pH 4, which may be expected to result in exchange of lipids between LNPs to achieve equilibrium [8]. There is also the possibility that the mRNA loading of LNP could be enhanced due to fusion of complexes formed at pH 4. We have recently demonstrated that convex lens‐induced confinement (CLiC) imaging can be used to detect loaded versus unloaded LNP as well as the number of copies of mRNA per LNP [11, 12]. We therefore employed this technique to measure the proportion of empty LNP in an LNP mRNA preparation and the number of mRNA copies per LNP by incorporating DiO (a lipophilic dye) into the LNP and encapsulating Cy5‐FLuc mRNA. After T‐tube mixing, the particles were subjected to either the normal dialysis buffer exchange process using PBS to produce cLNP mRNA or the eLNP mRNA formulation employing the two‐step dialysis process. Single‐particle characterization was then performed on the cLNP mRNA and eLNP mRNA formulations employing CLiC imaging. Loaded LNP were distinguished from empty LNP by detecting the co‐localization of the mRNA Cy5 and LNP DiO fluorophores in a given LNP. Additionally, mRNA loading estimates were derived by normalizing the measured LNP mRNA Cy5 signal with the Cy5 signal of free mRNA. Finally, the hydrodynamic radius of an LNP was determined by measuring its rate of lateral diffusion in aqueous media and then deriving the radius employing a modified Stokes‐Einstein equation [11, 13]."
+    },
+    {
+      "source_id": "PMC13755665",
+      "doi": "10.1002/adma.75174",
+      "paragraph_id": "p0008",
+      "section": "Results / LNP mRNA Systems Formulated Through the Two‐Step Buffer Exchange Process Result in More Copies of mRNA per LNP",
+      "text": "As shown in Figure 2, the cLNP exhibited 83% loading as reported by the CLiC analysis whereas the eLNP exhibited 91% loading. Further, the cLNP only contained ∼2 copies of mRNA per LNP (Figure 2A) as opposed to the eLNP which contained an average of ∼6 copies of mRNA per LNP (Figure 2B). The CLiC analysis also revealed a smaller average particle size for both the mRNA loaded and empty LNPs of the cLNP mRNA formulation (r loaded = 42.2 ± 0.3 nm, r empty = 37.3 ± 0.5 nm) versus the eLNP system (r loaded = 63.1 ± 0.5 nm, r empty = 42.1 ± 1.0 nm) (Figure 2A,B), in agreement with DLS data. The increased mRNA loading for the eLNP mRNA formulation is consistent with the increase in size as detected by DLS and CLiC. This presumably arises due to fusion of vesicles and vesicle‐mRNA complexes formed at pH 4 together with redistribution of lipid due to the presence of 25% EtOH in the dialysis medium. The decrease in the proportion of small empty LNP likely arises due to an Ostwald ripening effect that promotes lipid transfer to the larger LNP systems."
+    },
+    {
+      "source_id": "PMC13755665",
+      "doi": "10.1002/adma.75174",
+      "paragraph_id": "p0009",
+      "section": "Results / LNP mRNA Systems Formulated Through the Two‐Step Buffer Exchange Process Result in More Copies of mRNA per LNP",
+      "text": "The loading procedure used to load RNA into LNP employing ionizable cationic lipids can also be used to load other negatively charged entities such as citrate‐coated gold nanoparticles (GNP) [14]. To visually demonstrate the equilibration process engendered by incubating in the pH 4 buffer containing EtOH, we investigated the effects of the two‐step buffer exchange process on loading GNP. The electron‐dense GNP can be readily visualized in LNP systems by employing cryo‐TEM. LNP GNP systems with the Onpattro‐based composition were generated in which 5 nm negatively charged GNPs (2.2E+13 GNP/µmol lipid) were substituted for mRNA using the one‐step and two‐step loading procedures. As shown in Figure S9A, the two‐step procedure resulted in improved GNP loading and a more homogeneous distribution of GNP. Quantitative analysis of 200 LNP from cryo‐TEM micrographs revealed that LNP GNP formulated through the two‐step buffer exchange process resulted in a dramatic reduction of empty LNPs and increased numbers of GNP in the loaded LNP (92% loaded; 4.5 GNP per LNP) compared to particles generated from the one‐step buffer exchange procedure (55% loaded; 1.6 GNP per LNP) (Figure S9B). Similar size increases following the two‐step dialysis procedure as observed for the mRNA‐containing systems were also apparent. The two‐step buffer exchange process resulted in a larger particle size (∼70 nm) compared to particles that had undergone the one‐step buffer exchange process (∼45 nm) (Figure S9C). The particle diameter increased with the number of GNP/LNP encapsulated (Figure S9D,E)."
+    },
+    {
+      "source_id": "PMC13755665",
+      "doi": "10.1002/adma.75174",
+      "paragraph_id": "p0010",
+      "section": "Results / LNP mRNA Systems Formulated Through the Two‐Step Buffer Exchange Process Exhibit Improved Transfection Potency In Vitro",
+      "text": "It is of obvious interest to determine the influence of the increased mRNA loading noted for the eLNP system on transfection potency. The in vitro transfection potencies were examined using Huh7 cells. As shown in Figure 3A–C (corresponding to a mRNA dose of 0.3, 1.0, and 3.0 µg/mL, respectively), eLNP mRNA formulations that were subjected to the two‐step buffer exchange procedure were significantly more transfection potent than the cLNP mRNA that used the traditional one‐step buffer exchange process. At a dose of 1.0 µg/mL mRNA, the eLNP mRNA systems exhibited a ∼16‐fold increase in luminescence as compared to the cLNP mRNA formulation. A similar improvement in transfection potency for eLNP systems can be observed for lower mRNA doses (Figure S10) without indication of cytotoxicity (Figure S11). Additionally, the benefits of the two‐step buffer exchange process also extend to LNP mRNA systems formulated with 25 mM sodium citrate buffer (Figure S12)."
+    },
+    {
+      "source_id": "PMC13755665",
+      "doi": "10.1002/adma.75174",
+      "paragraph_id": "p0011",
+      "section": "Results / LNP mRNA Systems Formulated Through the Two‐Step Buffer Exchange Process Exhibit Improved Transfection Potency In Vitro",
+      "text": "It is likely that this improved transfection potency is related to the higher mRNA loading of eLNP formulations which can potentially deliver more mRNA copies into cells. To test this, we encapsulated Cy5‐labeled mRNA into the LNPs to enable a flow cytometry analysis. As shown in Figure 3D,E, the median fluorescence intensity of Cy5 was substantially greater for the eLNP mRNA formulations that were subjected to an initial dialysis against either a pH 4 163 mM NaOAc + 15% EtOH buffer (15.4‐fold increase) or a pH 4 163 mM NaOAc + 25% EtOH buffer (15.2‐fold increase) as compared to the cLNP mRNA formulation. It would appear that the improved transfection potency observed in formulations prepared from the two‐step buffer exchange procedure arises, at least in part, from increased intracellular mRNA delivery."
+    },
+    {
+      "source_id": "PMC13755665",
+      "doi": "10.1002/adma.75174",
+      "paragraph_id": "p0012",
+      "section": "Results / LNP mRNA Systems Formulated Through the Two‐Step Buffer Exchange Process Improve Transfection Potency for Cells Ex Vivo",
+      "text": "Considerable efforts have been made to optimize LNP mRNA systems for ex vivo applications such as transfection of platelets [15, 16]. In order to determine whether the highly loaded eLNP have benefits in this ex vivo context we examined the transfection properties of eLNP mRNA systems in human donor platelets. We used a previously optimized lipid formulation for platelet transfection that contained the proprietary ionizable lipid NTX‐001 [16]. LNPs consisting of NTX‐001/POPC/Cholesterol/PEG‐DMG (50/10/38.5/1.5 mol%, respectively) were formulated encapsulating mRNA encoding for NanoLuc luciferase. LNP formed after T‐tube mixing in 25 mM NaOAc were dialyzed against pH 7.4 PBS (one‐step buffer exchange) or against pH 4 163 mM NaOAc + 25% EtOH prior to final PBS dialysis (two‐step buffer exchange). The eLNP mRNA systems using the two‐step buffer exchange method resulted in larger particles compared to formulations generated from the one‐step buffer exchange process (Figure 4A–C). As shown in Figure 4D the transfection potency of the eLNP mRNA was substantially improved without inducing platelet activation (Figure S13) at both 4 and 24 h post‐treatment as compared to the cLNP mRNA formulation. This improvement could be due to the increased presence of blebs observed in LNP mRNA systems formulated from the two‐step buffer exchange process (Figures S14 and S15) [9]. Despite examining different model organisms, these results indicate that the improvement in transfection potency for eLNP mRNA systems is potentially generalizable to systems that contain different ionizable cationic lipids."
+    },
+    {
+      "source_id": "PMC13755665",
+      "doi": "10.1002/adma.75174",
+      "paragraph_id": "p0013",
+      "section": "Results / LNP mRNA Systems Formulated Through the Two‐Step Buffer Exchange Process Improve Transfection Potency In Vivo",
+      "text": "As a final step in this study, we examined the benefits of the eLNP mRNA formulation for in vivo transfection. LNP composed of norMC3/DSPC/Cholesterol/PEG‐DMG (50/10/38.5/1.5 mol%, respectively) were formulated with FLuc mRNA and were subjected to either the two‐step buffer exchange or with the one‐step buffer exchange before intravenous (i.v.) administration into CD‐1 mice. As shown in Figure 5A,B, the eLNP mRNA systems resulted in improved transfection compared to the cLNP mRNA system at both 4 and 24 h post‐injection, with a 1.6‐fold and 3.1‐fold increase in luminescence, respectively (Figure 5C,D)."
+    },
+    {
+      "source_id": "PMC13755665",
+      "doi": "10.1002/adma.75174",
+      "paragraph_id": "p0014",
+      "section": "Results / LNP mRNA Systems Formulated Through the Two‐Step Buffer Exchange Process Improve Transfection Potency In Vivo",
+      "text": "At 24 h post‐injection, the mice were euthanized, and heart, lungs, liver, spleen, and kidney were excised for imaging ex vivo via IVIS. As shown in Figure 5E,F, the ex vivo signal observed in the liver was significantly (3.8‐fold) higher for the eLNP mRNA systems as compared to the luminescence observed for the cLNP mRNA formulation. A similar trend in liver and spleen luminescence signal was observed following organ homogenization (Figure 5G)."
+    },
+    {
+      "source_id": "PMC13755665",
+      "doi": "10.1002/adma.75174",
+      "paragraph_id": "p0015",
+      "section": "Results / LNP mRNA Systems Formulated Through the Two‐Step Buffer Exchange Process Improve Transfection Potency In Vivo",
+      "text": "We further examined whether formulations made with the two‐step buffer exchange procedure can improve transfection potency following local administration. The eLNP mRNA and cLNP mRNA formulations were therefore administered via intramuscular administration (Figure S16) and demonstrated improvements in muscle transfection, though not statistically significant."
+    },
+    {
+      "source_id": "PMC13755665",
+      "doi": "10.1002/adma.75174",
+      "paragraph_id": "p0016",
+      "section": "Discussion",
+      "text": "We have shown that LNP mRNA systems formulated with a two‐step buffer exchange process involving a higher ionic strength pH 4 buffer and up to 25% EtOH content display greater mRNA loading and improved transfection potencies. Prior studies [17, 18] have demonstrated that payload capacity could be increased by reducing PEG‐lipid or by decreasing the N/P ratio; however, reducing the mol% of PEG‐lipid can lead to aggregation and particle instability during storage, while increasing the amount of mRNA‐to‐ionizable lipid can decrease encapsulation efficiencies [19]. Three areas warranting further discussion concern the ability of the pH 4 dialysis step to reduce the proportion of empty LNP, the mechanism whereby the two‐step procedure results in increased mRNA copy numbers per LNP, and finally why LNP mRNA systems containing higher copy numbers of mRNA exhibit more potent transfection properties."
+    },
+    {
+      "source_id": "PMC13755665",
+      "doi": "10.1002/adma.75174",
+      "paragraph_id": "p0017",
+      "section": "Discussion",
+      "text": "The reduction in the proportion of empty LNP from 17% to 9% as shown in Figure 2 following the ethanol dialysis step addresses an important problem for LNP mRNA formulations, as empty systems do not contribute to transfection potency but will contribute to any toxicity associated with the ionizable cationic lipid content. This feature is more pronounced for the LNP GNP systems (Figure S9), where the proportion of empty LNP decreases from 45% to 8% as a result of dialysis in the presence of 25% EtOH. The proportion of empty LNP would be expected to decrease given the increase in diameter and decrease in particle concentration for eLNP mRNA systems (Figure S17). As shown in Figure 1B, the two‐step procedure results in an increase in diameter from 52 to 76 nm as compared to the one‐step process. Since the particle volume scales as the cube of the LNP diameter, the mean number of 52 nm cLNP contributing to a 76 nm eLNP can be approximated by n, where n=(eLNPdiametercLNPdiameter)3. Therefore, it takes ∼3.1 cLNPs to make an eLNP particle, indicating that the concentration of particles in the eLNP formulation should be three‐fold reduced as compared to the cLNP formulation. This is in approximate agreement with DLS particle concentration measurements (Figure S17) where the cLNP formulation is 3.7‐fold more concentrated than eLNP particles."
+    },
+    {
+      "source_id": "PMC13755665",
+      "doi": "10.1002/adma.75174",
+      "paragraph_id": "p0018",
+      "section": "Discussion",
+      "text": "A potential mechanism of the two‐step process leading to enhanced mRNA copy numbers per LNP is shown in Figure 6. Fusion between mRNA‐cationic vesicle complexes leads to increased copy number per LNP whereas fusion between empty vesicles and complexes results in a reduction in the proportion of empty LNP. It may be noted that the driver of fusion is likely to be different for the one‐step process as compared to the two‐step process. In the one‐step dialysis process against PBS, two fusion stimuli are experienced at once‐the fusogenic effect of higher ionic strengths and the effect of raising the pH. Higher pH values destabilize the small bilayer vesicles by converting the ionizable lipid to the neutral form which phase separates from the bilayer into an oil core [7]. Which of these effects predominate in the one‐step process is not established. Previous work suggests that pH‐induced fusion proceeds more rapidly than ionic strength induced fusion (see fig. 2 of Kamanzi et al. [10].). This could arise because only partial replacement of the acetate buffer by phosphate buffer is required to shift the acid‐base equilibrium, whereas ionic strength depends on the concentrations of all ions and therefore approaches its final value only after more extensive buffer exchange. As the instability driving fusion resulting from conversion of the cationic form of the ionizable lipid to the neutral form may be suggested to be most pronounced for the small vesicles as opposed to the larger LNP containing mRNA (see fig. 3 of Kulkarni et al. [20].), this may result in preferential intra‐vesicular fusion as compared with fusion involving the LNP containing mRNA. In the case of the two‐step process the ionic strength in combination with EtOH is clearly the fusion driver as the pH does not change. Note that the size of the LNP mRNA systems decreases as these systems are dialyzed against PBS (see Figure 1B and Figure S6), consistent with conversion of the ionizable lipid from the cationic, bilayer‐forming state to the neutral oil form but inconsistent with any further fusion."
+    },
+    {
+      "source_id": "PMC13755665",
+      "doi": "10.1002/adma.75174",
+      "paragraph_id": "p0019",
+      "section": "Discussion",
+      "text": "Finally, with regard to the observation that LNP mRNA systems containing elevated levels of mRNA are more transfection potent, it is clear from Figure 3D,E that these systems result in enhanced intracellular delivery of mRNA. LNP mRNA systems that contain elevated levels of mRNA are larger and contain more ionizable lipid per LNP. Given the pivotal role of ionizable lipid in facilitating endosomal escape, this would be expected to enhance mRNA delivery to the cytoplasm."
+    },
+    {
+      "source_id": "PMC13755665",
+      "doi": "10.1002/adma.75174",
+      "paragraph_id": "p0020",
+      "section": "Conclusion",
+      "text": "LNP mRNA systems prepared by encouraging fusion at pH 4 due to the presence of 25% (v/v) EtOH exhibit improved transfection potency in vitro and in vivo as compared to LNP mRNA systems that only undergo dialysis against PBS. The results also indicate that upon i.v. administration, the eLNP mRNA systems exhibit enhanced transfection in the liver and spleen as compared to the cLNP mRNA formulations. Higher spleen transfection may arise due to eLNP having a larger particle size as larger particles are more readily accumulated by the spleen [22, 23]. As there has been limited investigation in studies relating LNP mRNA copy number to transfection potency, despite its clear clinical relevance, we propose an alternative post‐mixing protocol that yields higher mRNA loading with improved transfection properties and can be integrated into many existing formulation methods."
+    },
+    {
+      "source_id": "PMC13755665",
+      "doi": "10.1002/adma.75174",
+      "paragraph_id": "p0021",
+      "section": "Methods and Materials / Materials",
+      "text": "The ionizable lipids norMC3 and NTX‐001 were kindly provided by Dr. Marco Ciufolini. The lipids 1,2‐distearoylphosphatidylcholine (DSPC), 1‐palmitoyl‐2‐oleoylphosphatidylcholine (POPC), and 1,2‐dimyristoyl‐rac‐glycero‐3‐methoxypolyethylene glycol‐2000 (PEG‐DMG) were purchased from Avanti Polar Lipids, while cholesterol was obtained from Sigma‐Aldrich. The lipophilic dye, 3,3′‐dioctadecyloxacarbocyanine (DiO), was obtained from Thermo Fisher Scientific. Sodium acetate, sodium citrate tribasic dihydrate, tannic acid, and gold (III) chloride trihydrate were obtained from Sigma‐Aldrich. Firefly luciferase (FLuc) mRNA and Cy5‐FLuc mRNA were kindly provided by Dr. Andrew J. Varley (RNA Core at UBC). FLuc used in the SI in vitro transfection experiments was obtained from Hongene Biotech. Dulbecco's modified Eagle medium (DMEM), fetal bovine serum (FBS), and the cell surface marker CD62P‐PE were purchased from Thermo Fisher Scientific."
+    },
+    {
+      "source_id": "PMC13755665",
+      "doi": "10.1002/adma.75174",
+      "paragraph_id": "p0022",
+      "section": "Methods and Materials / LNP Formulation",
+      "text": "Lipid components (norMC3 or NTX‐001/DSPC or POPC/cholesterol/PEG‐DMG) were dissolved in EtOH to a final concentration of 5–10 mM total lipids and at a ratio of 50/10/38.5/1.5 mol%, respectively. The ethanolic lipid solution was then rapidly mixed with an aqueous buffer composed of pH 4 25 mM sodium acetate (unless otherwise noted) containing mRNA (FLuc, Cy5‐FLuc, or NanoLuc) at an amine‐to‐phosphate ratio (N/P) of 6. Rapid mixing was performed using a T‐junction mixer at a ratio of 1:3 EtOH/aqueous phase (v/v) with a total flow rate of 20 mL/min. All dialysis steps were performed using Spectra/Por dialysis membranes (MWCO: 12–14 kD; diameter: 16 mm). For one‐step buffer exchange, the resulting pH 4 dispersion was dialyzed overnight against 500–1000‐fold volume of pH 7.4 PBS. In the two‐step buffer exchange procedure, pH 4 vesicles were first dialyzed against 500–1000‐fold volume of pH 4 163 mM sodium acetate buffer containing varying amounts of EtOH (0%, 15%, 25%, or 35%) for 6 h prior to overnight dialysis against 500–1000‐fold volume of pH 7.4 PBS. In both instances, the resulting LNPs were then sterile filtered with a 0.2 µm Supor membrane syringe filter (Pall Corporation) and subsequently concentrated using 10 KDa Amicon ultracentrifugation units (EMD Millipore Corporation) prior to further characterization. In empty LNP formulations, mRNA was not added to the aqueous buffer while all other procedures described above remained the same. In LNP formulations used for CLiC analysis, 1 mol% DiO was incorporated and Cy5‐mRNA encapsulated. In LNP‐GNP formulations, 5 nm negatively charged GNPs were added (2.2E + 13 GNP/µmol lipid) to the aqueous buffer instead of mRNA while all other procedures described above remained the same."
+    },
+    {
+      "source_id": "PMC13755665",
+      "doi": "10.1002/adma.75174",
+      "paragraph_id": "p0023",
+      "section": "Methods and Materials / LNP Lipid and RNA Quantification",
+      "text": "Total lipid concentration was determined using the Cholesterol E Kit (Wako Diagnostics). The mRNA encapsulation efficiency and concentration were quantified using the Quant‐iT RiboGreen RNA Assay Kit (Invitrogen). N/P values are derived from total lipid and mRNA concentrations. Both absorption (lipid quantification) and fluorescence (RNA quantification) were measured using a Spark Multimode Microplate reader (Tecan)."
+    },
+    {
+      "source_id": "PMC13755665",
+      "doi": "10.1002/adma.75174",
+      "paragraph_id": "p0024",
+      "section": "Methods and Materials / LNP Size and Particle Concentration Analysis",
+      "text": "Particle size analysis was determined through dynamic light scattering using a Zetasizer Nano (Malvern Instruments Inc.). Particle concentration was determined using a Zetasizer Advance Ultra. For LNP‐GNP formulations, cryo‐TEM micrographs were used to manually measure the diameters of 200 particles per LNP formulation via the software Fiji (ImageJ), and to also tabulate the number of GNPs per LNP."
+    },
+    {
+      "source_id": "PMC13755665",
+      "doi": "10.1002/adma.75174",
+      "paragraph_id": "p0025",
+      "section": "Methods and Materials / Cryogenic Transmission Electron Microscopy (Cryo‐TEM)",
+      "text": "Cryo‐TEM imaging was performed at the UBC High Resolution Macromolecular Cryo‐Electron Microscopy Facility (HRMEM) or at the UBC Bioimaging Facility. LNPs were concentrated to a lipid concentration of 15–20 mg/mL. The resulting dispersion was then added (3 µL) to glow‐discharged copper grids and plunge‐frozen in liquid ethane with an FEI Mark IV Vitrobot to generate vitreous ice. Grids were stored in liquid nitrogen prior to imaging. An FEI LaB6 G2 TEM operating at 200 kV under low‐dose conditions equipped with an FEI Eagle 4K CCD camera was used to image all samples unless otherwise specified. A magnification of 55 000x with a nominal under focus of 1–2 µm was used for sample imaging. Cryo‐TEM micrographs in Figure S9 were obtained from an FEI Tecnai G2 Twin TEM operating at 200 kV low‐dose conditions with a Gatan cryo sample holder. An FEI Eagle 4K‐bottom mount CCD camera was used for imaging at 29 000x and 50 000x magnification levels."
+    },
+    {
+      "source_id": "PMC13755665",
+      "doi": "10.1002/adma.75174",
+      "paragraph_id": "p0026",
+      "section": "Methods and Materials / CLiC Flow‐Cell Preparation",
+      "text": "CLiC imaging was performed using a flow‐cell designed similarly to those previously reported [11, 12]. Briefly, the flow‐cell consisted of two glass coverslips (25 × 25 mm, 200 µm thick) separated by a 30 µm double‐sided adhesive spacer. The bottom coverslip contained an array of cylindrical microwells (0.5 µm in height, 3 µm in diameter) used to confine individual freely diffusing particles within the focal plane of the imaging microscope."
+    },
+    {
+      "source_id": "PMC13755665",
+      "doi": "10.1002/adma.75174",
+      "paragraph_id": "p0027",
+      "section": "Methods and Materials / CLiC Flow‐Cell Preparation",
+      "text": "To minimize particle interaction with glass surfaces, both coverslips were functionalized with 5 kDa polyethylene (PEG) brushes using a silane‐based cloud‐point PEGylation procedure as described previously [12]. The assembled flow‐cells were then mounted in a custom microfluidic chuck to interface with the CLiC pusher lens during experiments."
+    },
+    {
+      "source_id": "PMC13755665",
+      "doi": "10.1002/adma.75174",
+      "paragraph_id": "p0028",
+      "section": "Methods and Materials / Single‐Particle CLiC‐ALEX Microscopy",
+      "text": "Single‐particle imaging was carried out using CLiC‐ALEX microscopy, as previously reported (see Kamanzi et al. [12] for details). Briefly, the setup comprised of a Nikon Ti‐E inverted microscope equipment with 488 and 647 nm excitation lasers, an acousto‐optic tunable filter (AOTF) for rapid laser switching, a function generator for synchronized triggering, and two Andor iXon Ultra897 EMCCD cameras. The excitation beams were co‐aligned and directed through a 100X TIRF oil‐immersion objective (NA 1.49). The CLiC pusher lens was actuated by a piezoelectric nanopositioner to bring the flow‐cell surfaces into contact, thereby trapping freely diffusing particles within microwells."
+    },
+    {
+      "source_id": "PMC13755665",
+      "doi": "10.1002/adma.75174",
+      "paragraph_id": "p0029",
+      "section": "Methods and Materials / Single‐Particle CLiC‐ALEX Microscopy",
+      "text": "Fluorescence emission was collected through the same objective and relayed to the two cameras using a dual‐band dichroic mirror and emission filter (Chroma TRF59906, 488/640 nm). A long‐pass filter (Chroma AT610lp) was then used to split emission signals into green and red detection channels corresponding to DiO and Cy5 fluorescence."
+    },
+    {
+      "source_id": "PMC13755665",
+      "doi": "10.1002/adma.75174",
+      "paragraph_id": "p0030",
+      "section": "Methods and Materials / CLiC‐Alex Data Acquisition and Analysis",
+      "text": "During experiments, camera exposure times were synchronized with the AOTF to enable both alternating laser excitation (ALEX) and simultaneous excitation modes. This approach allowed for improved quantification of DiO and Cy5 direct excitation by correcting for both bleed‐through and dye‐dye interaction through Förster resonance energy transfer (FRET)."
+    },
+    {
+      "source_id": "PMC13755665",
+      "doi": "10.1002/adma.75174",
+      "paragraph_id": "p0031",
+      "section": "Methods and Materials / CLiC‐Alex Data Acquisition and Analysis",
+      "text": "Single‐particle trajectories were extracted from wells containing a single diffusing particle and used to compute mean‐square‐displacement (MSD) curves for hydrodynamic radius estimation. Fluorescence intensities of individual particles were quantified across all channels. Cross‐channel colocalization of DiO and Cy5 signals was then used to classify individual particles as empty or loaded. Finally, mRNA copy number per loaded particle was estimated by normalizing Cy5 intensities of the particles to the average Cy5 signal of individual mRNA molecules."
+    },
+    {
+      "source_id": "PMC13755665",
+      "doi": "10.1002/adma.75174",
+      "paragraph_id": "p0032",
+      "section": "Methods and Materials / GNP Synthesis",
+      "text": "Five‐nanometer gold nanoparticles (GNPs) were prepared by reduction of gold chloride salt. A gold salt solution was prepared by dissolving 58 mg HAuCl4·3H2O in 400 mL deionized (DI) H2O. A reduction solution was prepared separately by dissolving 200 mg Na3Citrate·2H2O, 50 mg tannic acid, and 17.5 mg K2CO3 in 100 mL DI‐H2O. Both solutions were heated separately to 60°C on stirrers. At 60°C, the reduction solution was added all at once to the gold salt solution while being stirred at 1150 rpm. A red color formed immediately, and the mixture was heated to 95°C and then placed in cold ice water to cool down. GNPs were purified and concentrated using 10 kDa Amicon ultracentrifugation units (EMD Millipore Corporation)."
+    },
+    {
+      "source_id": "PMC13755665",
+      "doi": "10.1002/adma.75174",
+      "paragraph_id": "p0033",
+      "section": "Methods and Materials / Cell Culture, Transfection, and Viability Studies",
+      "text": "The human hepatocarcinoma cell line, Huh7, was used for all in vitro experiments. Cells were cultured and maintained in DMEM media supplemented with 10% fetal bovine serum (FBS) at 37°C with 5% CO2. Cells were seeded in 96‐well microplates (10 000 cells/well) 24 h prior to transfection. LNP encapsulating FLuc mRNA were then added to cells at 0.003–3.0 µg/mL mRNA, and cells were allowed to incubate for another 24 h. After incubation, the media was removed, and 100 µL of Glo Lysis buffer (Promega) was added to lyse cells. Finally, the lysates were mixed at a 1:1 (v/v) ratio with luciferase assay substrate (Promega) in a 96‐well plate, and luminescence was quantified using a Spark Multimode Microplate reader (Tecan) with an integration time of 1000 ms. Absolute luminescence measurements were used in Figure 3, while luminescence normalized by total protein content (determined from BCA Assay) was used for Figures S10 and S12. In vitro cell viability studies were conducted using the LDH‐Glo Cytotoxicity Assay kit with Huh7 cells after 24 h incubation with LNP mRNA formulations."
+    },
+    {
+      "source_id": "PMC13755665",
+      "doi": "10.1002/adma.75174",
+      "paragraph_id": "p0034",
+      "section": "Methods and Materials / Cell Uptake Studies",
+      "text": "Huh7 cells were seeded in six‐well microplates (250 000 cells/well) 24 h prior to LNP mRNA treatment. LNPs encapsulating Cy5‐FLuc mRNA were then added to cells at a dose of 0.3 µg/mL mRNA and allowed to incubate for 24 h. After incubation, the media was removed, and the cells were trypsinized, treated with 1X PBS + 2% FBS, and washed twice with FACS buffer (1X PBS, 2% FBS, 1 mM ethylenediaminetetraacetic acid (EDTA), 0.1% sodium azide) before a final resuspension in 500 µL FACS buffer. 20 000 events gated on the viable cell population based on forward and side scatter properties (Figure S18) were collected on the BD CytoFLEX LX, where the median fluorescence intensity of Cy5 was used to assess the mRNA content in cells. The data was then analyzed using FlowJo (v10.10)."
+    },
+    {
+      "source_id": "PMC13755665",
+      "doi": "10.1002/adma.75174",
+      "paragraph_id": "p0035",
+      "section": "Methods and Materials / Ex Vivo Human Donor Platelet Transfection Using LNP mRNA",
+      "text": "Human donor platelets were treated as previously described [16]. Briefly, donor platelets were mixed with 12 µg/mL LNP mRNA (NTX‐001/POPC/Cholesterol/PEG‐DMG at 50/10/38.5/1.5 mol%) and platelet additive solution (PAS) to a final concentration of 250 × 106 platelets/mL and a PAS to plasma ratio (PAS:PPP) of 70:30. Platelets were then incubated at 37°C, where at 4 and 24 h post‐treatment, 40 × 106 platelets were removed and pelleted before lysing in a total volume of 200 µL Glo‐lysis buffer (Promega). 50 µL of lysate was mixed at a 1:1 ratio with NanoLuc luciferase reagent (Promega), and luminescence was then recorded on a Spark Multimode Microplate reader (Tecan) with an integration time of 1000 ms. Platelet activation was measured with flow cytometry using the cell surface marker P‐selectin (CD62P) conjugated to the fluorophore phycoerythrin (PE)."
+    },
+    {
+      "source_id": "PMC13755665",
+      "doi": "10.1002/adma.75174",
+      "paragraph_id": "p0036",
+      "section": "Methods and Materials / In Vivo Bioluminescence Imaging of LNP mRNA Luciferase Transfection",
+      "text": "Animal protocols used were approved by the Canadian Animal Care Committee at the University of British Columbia (UBC; protocol number A22‐0044). All animal work was conducted at the modified barrier animal facility at UBC. CD1 female mice (6–8 weeks old) were purchased from Charles River Laboratories and were maintained on a regular 12 h light/12 h dark cycle. Mice were individually weighed and imaged prior to intravenous (i.v.) and intramuscular (i.m.) administration of LNP FLuc mRNA (0.2 mg/kg and 0.1 mg/kg mRNA, respectively). IVIS bioluminescence imaging was performed at 4 and 24 h post‐injection. D‐luciferin substrate (Promega) was injected intraperitoneally (150 mg/kg) 10 min prior to imaging. Mice within the same dosing groups (n = 3) were then anesthetized with 3% isoflurane and placed in a nose cone supplying 3% isoflurane. A Xenogen IVIS Lumina II In Vivo Imaging System (PerkinElmer) was used for all experiments. The exposure time was set to 10 s for i.v. experiments and 30 s for i.m. experiments. Bioluminescence was determined by measuring the radiance (photons/s/cm2/steradian) of identified regions of interest using the Living Image software."
+    },
+    {
+      "source_id": "PMC13755665",
+      "doi": "10.1002/adma.75174",
+      "paragraph_id": "p0037",
+      "section": "Methods and Materials / In Vivo Bioluminescence Imaging of LNP mRNA Luciferase Transfection",
+      "text": "Immediately after the final imaging time point (24 h), mice were euthanized, and organs of interest were harvested. For i.v. experiments, the heart, lung, liver, spleen, and kidney were imaged ex vivo. For i.m. experiments, the liver, spleen, muscle, and inguinal lymph node were imaged ex vivo. All ex vivo imaging was performed with a 30 s exposure time, and bioluminescence was determined by quantifying the radiance (photons/s/cm2/steradian) for each excised organ using the Living Image software."
+    },
+    {
+      "source_id": "PMC13755665",
+      "doi": "10.1002/adma.75174",
+      "paragraph_id": "p0038",
+      "section": "Methods and Materials / Organ Homogenization and Biodistribution Quantification",
+      "text": "All excised organs were collected in Fastprep tubes 24 h post injection and immediately following ex vivo IVIS imaging. In each tube, 1 mL of 1X reporter lysis buffer (Promega) and a ¼″ ceramic bead was added prior to homogenization with a FastPrep‐24 Classic bead beating grinder and lysis system (MP). Organs were homogenized for two rounds at 4 m/s for 20s followed by centrifugation at 13 523 g for 10 min at 4°C. The resulting lysate was then collected and mixed at a 1:1 ratio with luciferase assay substrate (Promega) before adding to a 96‐well plate. Luminescence was quantified using a Spark Multimode Microplate reader (Tecan) and normalized against total protein."
+    },
+    {
+      "source_id": "PMC13755665",
+      "doi": "10.1002/adma.75174",
+      "paragraph_id": "p0039",
+      "section": "Methods and Materials / BCA Assay",
+      "text": "A Pierce BCA Protein Assay Kit (Thermo Fisher Scientific) was used to quantify total protein in organ and cell lysates. A standard curve containing bovine serum albumin was prepared in PBS starting at 2 mg/mL and serially diluted. In a 96‐well plate, 10 µL of standard and diluted organ or cell lysates were added into each well, followed by 190 µL of BCA reagent. The plate was incubated for 45 min at 37°C, and absorbance was then measured at 562 nm with a Spark Multimode Microplate reader (Tecan). The protein concentration of organ lysates was interpolated using the standard curve."
+    },
+    {
+      "source_id": "PMC13755665",
+      "doi": "10.1002/adma.75174",
+      "paragraph_id": "p0040",
+      "section": "Methods and Materials / Statistical Analysis",
+      "text": "All data were reported as the mean ± standard deviation or mean ± standard error of the mean. Comparisons between groups were analyzed by a one‐way analysis of variance (ANOVA) followed by Tukey's multiple comparisons test, two‐tailed unpaired t‐test, or Mann‐Whitney U test. Statistical significance was defined as: ns = nonsignificant, *p < 0.05, **p < 0.01, ***p < 0.001, ****p < 0.0001, with a 95% confidence interval. All statistical analyses were performed using GraphPad Prism 10."
+    },
+    {
+      "source_id": "PMC13755665",
+      "doi": "10.1002/adma.75174",
+      "paragraph_id": "p0041",
+      "section": "Author Contributions",
+      "text": "Yao Zhang: conceptualization, investigation, writing – original draft, writing – review and editing, visualization, data curation, methodology, formal analysis, validation. Jerry Leung: investigation, methodology, validation, visualization, writing – review and editing, formal analysis, data curation. Judy Cheng: investigation, validation, methodology. Arash Momeni: investigation, methodology, writing – review and editing. Albert Kamanzi: investigation, conceptualization, writing – review and editing, data curation, formal analysis. Ariadne Tuckmantel Bido: investigation, validation. Suiyang Liao: validation, investigation, writing – review and editing. Emma Kang: investigation, validation, writing – review and editing. Colton Strong: investigation, validation, writing – review and editing. Christian J. Kastrup: funding acquisition, writing – review and editing, supervision, resources. Sabrina Leslie: funding acquisition, writing – review and editing, supervision, resources. Miffy Hok Yan Cheng: conceptualization, investigation, writing – review and editing, writing – original draft, validation, methodology, supervision. Pieter R. Cullis: conceptualization, investigation, writing – review and editing, writing – original draft, validation, methodology, supervision, funding acquisition, resources."
+    },
+    {
+      "source_id": "PMC13755665",
+      "doi": "10.1002/adma.75174",
+      "paragraph_id": "p0042",
+      "section": "Conflicts of Interest",
+      "text": "A.K. and S.L. have financial interests in ScopeSys Inc. C.J.K. and P.R.C. have financial interests in companies developing RNA therapies, including NanoVation Therapeutics, SeraGene Therapeutics, Syrina Therapeutics, and Acuitas Therapeutics."
+    }
+  ]
+}

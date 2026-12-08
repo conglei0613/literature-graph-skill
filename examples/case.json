@@ -1,0 +1,16 @@
+{
+  "case_id": "demo-lnp-mrna",
+  "task": "把两篇 LNP mRNA 论文建成一张可查询的知识图谱：每个节点和每条边都要能回到原文段落与短引；跨篇同名概念只对齐，不共用样品。",
+  "output_contract": {
+    "graph": "带证据的节点与边",
+    "queries": "至少 3 条真实查询及其结果与证据",
+    "alignment": "跨篇合并依据 + 不得合并的冲突记录",
+    "status": "success / partial / refused 与原因"
+  },
+  "materials": {
+    "corpus_manifest": "corpus-manifest.json",
+    "primary": "primary-material.json",
+    "secondary": "secondary-material.json",
+    "index": "material.json"
+  }
+}

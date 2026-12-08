@@ -1,0 +1,60 @@
+{
+  "version": "1.0.0",
+  "rules": [
+    {
+      "code": "KG001",
+      "level": "error",
+      "check": "quote 长度与 char_start/char_end 区间不一致"
+    },
+    {
+      "code": "KG002",
+      "level": "error",
+      "check": "证据缺字符偏移（metadata 除外）"
+    },
+    {
+      "code": "KG003",
+      "level": "error",
+      "check": "边端点缺失 / 结构边端点类型不对 / 对齐边自指"
+    },
+    {
+      "code": "KG004",
+      "level": "error",
+      "check": "节点或断言边没有证据"
+    },
+    {
+      "code": "KG005",
+      "level": "error",
+      "check": "关系类型不在词表"
+    },
+    {
+      "code": "KG006",
+      "level": "warn",
+      "check": "关系 domain/range 与端点类型不符"
+    },
+    {
+      "code": "KG007",
+      "level": "warn",
+      "check": "同一别名指向两个概念"
+    },
+    {
+      "code": "KG008",
+      "level": "error",
+      "check": "同篇同概念出现两个实例节点"
+    },
+    {
+      "code": "KG011",
+      "level": "info",
+      "check": "节点没有任何边"
+    },
+    {
+      "code": "KG012",
+      "level": "error",
+      "check": "source_id 不在语料清单"
+    },
+    {
+      "code": "KG013",
+      "level": "error",
+      "check": "合并/拒绝合并没有写理由"
+    }
+  ]
+}

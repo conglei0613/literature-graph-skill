@@ -1,0 +1,71 @@
+{
+  "annotator": "agent single pass, then re-read against source text",
+  "created": "2026-12-08",
+  "note": "3 段的金标：1 段方法结果、1 段定量结果、1 段综述配方。只标确定能落地的实体/关系，不追求穷尽，用于回归与同输入对照。",
+  "paragraphs": [
+    {
+      "source_id": "PMC13755665",
+      "paragraph_id": "p0005",
+      "entities": [
+        {"surface": "cLNP mRNA", "type": "material"},
+        {"surface": "eLNP mRNA", "type": "material"},
+        {"surface": "PBS", "type": "material"},
+        {"surface": "T-tube mixing", "type": "method"},
+        {"surface": "NaOAc", "type": "material"},
+        {"surface": "EtOH", "type": "material"},
+        {"surface": "one-step dialysis", "type": "method"},
+        {"surface": "dynamic light scattering", "type": "method"},
+        {"surface": "diameter", "type": "metric"},
+        {"surface": "PDI", "type": "metric"},
+        {"surface": "encapsulation efficiency", "type": "metric"}
+      ],
+      "relations": [
+        {"subject": "eLNP mRNA", "type": "compares_with", "object": "cLNP mRNA"},
+        {"subject": "cLNP mRNA", "type": "uses", "object": "one-step dialysis"},
+        {"subject": "eLNP mRNA", "type": "uses", "object": "two-step formulation"},
+        {"subject": "dynamic light scattering", "type": "measures", "object": "diameter"},
+        {"subject": "cLNP mRNA", "type": "has_value", "object": "diameter", "value": "50"}
+      ]
+    },
+    {
+      "source_id": "PMC13755665",
+      "paragraph_id": "p0008",
+      "entities": [
+        {"surface": "cLNP mRNA", "type": "material"},
+        {"surface": "eLNP mRNA", "type": "material"},
+        {"surface": "CLiC", "type": "method"},
+        {"surface": "loading", "type": "metric"},
+        {"surface": "copy number", "type": "metric"},
+        {"surface": "particle size", "type": "metric"},
+        {"surface": "empty LNP", "type": "material"}
+      ],
+      "relations": [
+        {"subject": "cLNP mRNA", "type": "has_value", "object": "loading", "value": "83"},
+        {"subject": "eLNP mRNA", "type": "has_value", "object": "loading", "value": "91"},
+        {"subject": "cLNP mRNA", "type": "has_value", "object": "copy number", "value": "2"},
+        {"subject": "eLNP mRNA", "type": "has_value", "object": "copy number", "value": "6"},
+        {"subject": "eLNP mRNA", "type": "compares_with", "object": "cLNP mRNA"}
+      ]
+    },
+    {
+      "source_id": "PMC13808064",
+      "paragraph_id": "p0013",
+      "entities": [
+        {"surface": "LNP", "type": "material"},
+        {"surface": "ionisable lipid", "type": "material"},
+        {"surface": "mRNA", "type": "material"},
+        {"surface": "DSPC", "type": "material"},
+        {"surface": "cholesterol", "type": "material"},
+        {"surface": "PEG-lipid", "type": "material"},
+        {"surface": "molar ratio", "type": "metric"},
+        {"surface": "potency", "type": "metric"}
+      ],
+      "relations": [
+        {"subject": "ionisable lipid", "type": "part_of", "object": "LNP"},
+        {"subject": "DSPC", "type": "part_of", "object": "LNP"},
+        {"subject": "cholesterol", "type": "part_of", "object": "LNP"},
+        {"subject": "PEG-lipid", "type": "part_of", "object": "LNP"}
+      ]
+    }
+  ]
+}

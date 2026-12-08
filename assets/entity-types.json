@@ -1,0 +1,604 @@
+{
+  "version": "1.0.0",
+  "types": [
+    {
+      "type": "researcher",
+      "zh": "研究者",
+      "head_phrases": []
+    },
+    {
+      "type": "material",
+      "zh": "材料",
+      "head_phrases": [
+        {
+          "surface": "empty lnp",
+          "key": "empty-lnp"
+        },
+        {
+          "surface": "helper lipid",
+          "key": "helper-lipid"
+        },
+        {
+          "surface": "ionisable lipid",
+          "key": "ionisable-lipid"
+        },
+        {
+          "surface": "ionizable lipid",
+          "key": "ionizable-lipid"
+        },
+        {
+          "surface": "lipid nanoparticle",
+          "key": "lipid-nanoparticle"
+        },
+        {
+          "surface": "lnp rna",
+          "key": "lnp-rna"
+        },
+        {
+          "surface": "mrna vaccine",
+          "key": "mrna-vaccine"
+        },
+        {
+          "surface": "spike protein",
+          "key": "spike-protein"
+        },
+        {
+          "surface": "antigen",
+          "key": "antigen"
+        },
+        {
+          "surface": "bleb",
+          "key": "bleb"
+        },
+        {
+          "surface": "blebs",
+          "key": "blebs"
+        },
+        {
+          "surface": "buffer",
+          "key": "buffer"
+        },
+        {
+          "surface": "cargo",
+          "key": "cargo"
+        },
+        {
+          "surface": "cell",
+          "key": "cell"
+        },
+        {
+          "surface": "cells",
+          "key": "cells"
+        },
+        {
+          "surface": "cholesterol",
+          "key": "cholesterol"
+        },
+        {
+          "surface": "clnp",
+          "key": "clnp"
+        },
+        {
+          "surface": "cy5",
+          "key": "cy5"
+        },
+        {
+          "surface": "dii",
+          "key": "dii"
+        },
+        {
+          "surface": "dio",
+          "key": "dio"
+        },
+        {
+          "surface": "dna",
+          "key": "dna"
+        },
+        {
+          "surface": "dspc",
+          "key": "dspc"
+        },
+        {
+          "surface": "elnp",
+          "key": "elnp"
+        },
+        {
+          "surface": "ethanol",
+          "key": "ethanol"
+        },
+        {
+          "surface": "etoh",
+          "key": "etoh"
+        },
+        {
+          "surface": "fluorophore",
+          "key": "fluorophore"
+        },
+        {
+          "surface": "galnac",
+          "key": "galnac"
+        },
+        {
+          "surface": "gnp",
+          "key": "gnp"
+        },
+        {
+          "surface": "gnps",
+          "key": "gnps"
+        },
+        {
+          "surface": "lipid",
+          "key": "lipid"
+        },
+        {
+          "surface": "lipids",
+          "key": "lipids"
+        },
+        {
+          "surface": "liposome",
+          "key": "liposome"
+        },
+        {
+          "surface": "liposomes",
+          "key": "liposomes"
+        },
+        {
+          "surface": "lnp",
+          "key": "lnp"
+        },
+        {
+          "surface": "lnps",
+          "key": "lnps"
+        },
+        {
+          "surface": "mrna",
+          "key": "mrna"
+        },
+        {
+          "surface": "mrna-lnp",
+          "key": "mrna-lnp"
+        },
+        {
+          "surface": "mrna-lnp",
+          "key": "mrna-lnp"
+        },
+        {
+          "surface": "nanoparticle",
+          "key": "nanoparticle"
+        },
+        {
+          "surface": "nanoparticles",
+          "key": "nanoparticles"
+        },
+        {
+          "surface": "naoac",
+          "key": "naoac"
+        },
+        {
+          "surface": "normc3",
+          "key": "normc3"
+        },
+        {
+          "surface": "ntx-001",
+          "key": "ntx-001"
+        },
+        {
+          "surface": "pbs",
+          "key": "pbs"
+        },
+        {
+          "surface": "peg",
+          "key": "peg"
+        },
+        {
+          "surface": "peg-dmg",
+          "key": "peg-dmg"
+        },
+        {
+          "surface": "peg-dmg",
+          "key": "peg-dmg"
+        },
+        {
+          "surface": "peg-lipid",
+          "key": "peg-lipid"
+        },
+        {
+          "surface": "plasmid",
+          "key": "plasmid"
+        },
+        {
+          "surface": "platelet",
+          "key": "platelet"
+        },
+        {
+          "surface": "platelets",
+          "key": "platelets"
+        },
+        {
+          "surface": "popc",
+          "key": "popc"
+        },
+        {
+          "surface": "protein",
+          "key": "protein"
+        },
+        {
+          "surface": "rna",
+          "key": "rna"
+        },
+        {
+          "surface": "sarna",
+          "key": "sarna"
+        },
+        {
+          "surface": "sirna",
+          "key": "sirna"
+        },
+        {
+          "surface": "vaccine",
+          "key": "vaccine"
+        },
+        {
+          "surface": "vesicle",
+          "key": "vesicle"
+        },
+        {
+          "surface": "vesicles",
+          "key": "vesicles"
+        }
+      ]
+    },
+    {
+      "type": "method",
+      "zh": "方法",
+      "head_phrases": [
+        {
+          "surface": "convex lens-induced confinement",
+          "key": "convex-lens-induced-confinement"
+        },
+        {
+          "surface": "dynamic light scattering",
+          "key": "dynamic-light-scattering"
+        },
+        {
+          "surface": "in vitro transcription",
+          "key": "in-vitro-transcription"
+        },
+        {
+          "surface": "one-step buffer exchange",
+          "key": "one-step-buffer-exchange"
+        },
+        {
+          "surface": "tangential flow filtration",
+          "key": "tangential-flow-filtration"
+        },
+        {
+          "surface": "two-step buffer exchange",
+          "key": "two-step-buffer-exchange"
+        },
+        {
+          "surface": "buffer exchange",
+          "key": "buffer-exchange"
+        },
+        {
+          "surface": "codon optimisation",
+          "key": "codon-optimisation"
+        },
+        {
+          "surface": "codon optimization",
+          "key": "codon-optimization"
+        },
+        {
+          "surface": "computational search",
+          "key": "computational-search"
+        },
+        {
+          "surface": "flow cytometry",
+          "key": "flow-cytometry"
+        },
+        {
+          "surface": "gel electrophoresis",
+          "key": "gel-electrophoresis"
+        },
+        {
+          "surface": "library screening",
+          "key": "library-screening"
+        },
+        {
+          "surface": "lipid exchange",
+          "key": "lipid-exchange"
+        },
+        {
+          "surface": "lipid mixing",
+          "key": "lipid-mixing"
+        },
+        {
+          "surface": "luciferase assay",
+          "key": "luciferase-assay"
+        },
+        {
+          "surface": "machine learning",
+          "key": "machine-learning"
+        },
+        {
+          "surface": "mass spectrometry",
+          "key": "mass-spectrometry"
+        },
+        {
+          "surface": "microfluidic mixing",
+          "key": "microfluidic-mixing"
+        },
+        {
+          "surface": "sequence design",
+          "key": "sequence-design"
+        },
+        {
+          "surface": "t-junction mixer",
+          "key": "t-junction-mixer"
+        },
+        {
+          "surface": "t-tube mixing",
+          "key": "t-tube-mixing"
+        },
+        {
+          "surface": "capping",
+          "key": "capping"
+        },
+        {
+          "surface": "clic",
+          "key": "clic"
+        },
+        {
+          "surface": "cryo-em",
+          "key": "cryo-em"
+        },
+        {
+          "surface": "cryo-em",
+          "key": "cryo-em"
+        },
+        {
+          "surface": "dialysis",
+          "key": "dialysis"
+        },
+        {
+          "surface": "dls",
+          "key": "dls"
+        },
+        {
+          "surface": "elisa",
+          "key": "elisa"
+        },
+        {
+          "surface": "encapsulation",
+          "key": "encapsulation"
+        },
+        {
+          "surface": "formulation",
+          "key": "formulation"
+        },
+        {
+          "surface": "hplc",
+          "key": "hplc"
+        },
+        {
+          "surface": "imaging",
+          "key": "imaging"
+        },
+        {
+          "surface": "purification",
+          "key": "purification"
+        },
+        {
+          "surface": "rt-qpcr",
+          "key": "rt-qpcr"
+        },
+        {
+          "surface": "tem",
+          "key": "tem"
+        },
+        {
+          "surface": "transfections",
+          "key": "transfections"
+        }
+      ]
+    },
+    {
+      "type": "task",
+      "zh": "任务",
+      "head_phrases": [
+        {
+          "surface": "ex vivo transfection",
+          "key": "ex-vivo-transfection"
+        },
+        {
+          "surface": "in vivo delivery",
+          "key": "in-vivo-delivery"
+        },
+        {
+          "surface": "gene therapy",
+          "key": "gene-therapy"
+        },
+        {
+          "surface": "protein replacement",
+          "key": "protein-replacement"
+        },
+        {
+          "surface": "delivery",
+          "key": "delivery"
+        },
+        {
+          "surface": "immunization",
+          "key": "immunization"
+        },
+        {
+          "surface": "targeting",
+          "key": "targeting"
+        },
+        {
+          "surface": "transfection",
+          "key": "transfection"
+        },
+        {
+          "surface": "vaccination",
+          "key": "vaccination"
+        }
+      ]
+    },
+    {
+      "type": "metric",
+      "zh": "指标",
+      "head_phrases": [
+        {
+          "surface": "copy number per lnp",
+          "key": "copy-number-per-lnp"
+        },
+        {
+          "surface": "endosomal escape efficiency",
+          "key": "endosomal-escape-efficiency"
+        },
+        {
+          "surface": "median fluorescence intensity",
+          "key": "median-fluorescence-intensity"
+        },
+        {
+          "surface": "mrna copy number",
+          "key": "mrna-copy-number"
+        },
+        {
+          "surface": "antibody titer",
+          "key": "antibody-titer"
+        },
+        {
+          "surface": "cell viability",
+          "key": "cell-viability"
+        },
+        {
+          "surface": "delivery efficiency",
+          "key": "delivery-efficiency"
+        },
+        {
+          "surface": "encapsulation efficiency",
+          "key": "encapsulation-efficiency"
+        },
+        {
+          "surface": "fluorescence intensity",
+          "key": "fluorescence-intensity"
+        },
+        {
+          "surface": "molar ratio",
+          "key": "molar-ratio"
+        },
+        {
+          "surface": "mrna loading",
+          "key": "mrna-loading"
+        },
+        {
+          "surface": "particle size",
+          "key": "particle-size"
+        },
+        {
+          "surface": "polydispersity index",
+          "key": "polydispersity-index"
+        },
+        {
+          "surface": "protein expression",
+          "key": "protein-expression"
+        },
+        {
+          "surface": "transfection efficiency",
+          "key": "transfection-efficiency"
+        },
+        {
+          "surface": "transfection potency",
+          "key": "transfection-potency"
+        },
+        {
+          "surface": "transfection properties",
+          "key": "transfection-properties"
+        },
+        {
+          "surface": "zeta potential",
+          "key": "zeta-potential"
+        },
+        {
+          "surface": "diameter",
+          "key": "diameter"
+        },
+        {
+          "surface": "efficiency",
+          "key": "efficiency"
+        },
+        {
+          "surface": "expression",
+          "key": "expression"
+        },
+        {
+          "surface": "half-life",
+          "key": "half-life"
+        },
+        {
+          "surface": "homogeneity",
+          "key": "homogeneity"
+        },
+        {
+          "surface": "immunogenicity",
+          "key": "immunogenicity"
+        },
+        {
+          "surface": "loading",
+          "key": "loading"
+        },
+        {
+          "surface": "pdi",
+          "key": "pdi"
+        },
+        {
+          "surface": "pka",
+          "key": "pka"
+        },
+        {
+          "surface": "potency",
+          "key": "potency"
+        },
+        {
+          "surface": "purity",
+          "key": "purity"
+        },
+        {
+          "surface": "radius",
+          "key": "radius"
+        },
+        {
+          "surface": "reactogenicity",
+          "key": "reactogenicity"
+        },
+        {
+          "surface": "size",
+          "key": "size"
+        },
+        {
+          "surface": "stability",
+          "key": "stability"
+        },
+        {
+          "surface": "titer",
+          "key": "titer"
+        },
+        {
+          "surface": "toxicity",
+          "key": "toxicity"
+        },
+        {
+          "surface": "yield",
+          "key": "yield"
+        }
+      ]
+    },
+    {
+      "type": "conclusion",
+      "zh": "结论",
+      "head_phrases": []
+    }
+  ],
+  "note": "头词表用于定位实体核心词；向左最多吞 3 个修饰词，遇到停用词/标点即停。"
+}

@@ -1,0 +1,9 @@
+[16:51:17] 装载 2 篇 / 111 段 / 99875 字
+[16:51:17]   - PMC13755665（research-article，42 段，https://creativecommons.org/licenses）
+[16:51:17]   - PMC13808064（review-article，69 段，Licensee MDPI, Basel, Switzerland. T）
+[16:51:18] 抽取完成：492 概念 / 566 节点 / 655 边（断言 113）
+[16:51:18] 逐字校验：943 条证据，失配 0，逐字率 1.0000
+[16:51:18] 质控：True（error 0 / warn 0）
+[16:51:18] 执行查询 8 条，未命中 1 条
+[16:51:19] 写出：graph.json / result.json / nodes.csv / edges.csv / triples.tsv / graph.dot / graph.mmd
+[16:51:19] 状态：success（全部证据可逐字回查，质控无 error），耗时 1.65s

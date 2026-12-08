@@ -1,0 +1,159 @@
+{
+  "graph_id": "kg-b83b5d145e02",
+  "sources": [
+    {
+      "source_id": "PMC13755665",
+      "title": "Increasing Lipid Nanoparticle mRNA Copy Number Improves Transfection Potency",
+      "article_type": "research-article"
+    },
+    {
+      "source_id": "PMC13808064",
+      "title": "Lipid Nanoparticle–mRNA Vaccines for Infectious Diseases: Making a Potent Platfo",
+      "article_type": "review-article"
+    }
+  ],
+  "stats": {
+    "sources": 2,
+    "paragraphs": 111,
+    "chars": 99875,
+    "concepts": 492,
+    "nodes": 566,
+    "nodes_by_type": {
+      "material": 298,
+      "task": 33,
+      "metric": 102,
+      "method": 82,
+      "conclusion": 47,
+      "researcher": 4
+    },
+    "edges": 655,
+    "edges_by_type": {
+      "improves": 11,
+      "reduces": 4,
+      "uses": 6,
+      "part_of": 21,
+      "compares_with": 7,
+      "has_value": 10,
+      "measures": 2,
+      "outperforms": 3,
+      "applied_to": 1,
+      "contradicts": 1,
+      "instance_of": 517,
+      "reports": 47,
+      "aligned_with": 25
+    },
+    "attribution": {
+      "author_synthesis": 25,
+      "reported": 13,
+      "author_own": 75,
+      "structural": 542
+    },
+    "asserted_edges": 113,
+    "cross_source_concepts": 25
+  },
+  "qc": {
+    "passed": true,
+    "failure_count": 0
+  },
+  "sample_nodes": [
+    {
+      "node_id": "n-bd39c3344e",
+      "type": "material",
+      "label": "Lipid",
+      "source_id": "PMC13755665"
+    },
+    {
+      "node_id": "n-8911e0d4ac",
+      "type": "material",
+      "label": "Lipid nanoparticles",
+      "source_id": "PMC13755665"
+    },
+    {
+      "node_id": "n-3c3fc1239b",
+      "type": "material",
+      "label": "LNPs",
+      "source_id": "PMC13755665"
+    },
+    {
+      "node_id": "n-31b2babc46",
+      "type": "task",
+      "label": "in vivo delivery",
+      "source_id": "PMC13755665"
+    },
+    {
+      "node_id": "n-28f7ad7843",
+      "type": "material",
+      "label": "nucleic acid cargo",
+      "source_id": "PMC13755665"
+    },
+    {
+      "node_id": "n-89fec3c095",
+      "type": "metric",
+      "label": "overall transfection potency",
+      "source_id": "PMC13755665"
+    },
+    {
+      "node_id": "n-706f375884",
+      "type": "method",
+      "label": "formulation",
+      "source_id": "PMC13755665"
+    },
+    {
+      "node_id": "n-9c43cd7a47",
+      "type": "material",
+      "label": "ethanol",
+      "source_id": "PMC13755665"
+    }
+  ],
+  "sample_edges": [
+    {
+      "type": "improves",
+      "subject": "n-3c3fc1239b",
+      "object": "n-89fec3c095",
+      "attribution": "author_synthesis"
+    },
+    {
+      "type": "improves",
+      "subject": "n-706f375884",
+      "object": "n-2fa7fbed82",
+      "attribution": "reported"
+    },
+    {
+      "type": "reduces",
+      "subject": "n-2e22958bb4",
+      "object": "n-7acdbd676f",
+      "attribution": "author_own"
+    },
+    {
+      "type": "improves",
+      "subject": "n-2e22958bb4",
+      "object": "n-7acdbd676f",
+      "attribution": "author_own"
+    },
+    {
+      "type": "uses",
+      "subject": "n-3c3fc1239b",
+      "object": "n-6ee8f69544",
+      "attribution": "author_own"
+    },
+    {
+      "type": "uses",
+      "subject": "n-bd39c3344e",
+      "object": "n-9d8bf17a91",
+      "attribution": "author_own"
+    },
+    {
+      "type": "part_of",
+      "subject": "n-6ee8f69544",
+      "object": "n-3c3fc1239b",
+      "attribution": "author_own"
+    },
+    {
+      "type": "part_of",
+      "subject": "n-117ba698db",
+      "object": "n-3c3fc1239b",
+      "attribution": "author_own"
+    }
+  ],
+  "note": "完整图谱见运行产物 graph.json（约 1.4MB），此处仅摘要，避免仓库塞入大文件。"
+}

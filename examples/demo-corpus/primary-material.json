@@ -1,0 +1,282 @@
+{
+  "source_id": "PMC13755665",
+  "doi": "10.1002/adma.75174",
+  "title": "Increasing Lipid Nanoparticle mRNA Copy Number Improves Transfection Potency",
+  "authors": [
+    "Yao Zhang",
+    "Jerry Leung",
+    "Judy Cheng",
+    "Arash Momeni",
+    "Albert Kamanzi",
+    "Ariadne Tuckmantel Bido",
+    "Suiyang Liao",
+    "Emma Kang",
+    "Colton Strong",
+    "Christian J. Kastrup",
+    "Sabrina Leslie",
+    "Miffy Hok Yan Cheng",
+    "Pieter R. Cullis"
+  ],
+  "journal": "Advanced Materials (Deerfield Beach, Fla.)",
+  "year": "2026",
+  "article_type": "research-article",
+  "license": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the terms of the http://creativecommons.org/licenses/by/4.0/ License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.",
+  "license_type": null,
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "role": "primary",
+  "source_sha256": "fb5f06fc972593337e8a4ea51881ec13b4598bef37288d1b154faca1348d464c",
+  "paragraphs": [
+    {
+      "paragraph_id": "p0001",
+      "id_origin": "generated",
+      "section": "Introduction",
+      "text": "Lipid nanoparticles (LNPs) are increasingly the leading platform for in vivo delivery of nucleic acid cargo [1]. Clinical successes include the regulatory approval of Onpattro in 2018 (the first RNAi therapeutic) [2] and the approval of the LNP mRNA COVID‐19 vaccines in 2020 [3, 4]. There are now over 400 LNP mRNA therapeutics in development, with over 100 having reached the clinic [1, 5]. Basic research efforts are now focused on extending the utility of LNP RNA systems to transfect extrahepatic tissues and on increasing the overall transfection potency of these systems."
+    },
+    {
+      "paragraph_id": "p0002",
+      "id_origin": "generated",
+      "section": "Introduction",
+      "text": "There is confusion in the field as to when LNP RNA particles are actually formed during the formulation process. Some assume that the particles form at pH 4 when the lipids in ethanol (EtOH) are mixed with nucleic acid cargos dissolved in a pH 4 aqueous buffer. However, this is not the case. At pH 4, the ionizable lipids are protonated (positively charged) and able to adopt a bilayer structure in an aqueous environment. Given that bilayer lipids dissolved in EtOH form very small vesicles when dispersed in an aqueous medium [6], the ionizable lipids, in combination with the “helper” lipids (e.g., distearoylphosphatidylcholine (DSPC) and cholesterol), form small positively charged bilayer structures [7]. At pH 4, a proportion of these combine with the negatively charged nucleic acid cargo to form complexes. Subsequently, as the preparation is dialyzed against PBS to eliminate EtOH and raise the pH to physiological values, the ionizable lipids adopt the neutral form, leading to the small vesicles fusing with each other and with the nucleic acid‐containing complexes [7]. The fusion process ends when the concentration of PEG‐lipid on the exterior monolayer inhibits further fusion."
+    },
+    {
+      "paragraph_id": "p0003",
+      "id_origin": "generated",
+      "section": "Introduction",
+      "text": "The process outlined above potentially leads to a heterogeneous LNP mixture. LNP RNA systems with varying RNA payloads and lipid compositions can be formed, as well as empty LNP systems. Techniques that encourage formation of more homogeneous LNP RNA systems are required. In this regard, early studies on LNP‐nucleic acid systems showed that lipid components are able to flip‐flop rapidly across bilayers and exchange rapidly between LNP in the presence of 25%–40% EtOH (v/v) [8]. Further, more recent studies have shown that fusion can be induced early in the formulation process by formulating in pH 4 buffers with high ionic strengths [9], resulting in improved transfection properties. Here we explore whether more homogeneous and more potent LNP RNA systems can be achieved by using a two‐step dialysis process. The first dialysis is aimed at inducing fusion and also improving homogeneity by using a reasonably high ionic strength, pH 4 dialysis medium containing high levels of EtOH. The second dialysis is against PBS to remove EtOH and raise the pH. We show that the resulting LNP mRNA systems exhibit a higher mRNA copy number per LNP, a reduced proportion of empty LNP, and enhanced transfection potency both in vitro and in vivo."
+    },
+    {
+      "paragraph_id": "p0004",
+      "id_origin": "generated",
+      "section": "Results / Identification of Optimized Dialysis Procedures",
+      "text": "LNP consisting of norMC3/DSPC/cholesterol/PEG‐DMG (50/10/38.5/1.5 mol%, respectively; the “Onpattro‐like” lipid composition) formulated using a T‐junction mixer in a 25 mM NaOAc pH 4 medium and containing mRNA encoding firefly luciferase (FLuc) (N/P = 6) were taken as the starting material. The next step in the formulation process is typically dialysis against PBS to raise the pH and remove EtOH. As noted, raising the pH converts the ionizable lipid to the neutral form, destabilizing the vesicles formed at pH 4 and inducing fusion [7, 10]. Here we use the first dialysis to induce fusion at pH 4 rather than raising the pH. Previous work has shown that pH 4 media with high ionic strength NaOAc can induce fusion between LNPs with the Onpattro‐like composition [9, 10]. We chose a pH 4 buffer containing 163 mM NaOAc as a suitable medium, as it induced essentially complete fusion of LNP systems consisting of norMC3/DSPC/Cholesterol/PEG‐DMG (50/10/38.5/1.5 mol%, respectively) within 6 h (see Figure S1)."
+    },
+    {
+      "paragraph_id": "p0005",
+      "id_origin": "generated",
+      "section": "Results / Identification of Optimized Dialysis Procedures",
+      "text": "Two types of formulations were generated for further studies using the protocol summarized in Figure 1A. The first (control) formulation (cLNP mRNA) used the standard one‐step dialysis protocol against PBS following T‐tube mixing with 25 mM NaOAc at pH 4. The second two‐step formulation involving dialysis in the presence of EtOH (eLNP mRNA) was generated by first formulating in the presence of 25 mM NaOAc at pH 4 and then dialyzing against a pH 4, 163 mM NaOAc buffer containing EtOH (0%–35% (v/v)), followed by a second dialysis against PBS. The eLNP mRNA formulation gave rise to somewhat larger systems than the cLNP mRNA as detected by dynamic light scattering (DLS; Figure 1B), increasing from a diameter of ∼50 nm for the cLNP to ∼75 nm for the eLNP formulations dialyzed in the presence of 25% (v/v) EtOH. It may be noted that all formulations resulted in PDI values below 0.1 (Figure 1C) with high encapsulation efficiencies (Figure 1D). Higher EtOH contents (35%) gave rise to reduced N/P values (Figure 1E), indicating loss of lipids (Figure S2), and resulted in larger particle sizes (Figure 1B,F and Figure S3). The eLNP mRNA systems dialyzed against 25% (v/v) EtOH were used in subsequent work."
+    },
+    {
+      "paragraph_id": "p0006",
+      "id_origin": "generated",
+      "section": "Results / Identification of Optimized Dialysis Procedures",
+      "text": "It should be noted that this fusion process does not depend on encapsulated cargo, as empty LNP formulations that were subjected to the two‐step buffer exchange process exhibited similar results (Figure S4). To further demonstrate LNP‐LNP fusion in the two‐step buffer exchange process is induced by the pH 4 163 mM NaOAc + EtOH buffer, the particle size at pH 4 of empty LNP (Figure S5) and LNP mRNA formulations (Figure S6) also increased as the EtOH content was raised. All formulations except for particles dialyzed against 35% (v/v) EtOH displayed a predominately oil core morphology following dialysis against PBS (Figure 1F; Figures S7 and S8)."
+    },
+    {
+      "paragraph_id": "p0007",
+      "id_origin": "generated",
+      "section": "Results / LNP mRNA Systems Formulated Through the Two‐Step Buffer Exchange Process Result in More Copies of mRNA per LNP",
+      "text": "The objective of this study was to improve the homogeneity of LNP mRNA systems by introducing the EtOH‐induced equilibration step at pH 4, which may be expected to result in exchange of lipids between LNPs to achieve equilibrium [8]. There is also the possibility that the mRNA loading of LNP could be enhanced due to fusion of complexes formed at pH 4. We have recently demonstrated that convex lens‐induced confinement (CLiC) imaging can be used to detect loaded versus unloaded LNP as well as the number of copies of mRNA per LNP [11, 12]. We therefore employed this technique to measure the proportion of empty LNP in an LNP mRNA preparation and the number of mRNA copies per LNP by incorporating DiO (a lipophilic dye) into the LNP and encapsulating Cy5‐FLuc mRNA. After T‐tube mixing, the particles were subjected to either the normal dialysis buffer exchange process using PBS to produce cLNP mRNA or the eLNP mRNA formulation employing the two‐step dialysis process. Single‐particle characterization was then performed on the cLNP mRNA and eLNP mRNA formulations employing CLiC imaging. Loaded LNP were distinguished from empty LNP by detecting the co‐localization of the mRNA Cy5 and LNP DiO fluorophores in a given LNP. Additionally, mRNA loading estimates were derived by normalizing the measured LNP mRNA Cy5 signal with the Cy5 signal of free mRNA. Finally, the hydrodynamic radius of an LNP was determined by measuring its rate of lateral diffusion in aqueous media and then deriving the radius employing a modified Stokes‐Einstein equation [11, 13]."
+    },
+    {
+      "paragraph_id": "p0008",
+      "id_origin": "generated",
+      "section": "Results / LNP mRNA Systems Formulated Through the Two‐Step Buffer Exchange Process Result in More Copies of mRNA per LNP",
+      "text": "As shown in Figure 2, the cLNP exhibited 83% loading as reported by the CLiC analysis whereas the eLNP exhibited 91% loading. Further, the cLNP only contained ∼2 copies of mRNA per LNP (Figure 2A) as opposed to the eLNP which contained an average of ∼6 copies of mRNA per LNP (Figure 2B). The CLiC analysis also revealed a smaller average particle size for both the mRNA loaded and empty LNPs of the cLNP mRNA formulation (r loaded = 42.2 ± 0.3 nm, r empty = 37.3 ± 0.5 nm) versus the eLNP system (r loaded = 63.1 ± 0.5 nm, r empty = 42.1 ± 1.0 nm) (Figure 2A,B), in agreement with DLS data. The increased mRNA loading for the eLNP mRNA formulation is consistent with the increase in size as detected by DLS and CLiC. This presumably arises due to fusion of vesicles and vesicle‐mRNA complexes formed at pH 4 together with redistribution of lipid due to the presence of 25% EtOH in the dialysis medium. The decrease in the proportion of small empty LNP likely arises due to an Ostwald ripening effect that promotes lipid transfer to the larger LNP systems."
+    },
+    {
+      "paragraph_id": "p0009",
+      "id_origin": "generated",
+      "section": "Results / LNP mRNA Systems Formulated Through the Two‐Step Buffer Exchange Process Result in More Copies of mRNA per LNP",
+      "text": "The loading procedure used to load RNA into LNP employing ionizable cationic lipids can also be used to load other negatively charged entities such as citrate‐coated gold nanoparticles (GNP) [14]. To visually demonstrate the equilibration process engendered by incubating in the pH 4 buffer containing EtOH, we investigated the effects of the two‐step buffer exchange process on loading GNP. The electron‐dense GNP can be readily visualized in LNP systems by employing cryo‐TEM. LNP GNP systems with the Onpattro‐based composition were generated in which 5 nm negatively charged GNPs (2.2E+13 GNP/µmol lipid) were substituted for mRNA using the one‐step and two‐step loading procedures. As shown in Figure S9A, the two‐step procedure resulted in improved GNP loading and a more homogeneous distribution of GNP. Quantitative analysis of 200 LNP from cryo‐TEM micrographs revealed that LNP GNP formulated through the two‐step buffer exchange process resulted in a dramatic reduction of empty LNPs and increased numbers of GNP in the loaded LNP (92% loaded; 4.5 GNP per LNP) compared to particles generated from the one‐step buffer exchange procedure (55% loaded; 1.6 GNP per LNP) (Figure S9B). Similar size increases following the two‐step dialysis procedure as observed for the mRNA‐containing systems were also apparent. The two‐step buffer exchange process resulted in a larger particle size (∼70 nm) compared to particles that had undergone the one‐step buffer exchange process (∼45 nm) (Figure S9C). The particle diameter increased with the number of GNP/LNP encapsulated (Figure S9D,E)."
+    },
+    {
+      "paragraph_id": "p0010",
+      "id_origin": "generated",
+      "section": "Results / LNP mRNA Systems Formulated Through the Two‐Step Buffer Exchange Process Exhibit Improved Transfection Potency In Vitro",
+      "text": "It is of obvious interest to determine the influence of the increased mRNA loading noted for the eLNP system on transfection potency. The in vitro transfection potencies were examined using Huh7 cells. As shown in Figure 3A–C (corresponding to a mRNA dose of 0.3, 1.0, and 3.0 µg/mL, respectively), eLNP mRNA formulations that were subjected to the two‐step buffer exchange procedure were significantly more transfection potent than the cLNP mRNA that used the traditional one‐step buffer exchange process. At a dose of 1.0 µg/mL mRNA, the eLNP mRNA systems exhibited a ∼16‐fold increase in luminescence as compared to the cLNP mRNA formulation. A similar improvement in transfection potency for eLNP systems can be observed for lower mRNA doses (Figure S10) without indication of cytotoxicity (Figure S11). Additionally, the benefits of the two‐step buffer exchange process also extend to LNP mRNA systems formulated with 25 mM sodium citrate buffer (Figure S12)."
+    },
+    {
+      "paragraph_id": "p0011",
+      "id_origin": "generated",
+      "section": "Results / LNP mRNA Systems Formulated Through the Two‐Step Buffer Exchange Process Exhibit Improved Transfection Potency In Vitro",
+      "text": "It is likely that this improved transfection potency is related to the higher mRNA loading of eLNP formulations which can potentially deliver more mRNA copies into cells. To test this, we encapsulated Cy5‐labeled mRNA into the LNPs to enable a flow cytometry analysis. As shown in Figure 3D,E, the median fluorescence intensity of Cy5 was substantially greater for the eLNP mRNA formulations that were subjected to an initial dialysis against either a pH 4 163 mM NaOAc + 15% EtOH buffer (15.4‐fold increase) or a pH 4 163 mM NaOAc + 25% EtOH buffer (15.2‐fold increase) as compared to the cLNP mRNA formulation. It would appear that the improved transfection potency observed in formulations prepared from the two‐step buffer exchange procedure arises, at least in part, from increased intracellular mRNA delivery."
+    },
+    {
+      "paragraph_id": "p0012",
+      "id_origin": "generated",
+      "section": "Results / LNP mRNA Systems Formulated Through the Two‐Step Buffer Exchange Process Improve Transfection Potency for Cells Ex Vivo",
+      "text": "Considerable efforts have been made to optimize LNP mRNA systems for ex vivo applications such as transfection of platelets [15, 16]. In order to determine whether the highly loaded eLNP have benefits in this ex vivo context we examined the transfection properties of eLNP mRNA systems in human donor platelets. We used a previously optimized lipid formulation for platelet transfection that contained the proprietary ionizable lipid NTX‐001 [16]. LNPs consisting of NTX‐001/POPC/Cholesterol/PEG‐DMG (50/10/38.5/1.5 mol%, respectively) were formulated encapsulating mRNA encoding for NanoLuc luciferase. LNP formed after T‐tube mixing in 25 mM NaOAc were dialyzed against pH 7.4 PBS (one‐step buffer exchange) or against pH 4 163 mM NaOAc + 25% EtOH prior to final PBS dialysis (two‐step buffer exchange). The eLNP mRNA systems using the two‐step buffer exchange method resulted in larger particles compared to formulations generated from the one‐step buffer exchange process (Figure 4A–C). As shown in Figure 4D the transfection potency of the eLNP mRNA was substantially improved without inducing platelet activation (Figure S13) at both 4 and 24 h post‐treatment as compared to the cLNP mRNA formulation. This improvement could be due to the increased presence of blebs observed in LNP mRNA systems formulated from the two‐step buffer exchange process (Figures S14 and S15) [9]. Despite examining different model organisms, these results indicate that the improvement in transfection potency for eLNP mRNA systems is potentially generalizable to systems that contain different ionizable cationic lipids."
+    },
+    {
+      "paragraph_id": "p0013",
+      "id_origin": "generated",
+      "section": "Results / LNP mRNA Systems Formulated Through the Two‐Step Buffer Exchange Process Improve Transfection Potency In Vivo",
+      "text": "As a final step in this study, we examined the benefits of the eLNP mRNA formulation for in vivo transfection. LNP composed of norMC3/DSPC/Cholesterol/PEG‐DMG (50/10/38.5/1.5 mol%, respectively) were formulated with FLuc mRNA and were subjected to either the two‐step buffer exchange or with the one‐step buffer exchange before intravenous (i.v.) administration into CD‐1 mice. As shown in Figure 5A,B, the eLNP mRNA systems resulted in improved transfection compared to the cLNP mRNA system at both 4 and 24 h post‐injection, with a 1.6‐fold and 3.1‐fold increase in luminescence, respectively (Figure 5C,D)."
+    },
+    {
+      "paragraph_id": "p0014",
+      "id_origin": "generated",
+      "section": "Results / LNP mRNA Systems Formulated Through the Two‐Step Buffer Exchange Process Improve Transfection Potency In Vivo",
+      "text": "At 24 h post‐injection, the mice were euthanized, and heart, lungs, liver, spleen, and kidney were excised for imaging ex vivo via IVIS. As shown in Figure 5E,F, the ex vivo signal observed in the liver was significantly (3.8‐fold) higher for the eLNP mRNA systems as compared to the luminescence observed for the cLNP mRNA formulation. A similar trend in liver and spleen luminescence signal was observed following organ homogenization (Figure 5G)."
+    },
+    {
+      "paragraph_id": "p0015",
+      "id_origin": "generated",
+      "section": "Results / LNP mRNA Systems Formulated Through the Two‐Step Buffer Exchange Process Improve Transfection Potency In Vivo",
+      "text": "We further examined whether formulations made with the two‐step buffer exchange procedure can improve transfection potency following local administration. The eLNP mRNA and cLNP mRNA formulations were therefore administered via intramuscular administration (Figure S16) and demonstrated improvements in muscle transfection, though not statistically significant."
+    },
+    {
+      "paragraph_id": "p0016",
+      "id_origin": "generated",
+      "section": "Discussion",
+      "text": "We have shown that LNP mRNA systems formulated with a two‐step buffer exchange process involving a higher ionic strength pH 4 buffer and up to 25% EtOH content display greater mRNA loading and improved transfection potencies. Prior studies [17, 18] have demonstrated that payload capacity could be increased by reducing PEG‐lipid or by decreasing the N/P ratio; however, reducing the mol% of PEG‐lipid can lead to aggregation and particle instability during storage, while increasing the amount of mRNA‐to‐ionizable lipid can decrease encapsulation efficiencies [19]. Three areas warranting further discussion concern the ability of the pH 4 dialysis step to reduce the proportion of empty LNP, the mechanism whereby the two‐step procedure results in increased mRNA copy numbers per LNP, and finally why LNP mRNA systems containing higher copy numbers of mRNA exhibit more potent transfection properties."
+    },
+    {
+      "paragraph_id": "p0017",
+      "id_origin": "generated",
+      "section": "Discussion",
+      "text": "The reduction in the proportion of empty LNP from 17% to 9% as shown in Figure 2 following the ethanol dialysis step addresses an important problem for LNP mRNA formulations, as empty systems do not contribute to transfection potency but will contribute to any toxicity associated with the ionizable cationic lipid content. This feature is more pronounced for the LNP GNP systems (Figure S9), where the proportion of empty LNP decreases from 45% to 8% as a result of dialysis in the presence of 25% EtOH. The proportion of empty LNP would be expected to decrease given the increase in diameter and decrease in particle concentration for eLNP mRNA systems (Figure S17). As shown in Figure 1B, the two‐step procedure results in an increase in diameter from 52 to 76 nm as compared to the one‐step process. Since the particle volume scales as the cube of the LNP diameter, the mean number of 52 nm cLNP contributing to a 76 nm eLNP can be approximated by n, where n=(eLNPdiametercLNPdiameter)3. Therefore, it takes ∼3.1 cLNPs to make an eLNP particle, indicating that the concentration of particles in the eLNP formulation should be three‐fold reduced as compared to the cLNP formulation. This is in approximate agreement with DLS particle concentration measurements (Figure S17) where the cLNP formulation is 3.7‐fold more concentrated than eLNP particles."
+    },
+    {
+      "paragraph_id": "p0018",
+      "id_origin": "generated",
+      "section": "Discussion",
+      "text": "A potential mechanism of the two‐step process leading to enhanced mRNA copy numbers per LNP is shown in Figure 6. Fusion between mRNA‐cationic vesicle complexes leads to increased copy number per LNP whereas fusion between empty vesicles and complexes results in a reduction in the proportion of empty LNP. It may be noted that the driver of fusion is likely to be different for the one‐step process as compared to the two‐step process. In the one‐step dialysis process against PBS, two fusion stimuli are experienced at once‐the fusogenic effect of higher ionic strengths and the effect of raising the pH. Higher pH values destabilize the small bilayer vesicles by converting the ionizable lipid to the neutral form which phase separates from the bilayer into an oil core [7]. Which of these effects predominate in the one‐step process is not established. Previous work suggests that pH‐induced fusion proceeds more rapidly than ionic strength induced fusion (see fig. 2 of Kamanzi et al. [10].). This could arise because only partial replacement of the acetate buffer by phosphate buffer is required to shift the acid‐base equilibrium, whereas ionic strength depends on the concentrations of all ions and therefore approaches its final value only after more extensive buffer exchange. As the instability driving fusion resulting from conversion of the cationic form of the ionizable lipid to the neutral form may be suggested to be most pronounced for the small vesicles as opposed to the larger LNP containing mRNA (see fig. 3 of Kulkarni et al. [20].), this may result in preferential intra‐vesicular fusion as compared with fusion involving the LNP containing mRNA. In the case of the two‐step process the ionic strength in combination with EtOH is clearly the fusion driver as the pH does not change. Note that the size of the LNP mRNA systems decreases as these systems are dialyzed against PBS (see Figure 1B and Figure S6), consistent with conversion of the ionizable lipid from the cationic, bilayer‐forming state to the neutral oil form but inconsistent with any further fusion."
+    },
+    {
+      "paragraph_id": "p0019",
+      "id_origin": "generated",
+      "section": "Discussion",
+      "text": "Finally, with regard to the observation that LNP mRNA systems containing elevated levels of mRNA are more transfection potent, it is clear from Figure 3D,E that these systems result in enhanced intracellular delivery of mRNA. LNP mRNA systems that contain elevated levels of mRNA are larger and contain more ionizable lipid per LNP. Given the pivotal role of ionizable lipid in facilitating endosomal escape, this would be expected to enhance mRNA delivery to the cytoplasm."
+    },
+    {
+      "paragraph_id": "p0020",
+      "id_origin": "generated",
+      "section": "Conclusion",
+      "text": "LNP mRNA systems prepared by encouraging fusion at pH 4 due to the presence of 25% (v/v) EtOH exhibit improved transfection potency in vitro and in vivo as compared to LNP mRNA systems that only undergo dialysis against PBS. The results also indicate that upon i.v. administration, the eLNP mRNA systems exhibit enhanced transfection in the liver and spleen as compared to the cLNP mRNA formulations. Higher spleen transfection may arise due to eLNP having a larger particle size as larger particles are more readily accumulated by the spleen [22, 23]. As there has been limited investigation in studies relating LNP mRNA copy number to transfection potency, despite its clear clinical relevance, we propose an alternative post‐mixing protocol that yields higher mRNA loading with improved transfection properties and can be integrated into many existing formulation methods."
+    },
+    {
+      "paragraph_id": "p0021",
+      "id_origin": "generated",
+      "section": "Methods and Materials / Materials",
+      "text": "The ionizable lipids norMC3 and NTX‐001 were kindly provided by Dr. Marco Ciufolini. The lipids 1,2‐distearoylphosphatidylcholine (DSPC), 1‐palmitoyl‐2‐oleoylphosphatidylcholine (POPC), and 1,2‐dimyristoyl‐rac‐glycero‐3‐methoxypolyethylene glycol‐2000 (PEG‐DMG) were purchased from Avanti Polar Lipids, while cholesterol was obtained from Sigma‐Aldrich. The lipophilic dye, 3,3′‐dioctadecyloxacarbocyanine (DiO), was obtained from Thermo Fisher Scientific. Sodium acetate, sodium citrate tribasic dihydrate, tannic acid, and gold (III) chloride trihydrate were obtained from Sigma‐Aldrich. Firefly luciferase (FLuc) mRNA and Cy5‐FLuc mRNA were kindly provided by Dr. Andrew J. Varley (RNA Core at UBC). FLuc used in the SI in vitro transfection experiments was obtained from Hongene Biotech. Dulbecco's modified Eagle medium (DMEM), fetal bovine serum (FBS), and the cell surface marker CD62P‐PE were purchased from Thermo Fisher Scientific."
+    },
+    {
+      "paragraph_id": "p0022",
+      "id_origin": "generated",
+      "section": "Methods and Materials / LNP Formulation",
+      "text": "Lipid components (norMC3 or NTX‐001/DSPC or POPC/cholesterol/PEG‐DMG) were dissolved in EtOH to a final concentration of 5–10 mM total lipids and at a ratio of 50/10/38.5/1.5 mol%, respectively. The ethanolic lipid solution was then rapidly mixed with an aqueous buffer composed of pH 4 25 mM sodium acetate (unless otherwise noted) containing mRNA (FLuc, Cy5‐FLuc, or NanoLuc) at an amine‐to‐phosphate ratio (N/P) of 6. Rapid mixing was performed using a T‐junction mixer at a ratio of 1:3 EtOH/aqueous phase (v/v) with a total flow rate of 20 mL/min. All dialysis steps were performed using Spectra/Por dialysis membranes (MWCO: 12–14 kD; diameter: 16 mm). For one‐step buffer exchange, the resulting pH 4 dispersion was dialyzed overnight against 500–1000‐fold volume of pH 7.4 PBS. In the two‐step buffer exchange procedure, pH 4 vesicles were first dialyzed against 500–1000‐fold volume of pH 4 163 mM sodium acetate buffer containing varying amounts of EtOH (0%, 15%, 25%, or 35%) for 6 h prior to overnight dialysis against 500–1000‐fold volume of pH 7.4 PBS. In both instances, the resulting LNPs were then sterile filtered with a 0.2 µm Supor membrane syringe filter (Pall Corporation) and subsequently concentrated using 10 KDa Amicon ultracentrifugation units (EMD Millipore Corporation) prior to further characterization. In empty LNP formulations, mRNA was not added to the aqueous buffer while all other procedures described above remained the same. In LNP formulations used for CLiC analysis, 1 mol% DiO was incorporated and Cy5‐mRNA encapsulated. In LNP‐GNP formulations, 5 nm negatively charged GNPs were added (2.2E + 13 GNP/µmol lipid) to the aqueous buffer instead of mRNA while all other procedures described above remained the same."
+    },
+    {
+      "paragraph_id": "p0023",
+      "id_origin": "generated",
+      "section": "Methods and Materials / LNP Lipid and RNA Quantification",
+      "text": "Total lipid concentration was determined using the Cholesterol E Kit (Wako Diagnostics). The mRNA encapsulation efficiency and concentration were quantified using the Quant‐iT RiboGreen RNA Assay Kit (Invitrogen). N/P values are derived from total lipid and mRNA concentrations. Both absorption (lipid quantification) and fluorescence (RNA quantification) were measured using a Spark Multimode Microplate reader (Tecan)."
+    },
+    {
+      "paragraph_id": "p0024",
+      "id_origin": "generated",
+      "section": "Methods and Materials / LNP Size and Particle Concentration Analysis",
+      "text": "Particle size analysis was determined through dynamic light scattering using a Zetasizer Nano (Malvern Instruments Inc.). Particle concentration was determined using a Zetasizer Advance Ultra. For LNP‐GNP formulations, cryo‐TEM micrographs were used to manually measure the diameters of 200 particles per LNP formulation via the software Fiji (ImageJ), and to also tabulate the number of GNPs per LNP."
+    },
+    {
+      "paragraph_id": "p0025",
+      "id_origin": "generated",
+      "section": "Methods and Materials / Cryogenic Transmission Electron Microscopy (Cryo‐TEM)",
+      "text": "Cryo‐TEM imaging was performed at the UBC High Resolution Macromolecular Cryo‐Electron Microscopy Facility (HRMEM) or at the UBC Bioimaging Facility. LNPs were concentrated to a lipid concentration of 15–20 mg/mL. The resulting dispersion was then added (3 µL) to glow‐discharged copper grids and plunge‐frozen in liquid ethane with an FEI Mark IV Vitrobot to generate vitreous ice. Grids were stored in liquid nitrogen prior to imaging. An FEI LaB6 G2 TEM operating at 200 kV under low‐dose conditions equipped with an FEI Eagle 4K CCD camera was used to image all samples unless otherwise specified. A magnification of 55 000x with a nominal under focus of 1–2 µm was used for sample imaging. Cryo‐TEM micrographs in Figure S9 were obtained from an FEI Tecnai G2 Twin TEM operating at 200 kV low‐dose conditions with a Gatan cryo sample holder. An FEI Eagle 4K‐bottom mount CCD camera was used for imaging at 29 000x and 50 000x magnification levels."
+    },
+    {
+      "paragraph_id": "p0026",
+      "id_origin": "generated",
+      "section": "Methods and Materials / CLiC Flow‐Cell Preparation",
+      "text": "CLiC imaging was performed using a flow‐cell designed similarly to those previously reported [11, 12]. Briefly, the flow‐cell consisted of two glass coverslips (25 × 25 mm, 200 µm thick) separated by a 30 µm double‐sided adhesive spacer. The bottom coverslip contained an array of cylindrical microwells (0.5 µm in height, 3 µm in diameter) used to confine individual freely diffusing particles within the focal plane of the imaging microscope."
+    },
+    {
+      "paragraph_id": "p0027",
+      "id_origin": "generated",
+      "section": "Methods and Materials / CLiC Flow‐Cell Preparation",
+      "text": "To minimize particle interaction with glass surfaces, both coverslips were functionalized with 5 kDa polyethylene (PEG) brushes using a silane‐based cloud‐point PEGylation procedure as described previously [12]. The assembled flow‐cells were then mounted in a custom microfluidic chuck to interface with the CLiC pusher lens during experiments."
+    },
+    {
+      "paragraph_id": "p0028",
+      "id_origin": "generated",
+      "section": "Methods and Materials / Single‐Particle CLiC‐ALEX Microscopy",
+      "text": "Single‐particle imaging was carried out using CLiC‐ALEX microscopy, as previously reported (see Kamanzi et al. [12] for details). Briefly, the setup comprised of a Nikon Ti‐E inverted microscope equipment with 488 and 647 nm excitation lasers, an acousto‐optic tunable filter (AOTF) for rapid laser switching, a function generator for synchronized triggering, and two Andor iXon Ultra897 EMCCD cameras. The excitation beams were co‐aligned and directed through a 100X TIRF oil‐immersion objective (NA 1.49). The CLiC pusher lens was actuated by a piezoelectric nanopositioner to bring the flow‐cell surfaces into contact, thereby trapping freely diffusing particles within microwells."
+    },
+    {
+      "paragraph_id": "p0029",
+      "id_origin": "generated",
+      "section": "Methods and Materials / Single‐Particle CLiC‐ALEX Microscopy",
+      "text": "Fluorescence emission was collected through the same objective and relayed to the two cameras using a dual‐band dichroic mirror and emission filter (Chroma TRF59906, 488/640 nm). A long‐pass filter (Chroma AT610lp) was then used to split emission signals into green and red detection channels corresponding to DiO and Cy5 fluorescence."
+    },
+    {
+      "paragraph_id": "p0030",
+      "id_origin": "generated",
+      "section": "Methods and Materials / CLiC‐Alex Data Acquisition and Analysis",
+      "text": "During experiments, camera exposure times were synchronized with the AOTF to enable both alternating laser excitation (ALEX) and simultaneous excitation modes. This approach allowed for improved quantification of DiO and Cy5 direct excitation by correcting for both bleed‐through and dye‐dye interaction through Förster resonance energy transfer (FRET)."
+    },
+    {
+      "paragraph_id": "p0031",
+      "id_origin": "generated",
+      "section": "Methods and Materials / CLiC‐Alex Data Acquisition and Analysis",
+      "text": "Single‐particle trajectories were extracted from wells containing a single diffusing particle and used to compute mean‐square‐displacement (MSD) curves for hydrodynamic radius estimation. Fluorescence intensities of individual particles were quantified across all channels. Cross‐channel colocalization of DiO and Cy5 signals was then used to classify individual particles as empty or loaded. Finally, mRNA copy number per loaded particle was estimated by normalizing Cy5 intensities of the particles to the average Cy5 signal of individual mRNA molecules."
+    },
+    {
+      "paragraph_id": "p0032",
+      "id_origin": "generated",
+      "section": "Methods and Materials / GNP Synthesis",
+      "text": "Five‐nanometer gold nanoparticles (GNPs) were prepared by reduction of gold chloride salt. A gold salt solution was prepared by dissolving 58 mg HAuCl4·3H2O in 400 mL deionized (DI) H2O. A reduction solution was prepared separately by dissolving 200 mg Na3Citrate·2H2O, 50 mg tannic acid, and 17.5 mg K2CO3 in 100 mL DI‐H2O. Both solutions were heated separately to 60°C on stirrers. At 60°C, the reduction solution was added all at once to the gold salt solution while being stirred at 1150 rpm. A red color formed immediately, and the mixture was heated to 95°C and then placed in cold ice water to cool down. GNPs were purified and concentrated using 10 kDa Amicon ultracentrifugation units (EMD Millipore Corporation)."
+    },
+    {
+      "paragraph_id": "p0033",
+      "id_origin": "generated",
+      "section": "Methods and Materials / Cell Culture, Transfection, and Viability Studies",
+      "text": "The human hepatocarcinoma cell line, Huh7, was used for all in vitro experiments. Cells were cultured and maintained in DMEM media supplemented with 10% fetal bovine serum (FBS) at 37°C with 5% CO2. Cells were seeded in 96‐well microplates (10 000 cells/well) 24 h prior to transfection. LNP encapsulating FLuc mRNA were then added to cells at 0.003–3.0 µg/mL mRNA, and cells were allowed to incubate for another 24 h. After incubation, the media was removed, and 100 µL of Glo Lysis buffer (Promega) was added to lyse cells. Finally, the lysates were mixed at a 1:1 (v/v) ratio with luciferase assay substrate (Promega) in a 96‐well plate, and luminescence was quantified using a Spark Multimode Microplate reader (Tecan) with an integration time of 1000 ms. Absolute luminescence measurements were used in Figure 3, while luminescence normalized by total protein content (determined from BCA Assay) was used for Figures S10 and S12. In vitro cell viability studies were conducted using the LDH‐Glo Cytotoxicity Assay kit with Huh7 cells after 24 h incubation with LNP mRNA formulations."
+    },
+    {
+      "paragraph_id": "p0034",
+      "id_origin": "generated",
+      "section": "Methods and Materials / Cell Uptake Studies",
+      "text": "Huh7 cells were seeded in six‐well microplates (250 000 cells/well) 24 h prior to LNP mRNA treatment. LNPs encapsulating Cy5‐FLuc mRNA were then added to cells at a dose of 0.3 µg/mL mRNA and allowed to incubate for 24 h. After incubation, the media was removed, and the cells were trypsinized, treated with 1X PBS + 2% FBS, and washed twice with FACS buffer (1X PBS, 2% FBS, 1 mM ethylenediaminetetraacetic acid (EDTA), 0.1% sodium azide) before a final resuspension in 500 µL FACS buffer. 20 000 events gated on the viable cell population based on forward and side scatter properties (Figure S18) were collected on the BD CytoFLEX LX, where the median fluorescence intensity of Cy5 was used to assess the mRNA content in cells. The data was then analyzed using FlowJo (v10.10)."
+    },
+    {
+      "paragraph_id": "p0035",
+      "id_origin": "generated",
+      "section": "Methods and Materials / Ex Vivo Human Donor Platelet Transfection Using LNP mRNA",
+      "text": "Human donor platelets were treated as previously described [16]. Briefly, donor platelets were mixed with 12 µg/mL LNP mRNA (NTX‐001/POPC/Cholesterol/PEG‐DMG at 50/10/38.5/1.5 mol%) and platelet additive solution (PAS) to a final concentration of 250 × 106 platelets/mL and a PAS to plasma ratio (PAS:PPP) of 70:30. Platelets were then incubated at 37°C, where at 4 and 24 h post‐treatment, 40 × 106 platelets were removed and pelleted before lysing in a total volume of 200 µL Glo‐lysis buffer (Promega). 50 µL of lysate was mixed at a 1:1 ratio with NanoLuc luciferase reagent (Promega), and luminescence was then recorded on a Spark Multimode Microplate reader (Tecan) with an integration time of 1000 ms. Platelet activation was measured with flow cytometry using the cell surface marker P‐selectin (CD62P) conjugated to the fluorophore phycoerythrin (PE)."
+    },
+    {
+      "paragraph_id": "p0036",
+      "id_origin": "generated",
+      "section": "Methods and Materials / In Vivo Bioluminescence Imaging of LNP mRNA Luciferase Transfection",
+      "text": "Animal protocols used were approved by the Canadian Animal Care Committee at the University of British Columbia (UBC; protocol number A22‐0044). All animal work was conducted at the modified barrier animal facility at UBC. CD1 female mice (6–8 weeks old) were purchased from Charles River Laboratories and were maintained on a regular 12 h light/12 h dark cycle. Mice were individually weighed and imaged prior to intravenous (i.v.) and intramuscular (i.m.) administration of LNP FLuc mRNA (0.2 mg/kg and 0.1 mg/kg mRNA, respectively). IVIS bioluminescence imaging was performed at 4 and 24 h post‐injection. D‐luciferin substrate (Promega) was injected intraperitoneally (150 mg/kg) 10 min prior to imaging. Mice within the same dosing groups (n = 3) were then anesthetized with 3% isoflurane and placed in a nose cone supplying 3% isoflurane. A Xenogen IVIS Lumina II In Vivo Imaging System (PerkinElmer) was used for all experiments. The exposure time was set to 10 s for i.v. experiments and 30 s for i.m. experiments. Bioluminescence was determined by measuring the radiance (photons/s/cm2/steradian) of identified regions of interest using the Living Image software."
+    },
+    {
+      "paragraph_id": "p0037",
+      "id_origin": "generated",
+      "section": "Methods and Materials / In Vivo Bioluminescence Imaging of LNP mRNA Luciferase Transfection",
+      "text": "Immediately after the final imaging time point (24 h), mice were euthanized, and organs of interest were harvested. For i.v. experiments, the heart, lung, liver, spleen, and kidney were imaged ex vivo. For i.m. experiments, the liver, spleen, muscle, and inguinal lymph node were imaged ex vivo. All ex vivo imaging was performed with a 30 s exposure time, and bioluminescence was determined by quantifying the radiance (photons/s/cm2/steradian) for each excised organ using the Living Image software."
+    },
+    {
+      "paragraph_id": "p0038",
+      "id_origin": "generated",
+      "section": "Methods and Materials / Organ Homogenization and Biodistribution Quantification",
+      "text": "All excised organs were collected in Fastprep tubes 24 h post injection and immediately following ex vivo IVIS imaging. In each tube, 1 mL of 1X reporter lysis buffer (Promega) and a ¼″ ceramic bead was added prior to homogenization with a FastPrep‐24 Classic bead beating grinder and lysis system (MP). Organs were homogenized for two rounds at 4 m/s for 20s followed by centrifugation at 13 523 g for 10 min at 4°C. The resulting lysate was then collected and mixed at a 1:1 ratio with luciferase assay substrate (Promega) before adding to a 96‐well plate. Luminescence was quantified using a Spark Multimode Microplate reader (Tecan) and normalized against total protein."
+    },
+    {
+      "paragraph_id": "p0039",
+      "id_origin": "generated",
+      "section": "Methods and Materials / BCA Assay",
+      "text": "A Pierce BCA Protein Assay Kit (Thermo Fisher Scientific) was used to quantify total protein in organ and cell lysates. A standard curve containing bovine serum albumin was prepared in PBS starting at 2 mg/mL and serially diluted. In a 96‐well plate, 10 µL of standard and diluted organ or cell lysates were added into each well, followed by 190 µL of BCA reagent. The plate was incubated for 45 min at 37°C, and absorbance was then measured at 562 nm with a Spark Multimode Microplate reader (Tecan). The protein concentration of organ lysates was interpolated using the standard curve."
+    },
+    {
+      "paragraph_id": "p0040",
+      "id_origin": "generated",
+      "section": "Methods and Materials / Statistical Analysis",
+      "text": "All data were reported as the mean ± standard deviation or mean ± standard error of the mean. Comparisons between groups were analyzed by a one‐way analysis of variance (ANOVA) followed by Tukey's multiple comparisons test, two‐tailed unpaired t‐test, or Mann‐Whitney U test. Statistical significance was defined as: ns = nonsignificant, *p < 0.05, **p < 0.01, ***p < 0.001, ****p < 0.0001, with a 95% confidence interval. All statistical analyses were performed using GraphPad Prism 10."
+    },
+    {
+      "paragraph_id": "p0041",
+      "id_origin": "generated",
+      "section": "Author Contributions",
+      "text": "Yao Zhang: conceptualization, investigation, writing – original draft, writing – review and editing, visualization, data curation, methodology, formal analysis, validation. Jerry Leung: investigation, methodology, validation, visualization, writing – review and editing, formal analysis, data curation. Judy Cheng: investigation, validation, methodology. Arash Momeni: investigation, methodology, writing – review and editing. Albert Kamanzi: investigation, conceptualization, writing – review and editing, data curation, formal analysis. Ariadne Tuckmantel Bido: investigation, validation. Suiyang Liao: validation, investigation, writing – review and editing. Emma Kang: investigation, validation, writing – review and editing. Colton Strong: investigation, validation, writing – review and editing. Christian J. Kastrup: funding acquisition, writing – review and editing, supervision, resources. Sabrina Leslie: funding acquisition, writing – review and editing, supervision, resources. Miffy Hok Yan Cheng: conceptualization, investigation, writing – review and editing, writing – original draft, validation, methodology, supervision. Pieter R. Cullis: conceptualization, investigation, writing – review and editing, writing – original draft, validation, methodology, supervision, funding acquisition, resources."
+    },
+    {
+      "paragraph_id": "p0042",
+      "id_origin": "generated",
+      "section": "Conflicts of Interest",
+      "text": "A.K. and S.L. have financial interests in ScopeSys Inc. C.J.K. and P.R.C. have financial interests in companies developing RNA therapies, including NanoVation Therapeutics, SeraGene Therapeutics, Syrina Therapeutics, and Acuitas Therapeutics."
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "version": "1.0.0",
+  "relations": [
+    {
+      "type": "uses",
+      "zh": "使用/采用",
+      "domain": [
+        "method",
+        "material"
+      ],
+      "range": [
+        "material",
+        "method"
+      ],
+      "symmetric": false
+    },
+    {
+      "type": "applied_to",
+      "zh": "作用于",
+      "domain": [
+        "method",
+        "task"
+      ],
+      "range": [
+        "material",
+        "task"
+      ],
+      "symmetric": false
+    },
+    {
+      "type": "measures",
+      "zh": "测量",
+      "domain": [
+        "method"
+      ],
+      "range": [
+        "metric"
+      ],
+      "symmetric": false
+    },
+    {
+      "type": "improves",
+      "zh": "提升",
+      "domain": [
+        "material",
+        "method",
+        "metric"
+      ],
+      "range": [
+        "metric"
+      ],
+      "symmetric": false
+    },
+    {
+      "type": "reduces",
+      "zh": "降低",
+      "domain": [
+        "material",
+        "method",
+        "metric"
+      ],
+      "range": [
+        "metric"
+      ],
+      "symmetric": false
+    },
+    {
+      "type": "outperforms",
+      "zh": "优于",
+      "domain": [
+        "material",
+        "method"
+      ],
+      "range": [
+        "material",
+        "method"
+      ],
+      "symmetric": false
+    },
+    {
+      "type": "compares_with",
+      "zh": "与…比较",
+      "domain": [
+        "*"
+      ],
+      "range": [
+        "*"
+      ],
+      "symmetric": true
+    },
+    {
+      "type": "has_value",
+      "zh": "有测量值",
+      "domain": [
+        "material",
+        "method",
+        "metric"
+      ],
+      "range": [
+        "metric"
+      ],
+      "symmetric": false
+    },
+    {
+      "type": "part_of",
+      "zh": "属于组成",
+      "domain": [
+        "material"
+      ],
+      "range": [
+        "material"
+      ],
+      "symmetric": false
+    },
+    {
+      "type": "reports",
+      "zh": "报告",
+      "domain": [
+        "researcher"
+      ],
+      "range": [
+        "conclusion"
+      ],
+      "symmetric": false
+    },
+    {
+      "type": "supports",
+      "zh": "支持",
+      "domain": [
+        "conclusion"
+      ],
+      "range": [
+        "conclusion"
+      ],
+      "symmetric": false
+    },
+    {
+      "type": "contradicts",
+      "zh": "矛盾",
+      "domain": [
+        "conclusion"
+      ],
+      "range": [
+        "conclusion"
+      ],
+      "symmetric": false
+    },
+    {
+      "type": "instance_of",
+      "zh": "是…的实例",
+      "domain": [
+        "*"
+      ],
+      "range": [
+        "*"
+      ],
+      "symmetric": false
+    },
+    {
+      "type": "aligned_with",
+      "zh": "概念对齐",
+      "domain": [
+        "*"
+      ],
+      "range": [
+        "*"
+      ],
+      "symmetric": true
+    },
+    {
+      "type": "distinct_from",
+      "zh": "判为不同对象",
+      "domain": [
+        "*"
+      ],
+      "range": [
+        "*"
+      ],
+      "symmetric": true
+    }
+  ],
+  "note": "domain/range 用于质控 KG006；symmetric 的关系只存一条边并标 symmetric。"
+}

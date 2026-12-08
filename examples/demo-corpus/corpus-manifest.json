@@ -1,0 +1,67 @@
+{
+  "corpus_id": "lnp-mrna-demo-v1",
+  "topic": "LNP mRNA delivery / transfection potency",
+  "created": "2026-12-08",
+  "note": "两篇独立 CC BY 论文；primary=研究论文，secondary=综述。均为真实全文，可回溯原文。",
+  "sources": [
+    {
+      "source_id": "PMC13808064",
+      "article_type": "review-article",
+      "role": "secondary",
+      "doi": "10.3390/vaccines14110998",
+      "title": "Lipid Nanoparticle–mRNA Vaccines for Infectious Diseases: Making a Potent Platform Predictable",
+      "authors": [
+        "Yunwang Zhao",
+        "Hongxian Cheng",
+        "Shiyi Zhou",
+        "Lei He",
+        "Chenlin Xiu",
+        "Baihai Huang",
+        "Xiongxiong Lu",
+        "Mariusz Skwarczynski"
+      ],
+      "journal": "Vaccines",
+      "year": "2026",
+      "license": "Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license.",
+      "license_type": null,
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://europepmc.org/article/PMC/PMC13808064",
+      "source_sha256": "8ba70a2f6f8ae05398159ed1ac5bfe43144e44598a435f46d672aed8964d3a9b",
+      "source_format": "jats-xml (Europe PMC fullTextXML)",
+      "retrieval_date": "2026-12-08",
+      "paragraph_count": 69
+    },
+    {
+      "source_id": "PMC13755665",
+      "article_type": "research-article",
+      "role": "primary",
+      "doi": "10.1002/adma.75174",
+      "title": "Increasing Lipid Nanoparticle mRNA Copy Number Improves Transfection Potency",
+      "authors": [
+        "Yao Zhang",
+        "Jerry Leung",
+        "Judy Cheng",
+        "Arash Momeni",
+        "Albert Kamanzi",
+        "Ariadne Tuckmantel Bido",
+        "Suiyang Liao",
+        "Emma Kang",
+        "Colton Strong",
+        "Christian J. Kastrup",
+        "Sabrina Leslie",
+        "Miffy Hok Yan Cheng",
+        "Pieter R. Cullis"
+      ],
+      "journal": "Advanced Materials (Deerfield Beach, Fla.)",
+      "year": "2026",
+      "license": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the terms of the http://creativecommons.org/licenses/by/4.0/ License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.",
+      "license_type": null,
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://europepmc.org/article/PMC/PMC13755665",
+      "source_sha256": "fb5f06fc972593337e8a4ea51881ec13b4598bef37288d1b154faca1348d464c",
+      "source_format": "jats-xml (Europe PMC fullTextXML)",
+      "retrieval_date": "2026-12-08",
+      "paragraph_count": 42
+    }
+  ]
+}

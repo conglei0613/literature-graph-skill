@@ -1,0 +1,2 @@
+# 本 Skill 只依赖 Python 3.8+ 标准库，故意留空。
+# 如确需扩展（例如读 PDF），再加 pymupdf>=1.24，并在 SKILL.md 里声明。

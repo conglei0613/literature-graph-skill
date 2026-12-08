@@ -1,0 +1,203 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "literature-graph v1.0 graph.json",
+  "type": "object",
+  "required": ["graph_id", "sources", "concepts", "nodes", "edges", "qc", "stats"],
+  "properties": {
+    "graph_id": {"type": "string", "description": "由语料内容与规模决定的稳定 id"},
+    "skill_version": {"type": "string"},
+    "built_at": {"type": "string", "description": "UTC 时间戳"},
+    "corpus_id": {"type": ["string", "null"]},
+    "case_id": {"type": ["string", "null"]},
+    "status": {"enum": ["success", "partial", "refused"]},
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["source_id", "title", "role"],
+        "properties": {
+          "source_id": {"type": "string"},
+          "doi": {"type": ["string", "null"]},
+          "title": {"type": "string"},
+          "authors": {"type": "array", "items": {"type": "string"}},
+          "journal": {"type": ["string", "null"]},
+          "year": {"type": ["string", "null"]},
+          "article_type": {"type": "string", "description": "research-article / review-article / unknown"},
+          "license": {"type": ["string", "null"]},
+          "source_sha256": {"type": ["string", "null"]},
+          "role": {"enum": ["primary", "secondary"]},
+          "paragraph_count": {"type": "integer"}
+        }
+      }
+    },
+    "concepts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["concept_id", "type", "canonical_name", "aliases", "sources"],
+        "properties": {
+          "concept_id": {"type": "string", "pattern": "^c-"},
+          "type": {"enum": ["researcher", "material", "method", "task", "metric", "conclusion"]},
+          "canonical_name": {"type": "string"},
+          "norm": {"type": "string"},
+          "aliases": {"type": "array", "items": {"type": "string"}},
+          "sources": {"type": "array", "items": {"type": "string"}},
+          "mention_count": {"type": "integer"},
+          "align_status": {"enum": ["single_source", "merged"]},
+          "variants": {"type": "object", "description": "表面写法 → 出现次数"}
+        }
+      }
+    },
+    "nodes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["node_id", "type", "label", "source_id", "evidence"],
+        "properties": {
+          "node_id": {"type": "string", "pattern": "^n-"},
+          "concept_id": {"type": ["string", "null"]},
+          "type": {"enum": ["researcher", "material", "method", "task", "metric", "conclusion"]},
+          "label": {"type": "string"},
+          "source_id": {"type": "string"},
+          "paragraph_id": {"type": ["string", "null"]},
+          "section": {"type": ["string", "null"]},
+          "attributes": {
+            "type": "object",
+            "properties": {
+              "surfaces": {"type": "array", "items": {"type": "string"}},
+              "values": {"type": "array", "items": {"type": "object"}},
+              "polarity": {"enum": ["positive", "negative"]},
+              "role": {"type": "string"}
+            }
+          },
+          "evidence": {"type": "array", "items": {"$ref": "#/definitions/evidence"}}
+        }
+      }
+    },
+    "edges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["edge_id", "type", "subject", "object", "direction", "evidence"],
+        "properties": {
+          "edge_id": {"type": "string", "pattern": "^e-"},
+          "type": {
+            "enum": ["uses", "applied_to", "measures", "improves", "reduces", "outperforms",
+                     "compares_with", "has_value", "part_of", "reports", "supports",
+                     "contradicts", "instance_of", "aligned_with", "distinct_from"]
+          },
+          "subject": {"type": "string"},
+          "object": {"type": "string"},
+          "direction": {"type": "string"},
+          "symmetric": {"type": "boolean"},
+          "attributes": {"type": "object"},
+          "conditions": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "kind": {"enum": ["ph", "concentration", "percent", "time", "temperature",
+                                  "setting", "model", "dose"]},
+                "value": {"type": "string"}
+              }
+            }
+          },
+          "assertion": {
+            "type": "object",
+            "required": ["attribution", "strength", "basis"],
+            "properties": {
+              "owner": {"type": "string"},
+              "attribution": {"enum": ["author_own", "author_synthesis", "reported", "structural"]},
+              "basis": {"type": "string"},
+              "hedged": {"type": "boolean"},
+              "strength": {"type": "number", "minimum": 0, "maximum": 1}
+            }
+          },
+          "cue": {"type": "string"},
+          "source_id": {"type": ["string", "null"]},
+          "paragraph_id": {"type": ["string", "null"]},
+          "evidence": {"type": "array", "items": {"$ref": "#/definitions/evidence"}}
+        }
+      }
+    },
+    "merges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["decision", "rule", "rationale"],
+        "properties": {
+          "decision": {"enum": ["merged", "distinct", "candidate"]},
+          "rule": {"type": "string"},
+          "rationale": {"type": "string"},
+          "concept_id": {"type": "string"},
+          "pair": {"type": "array", "items": {"type": "string"}},
+          "surfaces": {"type": "array", "items": {"type": "string"}},
+          "sources": {"type": "array", "items": {"type": "string"}},
+          "types": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    },
+    "undetermined": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "kind": {"type": "string"},
+          "reason": {"type": "string"},
+          "cue": {"type": "string"},
+          "sentence": {"type": "string"},
+          "source_id": {"type": "string"},
+          "paragraph_id": {"type": "string"}
+        }
+      }
+    },
+    "qc": {
+      "type": "object",
+      "required": ["passed", "failure_count", "failures"],
+      "properties": {
+        "passed": {"type": "boolean"},
+        "failure_count": {"type": "integer"},
+        "warning_count": {"type": "integer"},
+        "failures": {"type": "array", "items": {"type": "object"}},
+        "warnings": {"type": "array", "items": {"type": "object"}}
+      }
+    },
+    "change_records": {
+      "type": "object",
+      "properties": {
+        "mode": {"enum": ["first_build", "incremental"]},
+        "kept": {"type": "integer"},
+        "added": {"type": "integer"},
+        "removed": {"type": "integer"},
+        "new_edges": {"type": "integer"},
+        "id_reuse": {"type": "string"}
+      }
+    },
+    "stats": {"type": "object"}
+  },
+  "definitions": {
+    "evidence": {
+      "type": "object",
+      "required": ["source_id", "quote", "locator"],
+      "properties": {
+        "source_id": {"type": "string"},
+        "paragraph_id": {"type": ["string", "null"]},
+        "char_start": {"type": ["integer", "null"]},
+        "char_end": {"type": ["integer", "null"]},
+        "quote": {"type": "string"},
+        "locator": {
+          "type": "object",
+          "required": ["kind"],
+          "properties": {
+            "kind": {"enum": ["text", "metadata"]},
+            "section": {"type": ["string", "null"]},
+            "jats_paragraph_id": {"type": ["string", "null"]},
+            "paragraph_id_origin": {"enum": ["source", "generated"]},
+            "sentence_index": {"type": "integer"},
+            "field": {"type": "string"}
+          }
+        }
+      }
+    }
+  }
+}

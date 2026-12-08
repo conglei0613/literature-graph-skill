@@ -1,0 +1,120 @@
+graph LR
+  N1["LNPs<br/><i>material</i>"]
+  N2["overall transfection potency<br/><i>metric</i>"]
+  N1 -->|improves| N2
+  N3["formulation<br/><i>method</i>"]
+  N4["transfection properties<br/><i>metric</i>"]
+  N3 -->|improves| N4
+  N5["empty LNP<br/><i>material</i>"]
+  N6["transfection potency<br/><i>metric</i>"]
+  N5 -->|reduces| N6
+  N5 -->|improves| N6
+  N7["norMC3<br/><i>material</i>"]
+  N1 -->|uses| N7
+  N8["Lipid<br/><i>material</i>"]
+  N9["NaOAc<br/><i>material</i>"]
+  N8 -->|uses| N9
+  N7 -->|part_of| N1
+  N10["DSPC<br/><i>material</i>"]
+  N10 -->|part_of| N1
+  N11["cholesterol<br/><i>material</i>"]
+  N11 -->|part_of| N1
+  N12["PEG‐DMG<br/><i>material</i>"]
+  N12 -->|part_of| N1
+  N13["eLNP<br/><i>material</i>"]
+  N14["cLNP<br/><i>material</i>"]
+  N13 -->|compares_with| N14
+  N15["imaging<br/><i>method</i>"]
+  N16["unloaded LNP<br/><i>material</i>"]
+  N15 -->|compares_with| N16
+  N17["loading<br/><i>metric</i>"]
+  N14 -->|has_value| N17
+  N13 -->|has_value| N17
+  N18["mRNA<br/><i>material</i>"]
+  N18 -->|part_of| N14
+  N1 -->|part_of| N14
+  N13 -->|part_of| N14
+  N19["eLNP mRNA formulation<br/><i>method</i>"]
+  N20["size<br/><i>metric</i>"]
+  N19 -->|improves| N20
+  N21["DLS<br/><i>method</i>"]
+  N21 -->|measures| N20
+  N22["employing ionizable cationic lip<br/><i>material</i>"]
+  N23["citrate‐coated gold nanoparticle<br/><i>material</i>"]
+  N22 -->|uses| N23
+  N24["two‐step buffer exchange<br/><i>method</i>"]
+  N25["one‐step buffer exchange<br/><i>method</i>"]
+  N24 -->|compares_with| N25
+  N26["particle size<br/><i>metric</i>"]
+  N24 -->|has_value| N26
+  N27["EtOH buffer<br/><i>material</i>"]
+  N27 -->|compares_with| N14
+  N28["proprietary ionizable lipid<br/><i>material</i>"]
+  N29["platelets<br/><i>material</i>"]
+  N28 -->|part_of| N29
+  N30["proprietary ionizable lipid NTX‐<br/><i>material</i>"]
+  N30 -->|part_of| N29
+  N31["NTX‐001<br/><i>material</i>"]
+  N31 -->|part_of| N1
+  N32["POPC<br/><i>material</i>"]
+  N32 -->|part_of| N1
+  N13 -->|compares_with| N25
+  N29 -->|outperforms| N14
+  N33["different ionizable cationic lip<br/><i>material</i>"]
+  N33 -->|part_of| N13
+  N13 -->|outperforms| N14
+  N34["EtOH<br/><i>material</i>"]
+  N35["content display greater mRNA loa<br/><i>metric</i>"]
+  N34 -->|improves| N35
+  N34 -->|has_value| N35
+  N36["diameter<br/><i>metric</i>"]
+  N5 -->|reduces| N36
+  N5 -->|improves| N36
+  N37["LNP diameter<br/><i>metric</i>"]
+  N14 -->|has_value| N37
+  N14 -->|compares_with| N13
+  N38["mRNA‐cationic vesicle<br/><i>material</i>"]
+  N39["copy number per LNP<br/><i>metric</i>"]
+  N38 -->|improves| N39
+  N1 -->|uses| N18
+  N40["transfection<br/><i>task</i>"]
+  N40 -->|applied_to| N18
+  N18 -->|part_of| N1
+  N41["ionizable lipids<br/><i>material</i>"]
+  N41 -->|part_of| N1
+  N41 -->|part_of| N18
+  N1 -->|part_of| N18
+  N34 -->|outperforms| N1
+  N42["EtOH exhibit improved transfecti<br/><i>metric</i>"]
+  N1 -->|has_value| N42
+  N43["mRNA loading<br/><i>metric</i>"]
+  N43 -->|improves| N4
+  N44["containing mRNA<br/><i>material</i>"]
+  N45["aqueous buffer<br/><i>material</i>"]
+  N44 -->|part_of| N45
+  N46["total lipids<br/><i>material</i>"]
+  N46 -->|uses| N11
+  N47["dynamic light scattering<br/><i>method</i>"]
+  N47 -->|measures| N26
+  N15 -->|has_value| N36
+  N15 -->|has_value| N36
+  N48["Pierce BCA Protein<br/><i>material</i>"]
+  N49["quantify total protein<br/><i>material</i>"]
+  N48 -->|uses| N49
+  N50["random-sequence libraries propos<br/><i>material</i>"]
+  N51["stability<br/><i>metric</i>"]
+  N50 -->|improves| N51
+  N52["saRNA<br/><i>material</i>"]
+  N53["conventional mRNA vaccine<br/><i>material</i>"]
+  N52 -->|compares_with| N53
+  N54["RNA size<br/><i>metric</i>"]
+  N52 -->|reduces| N54
+  N52 -->|improves| N54
+  N55["the surface spike (S) glycoprote<br/><i>conclusion</i>"]
+  N56["viral protein generated protecti<br/><i>conclusion</i>"]
+  N55 -->|contradicts| N56
+  N57["ionisable lipids<br/><i>material</i>"]
+  N58["LNPs<br/><i>material</i>"]
+  N57 -->|part_of| N58
+  N59["usually DSPC<br/><i>material</i>"]
+  N59 -->|part_of| N58

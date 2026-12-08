@@ -1,0 +1,439 @@
+{
+  "source_id": "PMC13808064",
+  "doi": "10.3390/vaccines14110998",
+  "title": "Lipid Nanoparticle–mRNA Vaccines for Infectious Diseases: Making a Potent Platform Predictable",
+  "authors": [
+    "Yunwang Zhao",
+    "Hongxian Cheng",
+    "Shiyi Zhou",
+    "Lei He",
+    "Chenlin Xiu",
+    "Baihai Huang",
+    "Xiongxiong Lu",
+    "Mariusz Skwarczynski"
+  ],
+  "journal": "Vaccines",
+  "year": "2026",
+  "article_type": "review-article",
+  "license": "Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license.",
+  "license_type": null,
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "role": "secondary",
+  "source_sha256": "8ba70a2f6f8ae05398159ed1ac5bfe43144e44598a435f46d672aed8964d3a9b",
+  "paragraphs": [
+    {
+      "paragraph_id": "p0001",
+      "id_origin": "generated",
+      "section": "1. Introduction",
+      "text": "Infectious diseases remain a leading cause of death worldwide, and the past two decades have produced a succession of pathogens with pandemic potential, from severe acute respiratory syndrome coronavirus 1 (SARS-CoV-1) in 2002–2003 to pandemic influenza A (H1N1) in 2009, Middle East respiratory syndrome coronavirus (MERS-CoV), Ebola virus, Zika virus in 2015–2016 and SARS-CoV-2 from 2019 onwards [1]. Conventional platforms (live-attenuated, inactivated, protein subunit and viral vector vaccines) typically require five to fifteen years from pathogen identification to licensure, a timescale incompatible with pandemic response [2]. The COVID-19 pandemic showed that mRNA formulated in lipid nanoparticles (LNPs) could compress that timeline to under twelve months: the first candidate entered phase 1 in March 2020 and emergency use authorisation followed in December 2020 [3,4]."
+    },
+    {
+      "paragraph_id": "p0002",
+      "id_origin": "generated",
+      "section": "1. Introduction",
+      "text": "The concept is older than the pandemic. Cationic-liposome-mediated RNA transfection and direct intramuscular injection of naked mRNA were shown to drive protein expression in vivo in 1989–1990 [5,6], and mRNA encoding model viral and tumour antigens elicited cytotoxic T lymphocyte and antibody responses soon afterwards [7,8]. Clinical translation nevertheless stalled for two decades, because unmodified mRNA was unstable and potently immunostimulatory, so that antigen expression was low and variable [9]. Two advances resolved this. Incorporation of naturally occurring modified nucleosides, particularly pseudouridine and N1-methylpseudouridine (m1Ψ), suppressed innate sensing while increasing translation [10], and chromatographic or enzymatic removal of double-stranded RNA (dsRNA) by-products of in vitro transcription removed a second, potent trigger of innate activation [11,12]. In parallel, ionisable lipids designed for small interfering RNA (siRNA) therapeutics were re-engineered for the much larger mRNA cargo [13,14,15], and the resulting toolkit produced BNT162b2 and mRNA-1273 within a year of the SARS-CoV-2 sequence being released [16,17]."
+    },
+    {
+      "paragraph_id": "p0003",
+      "id_origin": "generated",
+      "section": "1. Introduction",
+      "text": "The platform has since diversified across both payload formats and clinical indications. In November 2023, the self-amplifying mRNA (saRNA) vaccine KOSTAIVE (ARCT-154) was approved in Japan for COVID-19 (followed by European Union marketing authorisation), establishing clinical proof of concept for replicating RNA vectors [18]. mRESVIA (mRNA-1345), encoding a prefusion-stabilised respiratory syncytial virus (RSV) F glycoprotein, was approved in May 2024 as the first mRNA vaccine licensed for a disease other than COVID-19 [19], and in August 2026 the US Food and Drug Administration (FDA) approved mFlusiva (mRNA-1010) for seasonal influenza in adults following positive phase 3 efficacy trials [20,21]. Phase 3 programmes now cover pandemic avian influenza (H5N1), combined influenza–COVID-19 vaccination and norovirus, while the pivotal phase 3 CMVictory trial of the hexavalent cytomegalovirus (CMV) candidate mRNA-1647 recently completed readout, and phase 1 and 2 programmes target HIV, Epstein–Barr virus, herpes simplex virus, varicella-zoster virus, Nipah virus, chikungunya and Lyme disease [22]. Beyond infectious diseases, the personalised neoantigen mRNA vaccine intismeran autogene (mRNA-4157) combined with pembrolizumab met its primary phase 3 recurrence-free survival endpoint in resected high-risk melanoma in 2026, further validating the platform’s capacity to elicit durable human T cell immunity [23]. The literature has followed: PubMed-indexed records on mRNA vaccines and LNPs rose from essentially none before 2015 to 389 in 2025 (Figure 1). Table 1 summarises the products licensed or authorised to date, together with the efficacy estimates that supported each approval."
+    },
+    {
+      "paragraph_id": "p0004",
+      "id_origin": "generated",
+      "section": "1. Introduction",
+      "text": "This review is organised around a single argument. In 2020, the open question was whether mRNA could be delivered at all; by 2026, it is whether delivery can be made predictable. Three interfaces govern that predictability, and they are currently engineered by different communities using different readouts. The lipid–RNA interface is the most mature: apparent pKa, lipid molar ratio and mixing conditions map onto particle size, encapsulation and internal structure with reasonable reliability. The particle–cell interface is empirical: endosomal escape efficiency is measured retrospectively, if at all, and tropism is directed by library screening rather than by design. The particle–immune interface is the least developed: the same innate activation that supplies intrinsic adjuvanticity drives reactogenicity, and no metric yet predicts where a given formulation will sit on that continuum. Section 2, Section 3 and Section 4 summarise what is known about each interface, Section 5, Section 6 and Section 7 review the clinical record and the constraints that surround it, Section 8 sets out the measurements that would make the platform designable, and Section 9 concludes the paper. Figure 2 places the developments described above in a four-era timeline."
+    },
+    {
+      "paragraph_id": "p0005",
+      "id_origin": "generated",
+      "section": "2. Designing the mRNA Payload / 2.1. Sequence Architecture",
+      "text": "A vaccine mRNA has five engineered elements: a 5′ cap, a 5′ untranslated region (UTR), the open reading frame, a 3′ UTR and a poly(A) tail [28]. Each is now optimised largely independently. The cap recruits eukaryotic initiation factor 4E and protects the 5′ end from exonucleolytic decay; co-transcriptional capping with cap-1 analogues gives high capping efficiency and avoids the uncapped species that RIG-I recognises as foreign [29]. UTRs set translation efficiency and half-life, and synthetic UTRs selected from cellular libraries outperform the globin-derived sequences used in the first clinical candidates, partly by reducing secondary structure near the initiation codon [29]. Codon choice is a further lever: codon optimality (the match between codon usage and the cellular tRNA pool) rather than GC content per se determines mRNA half-life, and synonymous recoding can change expression several-fold without altering the protein [30,31]."
+    },
+    {
+      "paragraph_id": "p0006",
+      "id_origin": "generated",
+      "section": "2. Designing the mRNA Payload / 2.1. Sequence Architecture",
+      "text": "Because these elements interact, combinatorial optimisation of 5′ UTR, coding sequence and 3′ UTR together yields larger gains than sequential optimisation of each, and the design space is now large enough that computational search outperforms intuition [32]. Machine learning has turned this into a generative problem: models trained on random-sequence libraries propose mRNA sequences with improved translational capacity and stability and can be conditioned on cell type or manufacturing constraints [33]. The practical significance is speed. When an antigen must be swapped within weeks, an algorithm that predicts a high-expressing construct from sequence alone removes a round of empirical screening, which is why sequence design has become the part of the platform that iterates fastest."
+    },
+    {
+      "paragraph_id": "p0007",
+      "id_origin": "generated",
+      "section": "2. Designing the mRNA Payload / 2.1. Sequence Architecture",
+      "text": "The poly(A) tail is the least discussed element and the one most easily degraded during manufacture. Its length and homogeneity set both stability and translation, and a short or heterogeneous tail shortens functional half-life in a way that standard integrity assays do not report. Segmented and structured tails are now used to control that decay, and the same logic, namely that secondary structure near the termini governs functional lifetime, has been extended to the coding region, where synonymous recoding can be used deliberately to tune mRNA structure rather than codon usage [31,32]."
+    },
+    {
+      "paragraph_id": "p0008",
+      "id_origin": "generated",
+      "section": "2. Designing the mRNA Payload / 2.2. Nucleoside Modification and Purity",
+      "text": "Unmodified in vitro-transcribed mRNA activates TLR3, TLR7 and TLR8 and the cytosolic sensors RIG-I and MDA5, triggering type I interferon that shuts down translation and can abort expression [9]. Substituting pseudouridine, and more effectively m1Ψ, suppresses this activation while increasing ribosome density and protein output [10,34]. Both licensed COVID-19 vaccines use m1Ψ, and the modification is now a default rather than a choice. Residual dsRNA is the second contaminant of consequence: it is a potent innate agonist at trace levels, and its removal by high-performance liquid chromatography, cellulose purification or RNase III digestion measurably improves expression and tolerability, which is why quantitative measurement of residual dsRNA in the mRNA drug substance is mandated as a critical release attribute and a primary predictor of innate reactogenicity rather than a mere process detail [11,12]."
+    },
+    {
+      "paragraph_id": "p0009",
+      "id_origin": "generated",
+      "section": "2. Designing the mRNA Payload / 2.2. Nucleoside Modification and Purity",
+      "text": "The counter-example is instructive. CureVac’s unmodified mRNA vaccine CVnCoV achieved 48% efficacy against COVID-19 in a phase 2b/3 trial, widely attributed to the lower expression and higher innate activation of unmodified mRNA, although dose, antigen and formulation differed as well. The lesson is not that modification is obligatory but that payload chemistry sets the innate set-point, and that the set-point cannot be chosen independently of the formulation. This is the first point at which the three interfaces become coupled, and it recurs throughout this review: a change made to improve one property almost always moves the other two."
+    },
+    {
+      "paragraph_id": "p0010",
+      "id_origin": "generated",
+      "section": "2. Designing the mRNA Payload / 2.3. Alternative Formats",
+      "text": "Two formats trade payload complexity for dose or durability. Self-amplifying RNA (saRNA) retains the alphavirus non-structural replicase genes, so that a small input is amplified intracellularly; in head-to-head animal studies, it gave protection equivalent to conventional mRNA at doses one to two orders of magnitude lower [35,36], and it has now achieved regulatory licensure with the approval of KOSTAIVE (ARCT-154, zapomeran) against COVID-19 in Japan and the European Union, where a 5 µg saRNA dose elicited higher and more durable neutralising antibody responses than a 30 µg dose of the conventional mRNA vaccine BNT162b2 alongside additional candidates in clinical testing [18,37,38]. The trade-offs are a much larger RNA (typically 9–10 kb, compared with 2–4 kb for conventional mRNA), which constrains encapsulation and manufacturing yield, and replicon-derived dsRNA intermediates that engage innate sensors and can limit expression. Trans-amplifying designs split the replicon across two molecules to reduce the size of each component, at the cost of a more complex formulation."
+    },
+    {
+      "paragraph_id": "p0011",
+      "id_origin": "generated",
+      "section": "2. Designing the mRNA Payload / 2.3. Alternative Formats",
+      "text": "Circular RNA closes covalently on itself, resisting exonucleases and permitting cap-independent translation from an internal ribosome entry site [39]. LNP-encapsulated circRNA vaccines encoding SARS-CoV-2 spike elicited durable neutralising antibody responses and protected non-human primates, with better thermostability than linear mRNA [40]. Manufacturing and purification remain the obstacles, and clinical data are still limited, but the format illustrates a general principle: format choice moves the difficulty rather than removing it. saRNA reduces the dose and raises the RNA size; circRNA improves stability and raises the purification burden; neither changes the fact that the particle must still be manufactured, stabilised and delivered."
+    },
+    {
+      "paragraph_id": "p0012",
+      "id_origin": "generated",
+      "section": "2. Designing the mRNA Payload / 2.4. Immunogen Design",
+      "text": "Before sequence optimisation or LNP formulation can begin, the foundational design decision is selecting which pathogen protein—and in which conformational state—to encode onto the mRNA payload. The sub-year development of the first COVID-19 mRNA vaccines was only possible because nearly two decades of pre-pandemic research on SARS-CoV-1 and MERS-CoV had already established which viral protein generated protective neutralising antibodies [1,41,42]. Specifically, prior coronavirus vaccinology demonstrated that the surface spike (S) glycoprotein, and particularly its receptor-binding domain (RBD) and N-terminal domain, is the principal target of potent neutralising antibodies, whereas immunisation with internal structural proteins such as nucleocapsid (N) failed to confer neutralising protection and risked vaccine-associated enhanced respiratory disease [1,41]. Equally critical was structural engineering of the encoded antigen: studies on RSV F, MERS-CoV S and SARS-CoV-1 S proved that class I viral fusion proteins spontaneously transition from a metastable prefusion trimer to a stable postfusion conformation that displays non-neutralising decoy epitopes [19,41]. The COVID-19 vaccines were therefore as much a triumph of structural antigen selection as of RNA chemistry. The SARS-CoV-2 spike was locked in its prefusion conformation by two consecutive proline substitutions (S-2P) in the central helix, a strategy directly adapted from MERS-CoV and RSV F [41,42]. Prefusion stabilisation preserves the receptor-binding domain and quaternary apex epitopes in the geometry that elicits the most potent neutralising antibodies, and it was adopted in both licensed COVID-19 mRNA vaccines and in mRESVIA, which encodes the DS-Cav1-stabilised RSV F [19]. Where prior antigen biology is less settled, vaccine development is correspondingly slower: for complex herpesviruses such as CMV, protection requires simultaneous targeting of multiple entry pathways—combining the gB fusogen with the pentameric gH/gL/UL128/UL130/UL131 epithelial-entry complex—which requires co-formulating six distinct mRNA species in a single LNP [27]. Breadth is the next objective. A 20-haemagglutinin mRNA cocktail protected against matched and mismatched influenza strains, chimeric spike immunogens elicited pan-sarbecovirus protection in mice, and germline-targeting immunogens are being advanced as mRNA to induce HIV broadly neutralising antibody precursors [43,44]. In each case, the choice and structural engineering of the immunogen, at least as much as the delivery system, is the rate-limiting design problem, which is why the field increasingly treats mRNA as a rapid manufacturing format for antigens that structural and viral immunologists have already solved."
+    },
+    {
+      "paragraph_id": "p0013",
+      "id_origin": "generated",
+      "section": "3. The Lipid Nanoparticle / 3.1. Composition and Internal Structure",
+      "text": "LNPs contain four lipid species: an ionisable lipid, a zwitterionic phospholipid (usually DSPC), cholesterol and a PEG-lipid [45]. The ionisable lipid is the functional core: it complexes the anionic mRNA during formulation, drives endosomal escape after uptake, and is the principal determinant of potency and tolerability [13,46]. DSPC provides bilayer integrity, cholesterol modulates membrane fluidity and stability, and the PEG-lipid sets particle size and shields the surface, with its desorption rate influencing pharmacokinetics [47]. Clinical formulations converge on similar molar ratios, with 46–50% ionisable lipid, 9–10% phospholipid, 38–43% cholesterol and 1.5–2.5% PEG-lipid (Table 2). The convergence is not accidental: the ratio is set by the need for a charge-neutral core at physiological pH and a PEG density low enough to permit cell association."
+    },
+    {
+      "paragraph_id": "p0014",
+      "id_origin": "generated",
+      "section": "3. The Lipid Nanoparticle / 3.1. Composition and Internal Structure",
+      "text": "The internal architecture is not that of a simple liposome. Cryo-electron microscopy and small-angle X-ray scattering show an electron-dense core of mRNA–ionisable lipid complexes with inverted micellar and lamellar features, surrounded by a lipid envelope decorated with PEG (Figure 3a) [17,48,49]. The balance between a solid core and a more hydrated lamellar interior depends on the drug-to-lipid ratio, pH and mixing, and correlates with transfection potency, a relationship that is reproducible enough to be used as a formulation readout [50]. Recent work has made the structure quantitative, resolving pH-dependent reorganisation of the core during formulation and during endosomal acidification, and linking biophysical parameters to expression [51,52]. Approved particles are 60–100 nm with encapsulation above 90% [16]."
+    },
+    {
+      "paragraph_id": "p0015",
+      "id_origin": "generated",
+      "section": "3. The Lipid Nanoparticle / 3.1. Composition and Internal Structure",
+      "text": "The convergence of composition across companies is itself informative. Ratios that differ by a few per cent behave similarly, whereas the identity of the ionisable lipid changes potency by an order of magnitude, which suggests that the molar ratio is a permissive parameter and the lipid is the determinant one. Formulation development has accordingly shifted from ratio optimisation to lipid discovery, and the screening burden has moved with it."
+    },
+    {
+      "paragraph_id": "p0016",
+      "id_origin": "generated",
+      "section": "3. The Lipid Nanoparticle / 3.2. Ionisable Lipid Chemistry",
+      "text": "The design rule that made the field possible is a pKa window. An ionisable lipid must be neutral at pH 7.4, to avoid nonspecific membrane damage and rapid clearance, and protonated in the endosomal lumen, where it destabilises the bilayer. Titration of a series of amino lipids showed that an apparent pKa between about 6.2 and 6.5 maximises hepatic delivery [14], and the licensed lipids sit in a slightly wider window of 6.1–6.7 (Figure 3b and Table 2). The rule is robust but incomplete: pKa predicts the charge state, not the efficiency with which a given lipid disrupts a given membrane, and lipids with matched pKa can differ by an order of magnitude in potency [46]. The gap between the two is the clearest example of a design rule that is quantitative at the first step and empirical at the second."
+    },
+    {
+      "paragraph_id": "p0017",
+      "id_origin": "generated",
+      "section": "3. The Lipid Nanoparticle / 3.2. Ionisable Lipid Chemistry",
+      "text": "It is worth being explicit about what a design rule for this interface would look like, because the field uses the phrase loosely. A rule would take lipid structure and formulation parameters as inputs, predict an apparent pKa and a core morphology, and from those predict encapsulation, size and the fraction of mRNA released in a target cell. Only the first two steps are currently quantitative. The third is where pKa is substituted for mechanism, and where a lipid that titrates correctly but disrupts membranes poorly is predicted to work and does not."
+    },
+    {
+      "paragraph_id": "p0018",
+      "id_origin": "generated",
+      "section": "3. The Lipid Nanoparticle / 3.2. Ionisable Lipid Chemistry",
+      "text": "Two structural levers explain much of that residual variation. The first is tail architecture: branched, unsaturated and ester-containing tails tune the cone shape of the molecule and its metabolism, and ester linkers introduce hydrolytic clearance that reduces cumulative exposure and toxicity [53]. The second is head-group chemistry. A systematic comparison showed that amine head groups are themselves sensed, binding TLR4 and CD1d and driving innate responses independently of the RNA cargo [54]. This is a direct link between the lipid–RNA and particle–immune interfaces, and it means that changing the lipid to improve delivery also changes the immunological set-point. Recent series exploit both levers (degradable cyclic amino alcohols that combine potency with rapid clearance, and glutarimide-derived lipids designed for an improved safety and immunogenicity balance [55,56]), while computational screening explores the space more efficiently than rational design [57,58]. The limitation is the objective function: potency in a mouse remains a poor proxy for the human trade-off between titre and reactogenicity."
+    },
+    {
+      "paragraph_id": "p0019",
+      "id_origin": "generated",
+      "section": "3. The Lipid Nanoparticle / 3.3. Manufacture and Quality Attributes",
+      "text": "Manufacturing is a sequence of well-defined unit operations: plasmid template preparation, in vitro transcription, purification including dsRNA removal, LNP formation by rapid mixing of an ethanolic lipid stream with an acidic aqueous mRNA stream, tangential-flow filtration and sterile fill-finish [59]. The mixing step is the critical one. Herringbone micromixers and impingement-jet mixers produce uniform particles by controlling the time scale of nucleation and growth, and parallelised devices allowed the scale-up that made billions of doses possible [60] (Figure 3c). Critical quality attributes (CQAs)—including particle size, polydispersity, encapsulation efficiency, residual dsRNA and ethanol, and lipid identity—are now measured in-process as well as at release [59]. Importantly, batch release and regulatory quality control are now far more comprehensive and legally codified than early pandemic descriptions suggest. The European Pharmacopoeia (Ph. Eur.) Commission has adopted three legally binding general texts governing the quality control of mRNA vaccines in the European Union: mRNA vaccines for human use (general text 5.36), mRNA active substances for the production of mRNA vaccines (5.39), and linear DNA templates used as starting materials (5.40) [61]. These mandatory standards extend well beyond particle size, RNA loading and apparent pKa, requiring rigorous release testing across the DNA template (template purity and linearisation completeness), the mRNA drug substance (sequence identity, 5′ capping efficiency, poly(A) tail length and homogeneity, transcript integrity, residual DNA template, residual enzymatic proteins, and quantitative determination of strongly immunogenic dsRNA impurities), and the formulated LNP drug product (individual lipid identity, content and molar ratio, free versus encapsulated mRNA, particle size distribution, surface charge/zeta potential, pH, osmolality, bacterial endotoxins, sterility, and an in vitro cell-based functional bioactivity/expression assay) [61]. Furthermore, a crucial parameter often omitted from conventional CQA lists is the formation of lipid oxidation products (such as peroxides, reactive aldehydes and tertiary amine N-oxides) in raw or formulated lipids [62]. These oxidative degradants not only act as potent pro-inflammatory triggers that irreversibly heighten clinical reactogenicity without altering apparent pKa or hydrodynamic diameter, but also react covalently with mRNA nucleobases to generate mRNA–lipid adducts that stall ribosomal translation [62]. Monitoring lipid oxidation species and covalent RNA–lipid adducts via reversed-phase high-performance liquid chromatography coupled with mass spectrometry (RP-HPLC/LC-MS) is therefore essential as a mandatory CQA for both batch release and stability monitoring."
+    },
+    {
+      "paragraph_id": "p0020",
+      "id_origin": "generated",
+      "section": "3. The Lipid Nanoparticle / 3.3. Manufacture and Quality Attributes",
+      "text": "Stability remains the least glamorous constraint and one of the most consequential. Liquid formulations require frozen storage, which shaped the geography of the COVID-19 rollout. Lyophilisation, rigid-core lipid compositions and improved excipients have since produced formulations stable at 2–8 °C, and saRNA or circRNA formats offer further gains [63,64,65]. The remaining gap is not scientific but economic: a thermostable formulation adds cost per dose, and that cost is borne where cold chains are weakest, which is the subject of Section 7."
+    },
+    {
+      "paragraph_id": "p0021",
+      "id_origin": "generated",
+      "section": "3. The Lipid Nanoparticle / 3.4. Trafficking and the Escape Ceiling",
+      "text": "After intramuscular injection, LNPs enter cells by several routes (clathrin-mediated endocytosis, macropinocytosis and, for some formulations, scavenger-receptor uptake) and are then sorted from early to late endosomes [66]. For systemically administered particles, apolipoprotein E adsorption redirects them to hepatocytes through the LDL receptor, which explains the liver tropism of the siRNA-generation lipids and much of their potency [15]. Endosomal escape is the rate-limiting step. Quantitative imaging of siRNA delivery put escape at 1–2% of the internalised dose, and for mRNA the accepted range is 1–4% [66,67]."
+    },
+    {
+      "paragraph_id": "p0022",
+      "id_origin": "generated",
+      "section": "3. The Lipid Nanoparticle / 3.4. Trafficking and the Escape Ceiling",
+      "text": "That number is quoted so often that its provenance is rarely examined. It derives from a small number of cell types and formulations, measured at fixed time points, and it does not predict expression in vivo. The absence of a quantitative, cell-resolved map of escape is the largest single measurement gap in the field and the reason the particle–cell interface remains empirical. Two strategies compensate. One changes the destination: selective organ targeting adds a fifth lipid that shifts the protein corona and redirects particles to the lungs or spleen, and ionisable phospholipids achieve organ-selective delivery without a targeting ligand [68]. The other adds a ligand, using antibody or peptide display to reach cell types that are otherwise inaccessible [69]. Both work; neither proceeds from a predictive model of where a particle will go, which is why targeting remains a screening problem rather than a design problem."
+    },
+    {
+      "paragraph_id": "p0023",
+      "id_origin": "generated",
+      "section": "3. The Lipid Nanoparticle / 3.4. Trafficking and the Escape Ceiling",
+      "text": "Two complementary experimental approaches could close the measurement gap. The first uses real-time in situ sensors of endosomal membrane disruption—such as Galectin-8/9-based Förster resonance energy transfer (FRET), fluorescent puncta recruitment or split-luciferase complementation sensors—combined with high-resolution cryo-electron tomography (cryo-ET) and volumetric live-cell imaging, allowing endosomal rupture and tubule-mediated escape to be quantified per cell in real time rather than inferred retrospectively from bulk protein expression [70,71]. The second is orthogonal labelling of the mRNA itself and tracking it through subcellular fractionation, which separates particles that never entered a cell from particles that entered and failed to escape [71]. Neither is yet routine in formulation screening, and neither has been applied systematically across diverse lipid series; that is why the same 1–4% estimate is quoted for formulations that differ by orders of magnitude in potency."
+    },
+    {
+      "paragraph_id": "p0024",
+      "id_origin": "generated",
+      "section": "4. Immune Mechanism / 4.1. Innate Sensing as Intrinsic Adjuvanticity",
+      "text": "An LNP–mRNA vaccine is its own adjuvant. The RNA engages RIG-I, MDA5, PKR and endosomal TLR3, TLR7 and TLR8; the ionisable lipid engages the NLRP3 inflammasome and, through its head group, TLR4 and CD1d; and the combination produces type I interferon together with IL-1, IL-6 and other inflammatory mediators [54,72,73]. The consequence is a paradox that has shaped the field. Type I interferon restricts translation of the delivered mRNA and can abort expression, yet the same signal is required for dendritic-cell maturation, costimulation and the germinal-centre response that produces durable antibody [74]. Adjuvanticity and reactogenicity are therefore not properties of two different components; they are the same property read at different magnitudes (Figure 4d,e)."
+    },
+    {
+      "paragraph_id": "p0025",
+      "id_origin": "generated",
+      "section": "4. Immune Mechanism / 4.1. Innate Sensing as Intrinsic Adjuvanticity",
+      "text": "A second contribution comes from the lipid, and it is easy to overlook because it is not encoded anywhere in the sequence. LNPs containing no RNA still adjuvant a co-administered protein antigen, and ionisable lipids carrying known adjuvant head groups raise the response to encapsidated mRNA above that obtained with the equivalent conventional formulation [74,75]. Part of what is described as the intrinsic adjuvanticity of mRNA vaccines therefore resides in the particle rather than in the payload, which has an immediate consequence: the innate set-point is a property of the formulated product and cannot be inferred from the nucleoside chemistry alone. The two signals also converge intracellularly, since RNA sensing proceeds through RIG-I and MDA5 to MAVS and through endosomal TLRs to MyD88, while the ionisable lipid activates the NLRP3 inflammasome and, for some head groups, TLR4 and CD1d [54,72]. Convergence on a common cytokine output is why altering one component rarely alters one readout."
+    },
+    {
+      "paragraph_id": "p0026",
+      "id_origin": "generated",
+      "section": "4. Immune Mechanism / 4.1. Innate Sensing as Intrinsic Adjuvanticity",
+      "text": "This is why dose-finding for mRNA vaccines is not a conventional exercise. Increasing the dose raises titre through innate activation and raises reactogenicity through the same pathway, and the therapeutic window is narrow. Two engineering responses follow: remove the innate trigger from the payload and add it back deliberately, through adjuvanted lipids or TLR agonists conjugated into the particle [75], or accept the intrinsic signal and tune its magnitude through lipid chemistry and purification [76]. Neither has yet produced a metric that predicts, for a new formulation, where the optimum will lie."
+    },
+    {
+      "paragraph_id": "p0027",
+      "id_origin": "generated",
+      "section": "4. Immune Mechanism / 4.1. Innate Sensing as Intrinsic Adjuvanticity",
+      "text": "The dose dependence makes the paradox quantitative. At low doses, interferon induction is transient and acts mainly as an adjuvant signal; at high doses, it becomes a translational brake, so that the same formulation can be dose-limiting for reasons unrelated to its delivery efficiency. This is one reason why potency rankings obtained at a single dose in mice transfer poorly to primates and to humans: the ranking is a property of the dose as much as of the particle."
+    },
+    {
+      "paragraph_id": "p0028",
+      "id_origin": "generated",
+      "section": "4. Immune Mechanism / 4.1. Innate Sensing as Intrinsic Adjuvanticity",
+      "text": "Species differences make the set-point harder to measure than to describe. Murine TLR8 is not functional, whereas the human receptor responds to RNA degradation products, so the same particle presents a different innate profile in the two species; interferon signalling also differs in amplitude and in the balance of subtypes. Formulations ranked by reactogenicity in mice therefore do not always rank in the same order in primates, and the discrepancy is usually attributed to dose rather than to receptor biology. A set-point metric would have to be defined in a system that reproduces the human receptor repertoire, or calibrated against human data, and no such metric is currently in use [72,76]."
+    },
+    {
+      "paragraph_id": "p0029",
+      "id_origin": "generated",
+      "section": "4. Immune Mechanism / 4.2. Germinal Centres and Durability",
+      "text": "The reason two doses of mRNA vaccine induce high titres is that LNPs deliver antigen to germinal centres unusually efficiently. LNP–mRNA drives sustained antigen presentation, strong T follicular helper (Tfh) cell induction and robust germinal-centre B cell responses in mice and macaques, and germinal centres remain detectable in humans for months after immunisation [77,78]. The output (long-lived plasma cells, memory B cells and affinity-matured antibody) determines both peak titre and the slope of decay [79]."
+    },
+    {
+      "paragraph_id": "p0030",
+      "id_origin": "generated",
+      "section": "4. Immune Mechanism / 4.2. Germinal Centres and Durability",
+      "text": "Antigen availability and anatomical routing, rather than adjuvant strength alone, set the size and duration of that response. Crucially, a substantial fraction of intramuscularly injected LNPs do not remain at the injection site to transfect skeletal myocytes; instead, intact 60–100 nm particles rapidly enter afferent lymphatic vessels and drain directly into the subcapsular sinus (SCS) of the regional lymph node (Figure 4a,c) [77,80]. There, draining LNPs are avidly captured by CD169+ SCS macrophages and lymph-node-resident dendritic cells lining the sinus floor, which translate the mRNA payload and relay intact antigen across the sinus floor to cognate B cells and follicular dendritic cells (FDCs) within B cell follicles, while migratory dendritic cells arriving from the muscle sustain antigen input over subsequent days [77,78,80]. Because particulate antigen and persistent mRNA translation supply FDCs continuously for days to weeks, the germinal-centre reaction is sustained rather than transient [77,78]. The same property explains why dose sparing is possible at all, and why the interval between doses matters more for mRNA vaccines than for most adjuvanted proteins. It also defines the measurement problem, because the output of a germinal centre is a function of its duration, and duration cannot be observed in humans without lymph-node fine-needle aspiration. Durability is consequently predicted from serum titres at six months rather than from the lymphoid process that produces them [79]."
+    },
+    {
+      "paragraph_id": "p0031",
+      "id_origin": "generated",
+      "section": "4. Immune Mechanism / 4.2. Germinal Centres and Durability",
+      "text": "Durability is nonetheless finite. As observed in the context of SARS-CoV-2 vaccination, neutralising titres fall several-fold within six months, and protection against infection wanes faster than protection against severe disease [81,82]. Two mechanisms complicate updating for rapidly evolving respiratory viruses such as SARS-CoV-2. Antigenic drift erodes neutralisation, as the Omicron lineage demonstrated, and the pace of that drift has not slowed [83,84]. Immune imprinting biases responses towards previously seen epitopes, so that boosters with updated antigens elicit a partly mismatched repertoire [85]. Imprinting is not unique to mRNA vaccines, but it is more visible here, because the platform can update antigen so quickly that the immunological lag, rather than the manufacturing lag, becomes limiting."
+    },
+    {
+      "paragraph_id": "p0032",
+      "id_origin": "generated",
+      "section": "4. Immune Mechanism / 4.3. T Cells and Correlates of Protection",
+      "text": "mRNA vaccines induce Th1-biased CD4+ T cells and functional CD8+ T cells, with antigen-specific cells detectable years after vaccination [86,87]. Mechanistically, robust CD8+ T cell priming relies on two complementary pathways that bridge exogenous LNP uptake to cytosolic MHC-I loading (Figure 4b) [80,88]. First, when LNPs are internalised by dendritic cells via clathrin-mediated endocytosis or macropinocytosis, protonation of the ionisable lipid in acidifying endosomes (pH 5.0–6.0) destabilises the endosomal membrane and releases mRNA into the cytosol; endogenous ribosomal translation then generates cytosolic protein that is degraded by the proteasome, transported into the endoplasmic reticulum via the transporter associated with antigen processing (TAP), and loaded onto MHC-I molecules [88]. Second, specialised cross-presenting dendritic cell subsets—specifically conventional type 1 dendritic cells (cDC1s, defined by XCR1 and CLEC9A expression) alongside migratory cDC2s—acquire either intact LNPs or antigen secreted and released from transfected myocytes and transfer exogenous protein from endolysosomal compartments into the cytosol for proteasomal MHC-I cross-presentation [80,88]. The physicochemical properties of the LNP directly govern how efficiently these dendritic cell subsets are engaged: particles below 80–100 nm with neutral-to-slightly negative surface charge drain efficiently through afferent lymphatics to reach lymph-node-resident XCR1+ cDC1s, whereas larger or more cationic particles are retained at the injection site and rely on migratory cDC2s; meanwhile, the cone-forming geometry and endosomal membrane-disruption capacity of the ionisable lipid dictate the fraction of internalised mRNA and protein that escapes into the cytosol before lysosomal degradation [80,88]. T cells are less affected by antigenic drift than neutralising antibodies, which is one reason severe-disease protection is more durable than infection protection. For humoral immunity in the context of SARS-CoV-2 vaccines, the relationship between titre and protection is now quantified well enough to support immunobridging: neutralising titre against the SARS-CoV-2 spike is highly predictive of protection from symptomatic infection, and this relationship has been used to interpret variant-specific and booster data [82,89]. The remaining gap is mucosal immunity. Intramuscular vaccination primes systemic lymphoid organs without imprinting mucosal homing receptors (such as α4β7 integrin or CCR9/CCR10) and consequently produces little respiratory secretory IgA (sIgA) or airway tissue-resident memory T cell response, which limits effects on viral acquisition and transmission, while direct mucosal delivery closes only part of that gap in preclinical models [90,91]. Two fundamental barriers explain why intranasal or inhaled LNP delivery remains difficult to translate [90,91,92]. The first is biophysical: the respiratory epithelium is coated by a viscoelastic mucus blanket composed of densely glycosylated, negatively charged mucin fibres undergoing continuous mucociliary clearance; conventional LNPs are sterically and electrostatically trapped within this mucin mesh and cleared before they can penetrate to underlying epithelial cells and nasal-associated lymphoid tissue (NALT) dendritic cells [90,92]. Overcoming mucin trapping requires re-engineering the LNP corona (for example, using dense low-molecular-weight PEG, zwitterionic polymers or degradable polymeric carriers) while resisting shear-induced destabilisation during aerosolisation [91,92]. The second barrier is toxicological: cationic and ionisable lipids can provoke acute airway and pulmonary inflammation upon inhalation, and intranasally instilled nanoparticles deposited near the olfactory epithelium can undergo retrograde axonal or perineural transport along the olfactory nerve across the cribriform plate into the olfactory bulb, creating a significant risk of olfactory bulb inflammation, microglial activation and central nervous system neurotoxicity [90,92]. Rigorous exclusion of olfactory-bulb biodistribution and neuroinflammation is therefore a mandatory prerequisite for clinical intranasal LNP formulations."
+    },
+    {
+      "paragraph_id": "p0033",
+      "id_origin": "generated",
+      "section": "4. Immune Mechanism / 4.3. T Cells and Correlates of Protection",
+      "text": "Correlates of protection are, however, assay-specific in a way that is often glossed over. The titre–protection relationship established for COVID-19 links one neutralisation assay to one clinical endpoint, and it transfers across vaccines because assay and endpoint were held constant, not because neutralisation captures the whole mechanism [82,89]. Where either changes, the threshold does not transfer: protection against RSV lower-respiratory-tract disease is a different endpoint from symptomatic infection, and protection against congenital CMV infection has no established immunological threshold at all. For pathogens for which antibodies are necessary but insufficient, Fc-mediated effector functions and T cell responses will have to enter the correlate, and neither are measured in a standardised way across trials."
+    },
+    {
+      "paragraph_id": "p0034",
+      "id_origin": "generated",
+      "section": "4. Immune Mechanism / 4.4. Imprinting and the Limits of Antigen Updating",
+      "text": "Updating the antigen is the platform’s advertised advantage, and immunology is where that advantage is weakest. As demonstrated in the context of SARS-CoV-2 vaccination and repeated variant boosters, repeated exposure to related SARS-CoV-2 spike antigens drives the response towards epitopes that were immunodominant at first exposure, so that a booster carrying a matched updated sequence still recruits a partly mismatched repertoire; the same mechanism has shaped the convergent evolution of SARS-CoV-2 escape variants [83,85]. The effect is not unique to mRNA vaccines, but the platform makes it visible, because the constraint moves from manufacturing to immunology: a sequence can be designed in weeks and produced in months, whereas the B cell repertoire that will respond to it was fixed years earlier."
+    },
+    {
+      "paragraph_id": "p0035",
+      "id_origin": "generated",
+      "section": "4. Immune Mechanism / 4.4. Imprinting and the Limits of Antigen Updating",
+      "text": "Two design strategies are being tested against this. The first changes the immunogen rather than the strain, using germline-targeting immunogens and mosaic or computationally designed trimers to engage naive B cells that current antigens do not reach [43,93,94]. The second changes the schedule, spacing exposures so that earlier germinal centres have resolved before the next antigen arrives. Both require something the field has not yet integrated into routine clinical trial design: a quantitative measurement of the pre-vaccination repertoire and of the epitope bias it imposes, taken before the formulation is chosen rather than after the trial has read out. High-throughput phage immunoprecipitation sequencing (PhIP-Seq) and pan-viral serological profiling platforms such as VirScan—which display proteome-wide peptide tiles across the human viral exposome on bacteriophages to map individual antibody repertoires at epitope resolution—offer a direct technological solution to this bottleneck [95,96,97]. Incorporating exposome-wide PhIP-Seq profiling prior to immunisation could quantify baseline cross-reactive antibody footprints and historical imprinting hierarchies across cohorts, enabling rational selection of epitope-resurfaced immunogens and adjuvant set-points tailored to pre-existing immunity [96,97]."
+    },
+    {
+      "paragraph_id": "p0036",
+      "id_origin": "generated",
+      "section": "5. Clinical Translation / 5.1. COVID-19",
+      "text": "The two pivotal trials set the benchmark: 95% efficacy for BNT162b2 and 94.1% for mRNA-1273 against symptomatic COVID-19 [3,4], with high real-world effectiveness in mass-vaccination settings. Protection was lower against Omicron but remained substantial against severe disease, and boosting restored neutralisation against matched variants [26,83], while the subsequent licensure of the saRNA vaccine KOSTAIVE (ARCT-154) in Japan and Europe demonstrated that replicating RNA formats can extend the duration of neutralising antibody persistence at lower RNA doses [18]. The programme also established population-level safety at a scale no other vaccine platform has matched, and it exposed the two signals (reactogenicity and rare myocarditis) that now define the tolerability agenda."
+    },
+    {
+      "paragraph_id": "p0037",
+      "id_origin": "generated",
+      "section": "5. Clinical Translation / 5.1. COVID-19",
+      "text": "The practical legacy is less about efficacy than about logistics. Annual antigen updates are now routine, the interval between sequence release and formulated product has fallen to weeks, and the regulatory pathways for strain changes are established. Those are platform properties, and they are the reason influenza and CMV programmes could be designed before the COVID-19 programmes had finished reporting."
+    },
+    {
+      "paragraph_id": "p0038",
+      "id_origin": "generated",
+      "section": "5. Clinical Translation / 5.1. COVID-19",
+      "text": "A second legacy is regulatory. Once a platform has an approved product, antigen changes can be filed as variations supported by immunogenicity bridging rather than by new efficacy trials, and that pathway, more than the vaccine itself, makes rapid strain updating economically viable. The influenza programme is the first to depend on it, and the CMV programme will test whether bridging also holds for a multivalent antigen."
+    },
+    {
+      "paragraph_id": "p0039",
+      "id_origin": "generated",
+      "section": "5. Clinical Translation / 5.2. Respiratory Syncytial Virus",
+      "text": "mRNA-1345 encodes a prefusion-stabilised RSV F and showed 82.4% efficacy against RSV lower-respiratory-tract disease with two or more symptoms in adults aged 60 years and older [19]. Approval in May 2024 made it the first mRNA vaccine licensed for a non-COVID indication and, more importantly, the first test of the platform against a pathogen for which effective adjuvanted protein vaccines already existed. Immunogenicity of revaccination at 12 months has since been reported, addressing the practical question of annual or biennial schedules [98]. The commercial picture is more contested than the clinical one, because the platform must now compete on durability and cost rather than on speed."
+    },
+    {
+      "paragraph_id": "p0040",
+      "id_origin": "generated",
+      "section": "5. Clinical Translation / 5.3. Influenza and Combination Vaccines",
+      "text": "Influenza is the most informative test case, because the comparator is a well-established, moderately effective vaccine. Phase 3 trials of mRNA-1010 met their immunogenicity endpoints against influenza A and B strains, eliciting humoral responses that differ qualitatively from those induced by adjuvanted or standard-dose inactivated vaccines, and following confirmation of clinical efficacy in adults [20,99,100], the US FDA approved mFlusiva (mRNA-1010) in August 2026 as the first licensed mRNA seasonal influenza vaccine [21]. The strategic appeal is manufacturing: a strain update is a sequence change rather than a reassortment and egg-adaptation cycle, which removes a rate-limiting step in the annual campaign."
+    },
+    {
+      "paragraph_id": "p0041",
+      "id_origin": "generated",
+      "section": "5. Clinical Translation / 5.3. Influenza and Combination Vaccines",
+      "text": "Combination formulations extend the same logic. Vaccines delivering influenza and SARS-CoV-2 antigens in one injection (such as mRNA-1083) have completed phase 1/2 and phase 3 immunogenicity testing, demonstrating non-inferior or superior humoral responses with acceptable reactogenicity at the doses tested [101,102]. If clinical effectiveness holds, the annual respiratory vaccine could become a single multicomponent product, which would simplify both procurement and delivery."
+    },
+    {
+      "paragraph_id": "p0042",
+      "id_origin": "generated",
+      "section": "5. Clinical Translation / 5.4. Cytomegalovirus",
+      "text": "CMV is the hardest target in the current portfolio, because protection requires neutralising antibodies against both the gB fusion protein and the pentameric gH/gL/UL128/UL130/UL131 complex, together with cellular immunity. mRNA-1647 encodes six mRNAs (five forming the pentameric complex and one encoding gB) to cover both arms, and its phase 2 immunogenicity exceeded that of the historic gB/MF59 subunit vaccine, eliciting broader epithelial and fibroblast neutralisation and higher antibody-dependent cellular cytotoxicity [27]. However, topline results from the pivotal phase 3 CMVictory trial (NCT05085366) in seronegative women of childbearing age, reported in late 2025, showed that mRNA-1647 did not meet its primary efficacy endpoint for preventing primary CMV infection (achieving only 6–23% vaccine efficacy across case definitions), leading to discontinuation of the congenital CMV development programme, while phase 2 evaluation continues in haematopoietic stem-cell transplant recipients to suppress viral reactivation. This phase 3 readout is arguably the most instructive immunological data point for the platform since 2020: it demonstrates that generating high systemic neutralising titres against known entry complexes is not by itself sufficient to achieve sterilising mucosal immunity against a latent, immune-evasive herpesvirus, reinforcing the need to pair rational antigen selection with mucosal and Fc-effector correlates of protection."
+    },
+    {
+      "paragraph_id": "p0043",
+      "id_origin": "generated",
+      "section": "5. Clinical Translation / 5.5. HIV and Other Targets",
+      "text": "HIV requires induction of broadly neutralising antibodies, which no vaccine has achieved. The germline-targeting approach instead aims to prime rare B cell precursors, and mRNA–LNP delivery of designed trimers and nanoparticles now elicits precursor responses in preclinical models, non-human primates and phase 1 human trials [44,93,94]. Beyond HIV, the preclinical and early clinical portfolio spans Zika, Ebola, Nipah, chikungunya, Lassa, dengue, malaria and norovirus, and mRNA-encoded monoclonal antibodies provide an alternative route to passive protection [25,103,104]. In parallel, the therapeutic oncology milestone achieved in August 2026 by the personalised neoantigen vaccine intismeran autogene (mRNA-4157/V940, encoding up to 34 patient-specific neoantigens) plus pembrolizumab—which significantly improved recurrence-free and distant metastasis-free survival in a phase 3 trial of resected high-risk melanoma [23]—provides critical cross-validation for infectious-disease targets that depend on potent, durable CD8+ and CD4+ T cell immunity. Table 3 summarises the clinical stage of the current pipeline."
+    },
+    {
+      "paragraph_id": "p0044",
+      "id_origin": "generated",
+      "section": "6. Safety and Tolerability",
+      "text": "The safety database for LNP–mRNA vaccines exceeds that of any previous vaccine platform. Local and systemic reactogenicity is more frequent than after protein or vectored vaccines, is dependent on both dose and dose number, and is consistent with the innate mechanism described above [3,4,73]. It is transient and self-limiting, but it is the main driver of hesitancy in repeated-use settings and the main constraint on dose escalation."
+    },
+    {
+      "paragraph_id": "p0045",
+      "id_origin": "generated",
+      "section": "6. Safety and Tolerability",
+      "text": "Myocarditis and pericarditis are the signal that matters clinically. Cases cluster in adolescent and young adult males within days of the second dose, at reported rates of roughly 1–10 per 100,000 vaccinated individuals overall and considerably higher in males aged 12–29 years [105,106]. Population-based analyses confirm the association while showing that the absolute risk is low and that SARS-CoV-2 infection carries a substantially higher risk of the same events [107,108]. The mechanism is unresolved; proposed contributors include molecular mimicry with cardiac antigens, LNP-driven innate inflammation and sex-hormone-dependent immune regulation. Anaphylaxis is rarer still, of the order of 2.5–5 per million doses, and is attributed mainly to the PEG-lipid rather than to the mRNA [109,110]."
+    },
+    {
+      "paragraph_id": "p0046",
+      "id_origin": "generated",
+      "section": "6. Safety and Tolerability",
+      "text": "Three implications follow. First, the myocarditis signal argues for dose and schedule optimisation rather than platform abandonment, and for formulation changes that lower the innate set-point without lowering the germinal-centre response, which is precisely the trade-off the particle–immune interface governs. Second, by late 2026, anti-PEG immunity is no longer viewed merely as a latent concern but is widely recognised across the field as one of the primary limiting factors of the LNP platform for repeated boosting and multi-vaccine regimens [110,111,112]. Clinical studies have demonstrated that mRNA–LNP vaccination (particularly with mRNA-1273) markedly boosts pre-existing and de novo anti-PEG IgM and IgG titres in humans [111]. Upon subsequent administrations, circulating anti-PEG IgM antibodies bind to the PEGylated nanoparticle surface and trigger the accelerated blood clearance (ABC) phenomenon: complement fixation via the classical and lectin pathways deposits C3b/iC3b opsonins onto the LNP corona, driving rapid phagocytic sequestration by hepatic Kupffer cells and splenic macrophages while simultaneously generating anaphylatoxins (C3a and C5a) that can provoke complement-activation-related pseudoallergy (CARPA) and systemic reactogenicity [110,111,112]. Third, pregnancy and immunocompromised populations have been studied enough to support clinical use [113,114] but not enough to define optimal booster schedules. Post-authorisation surveillance remains the only mechanism capable of detecting events below 1 in 100,000, and it should be designed as part of the platform rather than appended to it."
+    },
+    {
+      "paragraph_id": "p0047",
+      "id_origin": "generated",
+      "section": "6. Safety and Tolerability",
+      "text": "Overcoming anti-PEG immunity and the ABC phenomenon has consequently motivated an intensive search for stealth polymer alternatives to PEG-lipids, including polysarcosine (pSar, a non-immunogenic polypeptoid based on endogenous sarcosine), hydrophilic poly(2-oxazoline)s (POx, such as poly(2-ethyl-2-oxazoline) and poly(2-methyl-2-oxazoline)), and zwitterionic or hyperbranched polyglycerol coronas [112,115]. For example, pSar-functionalised LNPs match or exceed the mRNA transfection potency of DMG-PEG2000 formulations while abolishing anti-PEG antibody binding, reducing complement activation and lessening proinflammatory cytokine release upon repeat dosing [115]. Crucially, replacing the hydrophilic corona layer is not a simple one-for-one excipient swap: the chemical identity, chain length, molar density and lipid-anchor desorption kinetics of the stealth polymer directly govern steric hydration, plasma protein adsorption (including apolipoprotein E versus complement and immunoglobulin opsonisation) and receptor-mediated endocytosis, thereby shifting in vivo organ and cellular tropism between muscle, draining lymph nodes, the liver and the spleen [47,112,115]. Designing PEG-free LNPs therefore requires co-optimising the corona polymer alongside the ionisable lipid across all three interfaces."
+    },
+    {
+      "paragraph_id": "p0048",
+      "id_origin": "generated",
+      "section": "6. Safety and Tolerability",
+      "text": "Two structural changes in preclinical and clinical safety evaluation would accelerate that co-optimisation. First, clinical trials should report solicited local and systemic reactogenicity on a standardised numerical scale alongside the exact mRNA dose, lipid-to-RNA ratio and anti-PEG antibody status, so that the innate set-point becomes a quantitatively comparable property across products rather than an isolated trial observation. Second, the field urgently requires a validated preclinical animal model that faithfully reproduces the human adolescent male myocarditis signal; without one, competing mechanistic hypotheses cannot be falsified prior to large clinical trials, and every novel lipid or corona modification carries an unquantified cardiac risk."
+    },
+    {
+      "paragraph_id": "p0049",
+      "id_origin": "generated",
+      "section": "7. Manufacturing, Access and Preparedness",
+      "text": "The manufacturing achievement of 2020–2021 is easy to understate. BNT162b2 alone exceeded 4 billion doses within two years, achieved through process intensification, parallelised micromixing and rapid construction of new facilities [59,60]. The platform’s advantage is that a new antigen requires a sequence change rather than a new cell line, so the same facility can switch product in weeks rather than months [116]. That property is why LNP–mRNA is the central enabling technology of the 100 Days Mission, which aims to deliver a vaccine within 100 days of pathogen identification [117]."
+    },
+    {
+      "paragraph_id": "p0050",
+      "id_origin": "generated",
+      "section": "7. Manufacturing, Access and Preparedness",
+      "text": "Access did not follow scale. Early in the pandemic, more than 80% of doses went to high-income countries, and ultra-cold logistics compounded the disparity [64]. Regional manufacturing, most visibly through the WHO mRNA technology transfer hub in South Africa, is the structural response, and its success depends less on technology transfer than on sustained demand, regulatory capacity and workforce [118]. Thermostable and lyophilised formulations, prefilled devices and simplified release testing are necessary complements [63]. Without them, the platform’s speed benefits the countries that need it least, and the next pandemic would reproduce the same asymmetry."
+    },
+    {
+      "paragraph_id": "p0051",
+      "id_origin": "generated",
+      "section": "7. Manufacturing, Access and Preparedness",
+      "text": "Manufacturing economics are directly coupled to formulation design rather than being a downstream commercial detail. At pandemic scale, the cost of goods per dose for an LNP–mRNA vaccine is driven primarily by raw materials for in vitro transcription (particularly synthetic cap analogues and modified nucleoside triphosphates), GMP synthesis of the ionisable and stealth lipids, and sterile fill-finish and cold-chain distribution. Because the required mass of both mRNA drug substance and lipid excipients scales linearly with the human clinical dose, formulation advances that lower the effective dose without triggering dose-limiting reactogenicity—or that allow storage at 2–8 °C in multi-dose vials—reduce manufacturing cost per dose and expand global production capacity in direct proportion. However, academic formulation screening almost exclusively optimises peak antibody titre in mice rather than minimum effective human dose, thermostability or synthetic simplicity of the lipid, creating a persistent disconnect between laboratory discovery and equitable global access."
+    },
+    {
+      "paragraph_id": "p0052",
+      "id_origin": "generated",
+      "section": "8. The Measurement Gap: From Correlation to Prediction / 8.1. Why Release Specifications Cannot Predict Immunogenicity",
+      "text": "Every licensed LNP–mRNA vaccine is released against a regulatory specification: mRNA integrity above a defined threshold, encapsulation efficiency typically above 90%, a Z-average diameter between 60 and 100 nm, a polydispersity index below 0.2, an apparent pKa in the 6.1–6.7 window, and a defined lipid molar ratio. As codified in the European Pharmacopoeia general texts on mRNA vaccines (5.36, 5.39 and 5.40) [61], mandatory release specifications now also encompass 5′ capping efficiency, poly(A) tail length, quantitative residual dsRNA in the drug substance, lipid-related oxidative impurities and mRNA–lipid covalent adducts measured by LC-MS [62], and in vitro cell-based antigen expression of the formulated drug product. These attributes are necessary conditions for batch-to-batch consistency and safety, and two of them—residual dsRNA in the drug substance and in vitro cell-based bioactivity of the LNP–mRNA drug product—provide direct functional value: dsRNA content sets the baseline innate activation floor [11,12], while cell-based transfection potency in defined target cells serves as a valuable surrogate endpoint for functional batch comparability and for relative ranking of closely related LNP compositions [61]. Even so, release specifications alone are not ab initio in vivo design rules. Two formulations that meet every physicochemical specification can still differ by an order of magnitude in the primate dose required for the same adaptive immune response, as the lipid series that produced the current clinical ionisable lipids demonstrated: apparent pKa and particle size were held nearly constant, while potency in non-human primates moved tenfold [14,46]. Standard release specifications constrain what the product is, not how it traffics across tissues in vivo."
+    },
+    {
+      "paragraph_id": "p0053",
+      "id_origin": "generated",
+      "section": "8. The Measurement Gap: From Correlation to Prediction / 8.1. Why Release Specifications Cannot Predict Immunogenicity",
+      "text": "The gap is therefore not a failure of analytics but a mismatch of objectives. Release testing asks whether a batch is what the label says it is. A design rule asks what a formulation will do in a primate at a given dose. The first question can be answered on the batch; the second requires a model linking structure to intracellular fate to immune output, and no such model exists at the accuracy a design decision requires. Table 4 states the requirement in the form in which it would have to be met: for each interface, the property to be predicted, the metric that defines it, the assay that supplies the metric, the current status of that assay, and the threshold the prediction would have to reach."
+    },
+    {
+      "paragraph_id": "p0054",
+      "id_origin": "generated",
+      "section": "8. The Measurement Gap: From Correlation to Prediction / 8.2. Three Interfaces, One Measurement Stack",
+      "text": "The table is ordered by maturity, and the difference between the blocks is instructive. In the first block, every row is already quantified; what is missing is the mapping from one row to the next, so that a lipid structure and a mixing protocol predict a core morphology and, through it, a stability profile. That mapping is the predictive model of the lipid–RNA interface, and the biophysical tools to build it exist [51,52]. In the second block, the assays exist but are not comparable across studies: while in vitro cell-based expression provides a useful relative surrogate within a homologous series, endosomal escape is typically reported as a bulk fraction for a single immortalised cell line at a fixed time point, and that fraction is then compared across formulations whose in vivo potency differs by two orders of magnitude [66,67,70,71]. In the third block, there is no standardised assay at all, which is why the same mRNA dose can be well tolerated in one product and dose-limiting in another."
+    },
+    {
+      "paragraph_id": "p0055",
+      "id_origin": "generated",
+      "section": "8. The Measurement Gap: From Correlation to Prediction / 8.2. Three Interfaces, One Measurement Stack",
+      "text": "The right-hand column is what turns a characterisation into a design rule, and it is the part of the table most likely to be contested. A threshold such as “predicted within threefold from lipid structure” is a claim about the accuracy that a formulation decision requires, not a statistical target; if a model predicts potency to within tenfold, the screen it was meant to replace is still cheaper. The same logic applies to the third interface, where the required output is deliberately stated as a single dose-normalised scalar. Regulators, purchasers and clinicians compare products rather than mechanisms, and a metric that is not scalar cannot enter that comparison. Whether such a scalar can exist is an open question, but the candidate biology is specific: residual dsRNA sensing, lipid head-group sensing through TLR4 and CD1d, the IL-1 axis, and complement activation by the PEG corona each produce a dose-proportional systemic signal that could be calibrated against human reactogenicity data [54,73,75,110,111]. Figure 5 groups the six engineering responses that these rows imply, and each of them is a candidate intervention on a single row rather than a change of platform."
+    },
+    {
+      "paragraph_id": "p0056",
+      "id_origin": "generated",
+      "section": "8. The Measurement Gap: From Correlation to Prediction / 8.2. Three Interfaces, One Measurement Stack",
+      "text": "Three rows are absent from Table 4 because no candidate metric exists even in principle. The first is batch comparability across manufacturing changes: process transfers and scale changes alter the particle in ways that release specifications do not fully capture, and the clinical consequences are usually discovered in bridging studies rather than predicted [59,60]. The second is the contribution of the device and the injection itself, which sets the local innate environment and is not a property of the formulation. The third is the relationship between the antigen-specific response and the background inflammatory and pre-vaccination repertoire state of the vaccinee, which is large enough to dominate titre variability in older adults and in previously exposed populations [86,87,96]."
+    },
+    {
+      "paragraph_id": "p0057",
+      "id_origin": "generated",
+      "section": "8. The Measurement Gap: From Correlation to Prediction / 8.3. Reference Materials, Reporting Standards and Benchmark Sets",
+      "text": "A design rule is only as good as the data it is fitted to, and the data in this field are not commensurable. Lipid structures are reported under different nomenclatures; apparent pKa is measured by TNS titration at different lipid concentrations and ionic strengths; mixing is described by flow-rate ratios that do not translate between devices; and dose is expressed variously as total mRNA, encapsulated mRNA or total lipids. A model trained on this literature learns the reporting conventions of its sources as much as the underlying biology [57,58]. The minimum requirement is a reporting checklist covering lipid identity and purity, molar ratios, the pKa method, mixing parameters and device, the encapsulation assay, dose basis and species, and the full set of immunological readouts with their assay platforms."
+    },
+    {
+      "paragraph_id": "p0058",
+      "id_origin": "generated",
+      "section": "8. The Measurement Gap: From Correlation to Prediction / 8.3. Reference Materials, Reporting Standards and Benchmark Sets",
+      "text": "Beyond reporting, the field needs a benchmark: a small set of formulations characterised by several laboratories with the same assays, in the way that reference materials standardised the measurement of antibody therapeutics. Such a set would do two things that no single laboratory can. It would separate inter-laboratory variance from formulation variance, which is currently inseparable in the published record, and it would supply the negative data that machine-learning approaches lack: published lipid libraries are biased towards compounds that worked, so a model trained on them learns where the cliff is not. Consortia and funders, rather than individual groups, are the plausible owners of such a resource, and the precedent from structural biology—deposition as a condition of publication—is the mechanism most likely to make it used."
+    },
+    {
+      "paragraph_id": "p0059",
+      "id_origin": "generated",
+      "section": "8. The Measurement Gap: From Correlation to Prediction / 8.4. How the Agenda Could Be Tested",
+      "text": "A programme of this kind is falsifiable in a specific way, and the test is worth stating before the work is done. Assemble a blinded set of formulations, predict from structure and formulation parameters alone their potency in non-human primates, their organ-resolved expression and their reactogenicity at a fixed dose, and commit to the predictions in advance. Agreement within threefold on potency, and the correct ordering of reactogenicity across ten formulations, would establish that the interfaces are coupled tightly enough to design against. Systematic failure would locate the interface at which the coupling is missing, which is the more useful outcome of the two. That no such formulation exists today, and that candidates are still compared by ranking rather than by calculation, is the evidence for the claim advanced here."
+    },
+    {
+      "paragraph_id": "p0060",
+      "id_origin": "generated",
+      "section": "9. Conclusions",
+      "text": "Four developments would change the trajectory. The first is a predictive model of the lipid–RNA interface: a quantitative relationship linking lipid structure, apparent pKa and mixing conditions to internal nanostructure, and nanostructure to stability and potency. The biophysical toolkit to build it now exists, and machine-learning-guided lipid design is beginning to supply structure–activity data at the required scale [52,58]."
+    },
+    {
+      "paragraph_id": "p0061",
+      "id_origin": "generated",
+      "section": "9. Conclusions",
+      "text": "The second is a quantitative, cell-resolved map of endosomal escape and tropism in vivo, enabled by cryo-ET, Galectin-8/9 FRET sensors and standardised cell-based potency assays [70,71]. Without it, targeting remains a screening exercise and the 1–4% escape figure will continue to be quoted without being improved [66,69]. The third is an innate set-point metric: a measurable property of a formulation (integrating residual dsRNA, lipid oxidation impurities and head-group sensing of TLR4 and CD1d alongside anti-PEG corona reactivity) that predicts reactogenicity in humans at a given dose [54,62,75,112]. The fourth is a mucosal formulation engineered to penetrate the respiratory mucin barrier without olfactory-bulb neurotoxicity and tolerable enough for repeated use; without it, the platform will continue to protect primarily against severe disease rather than against mucosal infection [90,92]."
+    },
+    {
+      "paragraph_id": "p0062",
+      "id_origin": "generated",
+      "section": "9. Conclusions",
+      "text": "None of these is a breakthrough of the kind that nucleoside modification represented, and that is the point. LNP–mRNA vaccines have proved that a synthetic, sequence-defined vaccine can be manufactured at global scale and can protect against a novel pathogen within a year. What remains is to convert an empirically optimised system into a designable one, so that the next formulation, and the next pathogen, do not each require a screening campaign. The clinical pipeline (now encompassing more than twenty indications, licensed vaccines across COVID-19 including the saRNA vaccine KOSTAIVE, RSV with mRESVIA, and seasonal influenza with mFlusiva, instructive phase 3 findings in CMV, and phase 3 clinical validation in melanoma) provides both the motivation and the material for that transition."
+    },
+    {
+      "paragraph_id": "p0063",
+      "id_origin": "generated",
+      "section": "Acknowledgments",
+      "text": "The authors acknowledge the institutional support of Ruijin Hospital, Shanghai Jiao Tong University School of Medicine, and of the participating institutions."
+    },
+    {
+      "paragraph_id": "p0064",
+      "id_origin": "generated",
+      "section": "Abbreviations",
+      "text": "ABC, accelerated blood clearance; AUC, area under the curve; cDC1, conventional type 1 dendritic cell; CMV, cytomegalovirus; cryo-EM, cryo-electron microscopy; cryo-ET, cryo-electron tomography; DLS, dynamic light scattering; dsRNA, double-stranded RNA; ED50, median effective dose; FDC, follicular dendritic cell; FRET, Förster resonance energy transfer; IP-RP, ion-pair reversed-phase; ISG, interferon-stimulated gene; LC-MS, liquid chromatography–mass spectrometry; LNP, lipid nanoparticle; m1Ψ, N1-methylpseudouridine; MHC, major histocompatibility complex; mRNA, messenger RNA; PDI, polydispersity index; PEG, polyethylene glycol; Ph. Eur., European Pharmacopoeia; PhIP-Seq, phage immunoprecipitation sequencing; pKa, negative logarithm of the acid dissociation constant; POx, poly(2-oxazoline); pSar, polysarcosine; SAXS, small-angle X-ray scattering; saRNA, self-amplifying RNA; SCS, subcapsular sinus; siRNA, small interfering RNA; SORT, selective organ targeting; Tfh, T follicular helper; TLR, Toll-like receptor; TNS, 2-(p-toluidino)naphthalene-6-sulfonate; UTR, untranslated region."
+    },
+    {
+      "paragraph_id": "p0065",
+      "id_origin": "generated",
+      "section": "Author Contributions",
+      "text": "Y.Z.: Writing—original draft, and formal analysis; H.C.: formal analysis and writing—review and editing; S.Z.: visualisation; L.H. and C.X.: methodology and formal analysis; B.H.: conceptualisation; X.L.: writing—review and editing, writing—original draft, methodology, and conceptualisation. All authors have read and agreed to the published version of the manuscript."
+    },
+    {
+      "paragraph_id": "p0066",
+      "id_origin": "generated",
+      "section": "Data Availability Statement",
+      "text": "No new data were created or analyzed in this study. Data sharing is not applicable to this article."
+    },
+    {
+      "paragraph_id": "p0067",
+      "id_origin": "generated",
+      "section": "Conflicts of Interest",
+      "text": "Yunwang Zhao and Hongxian Cheng are employees of Gansu Tianrun Shangjian Medical Technology Co., Ltd.; Shiyi Zhou is an employee of Shanghai Weilai Biotechnology Co., Ltd.; Chenlin Xiu and Baihai Huang are employees of CSPC Megalith Biopharmaceutical Co., Ltd. These companies have interests in mRNA vaccine development. Lei He (Shanghai Jiao Tong University) and Xiongxiong Lu (Ruijin Hospital, Shanghai Jiao Tong University School of Medicine) declare no competing interests. The funder had no role in the design of the study, in the interpretation of the literature, or in the decision to publish the results."
+    },
+    {
+      "paragraph_id": "p0068",
+      "id_origin": "generated",
+      "section": "Funding Statement",
+      "text": "This work was supported in part by the National Natural Science Foundation of China (81560346)."
+    },
+    {
+      "paragraph_id": "p0069",
+      "id_origin": "generated",
+      "section": "Associated Data / Data Availability Statement",
+      "text": "No new data were created or analyzed in this study. Data sharing is not applicable to this article."
+    }
+  ]
+}
